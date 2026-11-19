@@ -1,0 +1,7663 @@
+{
+ "version": "2026.11",
+ "updated": "2026-11-17T00:02:09+00:00",
+ "source": "deadlock-api.com/v1/analytics/hero-counter-stats",
+ "matchups": {
+  "ivy": {
+   "victor": {
+    "win": 48.9,
+    "matches": 84173
+   },
+   "paige": {
+    "win": 47.2,
+    "matches": 89152
+   },
+   "the-doorman": {
+    "win": 56.5,
+    "matches": 35944
+   },
+   "billy": {
+    "win": 53.5,
+    "matches": 89144
+   },
+   "graves": {
+    "win": 45.3,
+    "matches": 93221
+   },
+   "apollo": {
+    "win": 53.1,
+    "matches": 61397
+   },
+   "deadman-danny": {
+    "win": 51.2,
+    "matches": 82504
+   },
+   "rem": {
+    "win": 56.3,
+    "matches": 79983
+   },
+   "silver": {
+    "win": 56.1,
+    "matches": 70537
+   },
+   "celeste": {
+    "win": 54.4,
+    "matches": 68736
+   },
+   "rat-king": {
+    "win": 47.5,
+    "matches": 103376
+   },
+   "solomon": {
+    "win": 55.1,
+    "matches": 36475
+   },
+   "violet": {
+    "win": 53.6,
+    "matches": 80897
+   },
+   "nurse-harrow": {
+    "win": 51.6,
+    "matches": 92433
+   },
+   "baba": {
+    "win": 48.1,
+    "matches": 33321
+   },
+   "mo-and-krill": {
+    "win": 54.2,
+    "matches": 39697
+   },
+   "shiv": {
+    "win": 57.5,
+    "matches": 70848
+   },
+   "warden": {
+    "win": 53.0,
+    "matches": 32995
+   },
+   "yamato": {
+    "win": 55.5,
+    "matches": 54375
+   },
+   "lash": {
+    "win": 52.3,
+    "matches": 66744
+   },
+   "viscous": {
+    "win": 56.4,
+    "matches": 34662
+   },
+   "pocket": {
+    "win": 58.5,
+    "matches": 36987
+   },
+   "mirage": {
+    "win": 58.2,
+    "matches": 30970
+   },
+   "vyper": {
+    "win": 55.4,
+    "matches": 39179
+   },
+   "sinclair": {
+    "win": 57.9,
+    "matches": 24541
+   },
+   "mina": {
+    "win": 57.3,
+    "matches": 76317
+   },
+   "drifter": {
+    "win": 51.9,
+    "matches": 104548
+   },
+   "venator": {
+    "win": 56.0,
+    "matches": 94746
+   },
+   "infernus": {
+    "win": 53.1,
+    "matches": 98909
+   },
+   "seven": {
+    "win": 47.2,
+    "matches": 86527
+   },
+   "vindicta": {
+    "win": 52.9,
+    "matches": 53658
+   },
+   "lady-geist": {
+    "win": 48.9,
+    "matches": 73460
+   },
+   "abrams": {
+    "win": 50.4,
+    "matches": 79316
+   },
+   "wraith": {
+    "win": 52.0,
+    "matches": 93017
+   },
+   "mcginnis": {
+    "win": 52.1,
+    "matches": 37963
+   },
+   "paradox": {
+    "win": 55.9,
+    "matches": 49399
+   },
+   "dynamo": {
+    "win": 51.1,
+    "matches": 70827
+   },
+   "kelvin": {
+    "win": 47.7,
+    "matches": 36094
+   },
+   "haze": {
+    "win": 49.1,
+    "matches": 93605
+   },
+   "holliday": {
+    "win": 54.6,
+    "matches": 36613
+   },
+   "bebop": {
+    "win": 55.3,
+    "matches": 78434
+   },
+   "calico": {
+    "win": 54.2,
+    "matches": 35372
+   },
+   "grey-talon": {
+    "win": 55.5,
+    "matches": 37193
+   }
+  },
+  "warden": {
+   "victor": {
+    "win": 46.0,
+    "matches": 51140
+   },
+   "paige": {
+    "win": 44.0,
+    "matches": 36661
+   },
+   "the-doorman": {
+    "win": 54.2,
+    "matches": 30391
+   },
+   "billy": {
+    "win": 51.2,
+    "matches": 58442
+   },
+   "graves": {
+    "win": 42.4,
+    "matches": 71650
+   },
+   "apollo": {
+    "win": 51.2,
+    "matches": 43268
+   },
+   "deadman-danny": {
+    "win": 46.1,
+    "matches": 60812
+   },
+   "rem": {
+    "win": 54.8,
+    "matches": 51281
+   },
+   "silver": {
+    "win": 53.6,
+    "matches": 49046
+   },
+   "celeste": {
+    "win": 52.0,
+    "matches": 51643
+   },
+   "rat-king": {
+    "win": 44.0,
+    "matches": 87260
+   },
+   "solomon": {
+    "win": 52.3,
+    "matches": 26265
+   },
+   "violet": {
+    "win": 49.9,
+    "matches": 54175
+   },
+   "nurse-harrow": {
+    "win": 47.7,
+    "matches": 53934
+   },
+   "baba": {
+    "win": 45.0,
+    "matches": 21329
+   },
+   "mo-and-krill": {
+    "win": 49.9,
+    "matches": 31588
+   },
+   "shiv": {
+    "win": 55.1,
+    "matches": 45698
+   },
+   "ivy": {
+    "win": 47.0,
+    "matches": 32995
+   },
+   "yamato": {
+    "win": 53.0,
+    "matches": 41236
+   },
+   "lash": {
+    "win": 48.5,
+    "matches": 56713
+   },
+   "viscous": {
+    "win": 54.1,
+    "matches": 24070
+   },
+   "pocket": {
+    "win": 56.2,
+    "matches": 36788
+   },
+   "mirage": {
+    "win": 55.3,
+    "matches": 19585
+   },
+   "vyper": {
+    "win": 53.9,
+    "matches": 19621
+   },
+   "sinclair": {
+    "win": 54.7,
+    "matches": 16420
+   },
+   "mina": {
+    "win": 54.6,
+    "matches": 71799
+   },
+   "drifter": {
+    "win": 49.7,
+    "matches": 56819
+   },
+   "venator": {
+    "win": 52.9,
+    "matches": 78307
+   },
+   "infernus": {
+    "win": 49.0,
+    "matches": 65518
+   },
+   "seven": {
+    "win": 44.6,
+    "matches": 53822
+   },
+   "vindicta": {
+    "win": 49.6,
+    "matches": 61438
+   },
+   "lady-geist": {
+    "win": 46.2,
+    "matches": 37266
+   },
+   "abrams": {
+    "win": 48.2,
+    "matches": 58006
+   },
+   "wraith": {
+    "win": 48.6,
+    "matches": 61537
+   },
+   "mcginnis": {
+    "win": 48.9,
+    "matches": 18308
+   },
+   "paradox": {
+    "win": 53.4,
+    "matches": 54792
+   },
+   "dynamo": {
+    "win": 47.0,
+    "matches": 27550
+   },
+   "kelvin": {
+    "win": 45.5,
+    "matches": 23136
+   },
+   "haze": {
+    "win": 45.7,
+    "matches": 92249
+   },
+   "holliday": {
+    "win": 52.1,
+    "matches": 39657
+   },
+   "bebop": {
+    "win": 51.7,
+    "matches": 66519
+   },
+   "calico": {
+    "win": 52.2,
+    "matches": 24107
+   },
+   "grey-talon": {
+    "win": 51.6,
+    "matches": 34283
+   }
+  },
+  "yamato": {
+   "victor": {
+    "win": 43.5,
+    "matches": 92059
+   },
+   "paige": {
+    "win": 40.6,
+    "matches": 74618
+   },
+   "the-doorman": {
+    "win": 51.0,
+    "matches": 51100
+   },
+   "billy": {
+    "win": 47.8,
+    "matches": 107343
+   },
+   "graves": {
+    "win": 39.2,
+    "matches": 134935
+   },
+   "apollo": {
+    "win": 48.3,
+    "matches": 89741
+   },
+   "deadman-danny": {
+    "win": 46.2,
+    "matches": 116796
+   },
+   "rem": {
+    "win": 52.1,
+    "matches": 96039
+   },
+   "silver": {
+    "win": 50.6,
+    "matches": 88148
+   },
+   "celeste": {
+    "win": 48.6,
+    "matches": 106723
+   },
+   "rat-king": {
+    "win": 42.8,
+    "matches": 180802
+   },
+   "solomon": {
+    "win": 50.0,
+    "matches": 45617
+   },
+   "violet": {
+    "win": 46.7,
+    "matches": 106423
+   },
+   "nurse-harrow": {
+    "win": 46.1,
+    "matches": 103231
+   },
+   "baba": {
+    "win": 43.2,
+    "matches": 38911
+   },
+   "mo-and-krill": {
+    "win": 48.3,
+    "matches": 56007
+   },
+   "shiv": {
+    "win": 52.1,
+    "matches": 89711
+   },
+   "ivy": {
+    "win": 44.5,
+    "matches": 54375
+   },
+   "warden": {
+    "win": 47.0,
+    "matches": 41236
+   },
+   "lash": {
+    "win": 47.1,
+    "matches": 100229
+   },
+   "viscous": {
+    "win": 50.7,
+    "matches": 41580
+   },
+   "pocket": {
+    "win": 52.9,
+    "matches": 63569
+   },
+   "mirage": {
+    "win": 53.7,
+    "matches": 33298
+   },
+   "vyper": {
+    "win": 51.6,
+    "matches": 36170
+   },
+   "sinclair": {
+    "win": 52.5,
+    "matches": 30463
+   },
+   "mina": {
+    "win": 52.0,
+    "matches": 148624
+   },
+   "drifter": {
+    "win": 46.7,
+    "matches": 127101
+   },
+   "venator": {
+    "win": 50.4,
+    "matches": 121987
+   },
+   "infernus": {
+    "win": 48.5,
+    "matches": 106242
+   },
+   "seven": {
+    "win": 41.7,
+    "matches": 95357
+   },
+   "vindicta": {
+    "win": 49.3,
+    "matches": 104083
+   },
+   "lady-geist": {
+    "win": 43.2,
+    "matches": 77804
+   },
+   "abrams": {
+    "win": 45.2,
+    "matches": 102723
+   },
+   "wraith": {
+    "win": 47.5,
+    "matches": 91578
+   },
+   "mcginnis": {
+    "win": 46.5,
+    "matches": 34723
+   },
+   "paradox": {
+    "win": 51.2,
+    "matches": 94509
+   },
+   "dynamo": {
+    "win": 45.2,
+    "matches": 49166
+   },
+   "kelvin": {
+    "win": 42.2,
+    "matches": 41720
+   },
+   "haze": {
+    "win": 44.7,
+    "matches": 141909
+   },
+   "holliday": {
+    "win": 50.4,
+    "matches": 67809
+   },
+   "bebop": {
+    "win": 48.8,
+    "matches": 132035
+   },
+   "calico": {
+    "win": 49.2,
+    "matches": 52697
+   },
+   "grey-talon": {
+    "win": 50.1,
+    "matches": 62302
+   }
+  },
+  "lash": {
+   "victor": {
+    "win": 46.1,
+    "matches": 92858
+   },
+   "paige": {
+    "win": 45.7,
+    "matches": 84856
+   },
+   "the-doorman": {
+    "win": 55.4,
+    "matches": 63309
+   },
+   "billy": {
+    "win": 51.3,
+    "matches": 123708
+   },
+   "graves": {
+    "win": 44.0,
+    "matches": 159141
+   },
+   "apollo": {
+    "win": 50.5,
+    "matches": 107441
+   },
+   "deadman-danny": {
+    "win": 49.9,
+    "matches": 141555
+   },
+   "rem": {
+    "win": 55.2,
+    "matches": 105901
+   },
+   "silver": {
+    "win": 54.3,
+    "matches": 101182
+   },
+   "celeste": {
+    "win": 52.5,
+    "matches": 115079
+   },
+   "rat-king": {
+    "win": 45.1,
+    "matches": 149655
+   },
+   "solomon": {
+    "win": 53.9,
+    "matches": 55774
+   },
+   "violet": {
+    "win": 50.8,
+    "matches": 125016
+   },
+   "nurse-harrow": {
+    "win": 50.2,
+    "matches": 118507
+   },
+   "baba": {
+    "win": 45.5,
+    "matches": 47845
+   },
+   "mo-and-krill": {
+    "win": 51.6,
+    "matches": 75689
+   },
+   "shiv": {
+    "win": 56.0,
+    "matches": 90626
+   },
+   "ivy": {
+    "win": 47.7,
+    "matches": 66744
+   },
+   "warden": {
+    "win": 51.5,
+    "matches": 56713
+   },
+   "yamato": {
+    "win": 52.9,
+    "matches": 100229
+   },
+   "viscous": {
+    "win": 55.2,
+    "matches": 49123
+   },
+   "pocket": {
+    "win": 56.5,
+    "matches": 73103
+   },
+   "mirage": {
+    "win": 57.3,
+    "matches": 40678
+   },
+   "vyper": {
+    "win": 55.2,
+    "matches": 42833
+   },
+   "sinclair": {
+    "win": 56.5,
+    "matches": 37033
+   },
+   "mina": {
+    "win": 55.8,
+    "matches": 152426
+   },
+   "drifter": {
+    "win": 51.0,
+    "matches": 126236
+   },
+   "venator": {
+    "win": 54.2,
+    "matches": 158008
+   },
+   "infernus": {
+    "win": 51.9,
+    "matches": 119643
+   },
+   "seven": {
+    "win": 45.6,
+    "matches": 112406
+   },
+   "vindicta": {
+    "win": 51.3,
+    "matches": 111812
+   },
+   "lady-geist": {
+    "win": 47.0,
+    "matches": 83355
+   },
+   "abrams": {
+    "win": 48.4,
+    "matches": 123674
+   },
+   "wraith": {
+    "win": 50.3,
+    "matches": 118813
+   },
+   "mcginnis": {
+    "win": 50.1,
+    "matches": 36068
+   },
+   "paradox": {
+    "win": 54.6,
+    "matches": 122086
+   },
+   "dynamo": {
+    "win": 48.1,
+    "matches": 65560
+   },
+   "kelvin": {
+    "win": 44.6,
+    "matches": 53219
+   },
+   "haze": {
+    "win": 47.6,
+    "matches": 181259
+   },
+   "holliday": {
+    "win": 53.9,
+    "matches": 93690
+   },
+   "bebop": {
+    "win": 52.0,
+    "matches": 174106
+   },
+   "calico": {
+    "win": 52.5,
+    "matches": 53630
+   },
+   "grey-talon": {
+    "win": 53.5,
+    "matches": 74652
+   }
+  },
+  "viscous": {
+   "victor": {
+    "win": 42.0,
+    "matches": 48553
+   },
+   "paige": {
+    "win": 42.1,
+    "matches": 42165
+   },
+   "the-doorman": {
+    "win": 50.5,
+    "matches": 28047
+   },
+   "billy": {
+    "win": 47.5,
+    "matches": 49660
+   },
+   "graves": {
+    "win": 38.0,
+    "matches": 65796
+   },
+   "apollo": {
+    "win": 46.6,
+    "matches": 44362
+   },
+   "deadman-danny": {
+    "win": 43.5,
+    "matches": 54232
+   },
+   "rem": {
+    "win": 49.8,
+    "matches": 53517
+   },
+   "silver": {
+    "win": 50.0,
+    "matches": 48710
+   },
+   "celeste": {
+    "win": 47.9,
+    "matches": 48620
+   },
+   "rat-king": {
+    "win": 40.2,
+    "matches": 76138
+   },
+   "solomon": {
+    "win": 49.2,
+    "matches": 24254
+   },
+   "violet": {
+    "win": 45.9,
+    "matches": 48960
+   },
+   "nurse-harrow": {
+    "win": 44.6,
+    "matches": 56489
+   },
+   "baba": {
+    "win": 41.7,
+    "matches": 21626
+   },
+   "mo-and-krill": {
+    "win": 46.6,
+    "matches": 25646
+   },
+   "shiv": {
+    "win": 51.2,
+    "matches": 40364
+   },
+   "ivy": {
+    "win": 43.6,
+    "matches": 34662
+   },
+   "warden": {
+    "win": 45.9,
+    "matches": 24070
+   },
+   "yamato": {
+    "win": 49.2,
+    "matches": 41580
+   },
+   "lash": {
+    "win": 44.8,
+    "matches": 49123
+   },
+   "pocket": {
+    "win": 51.5,
+    "matches": 30192
+   },
+   "mirage": {
+    "win": 51.7,
+    "matches": 18564
+   },
+   "vyper": {
+    "win": 50.0,
+    "matches": 24089
+   },
+   "sinclair": {
+    "win": 52.0,
+    "matches": 17278
+   },
+   "mina": {
+    "win": 51.7,
+    "matches": 54644
+   },
+   "drifter": {
+    "win": 46.1,
+    "matches": 60382
+   },
+   "venator": {
+    "win": 48.9,
+    "matches": 60411
+   },
+   "infernus": {
+    "win": 47.5,
+    "matches": 57951
+   },
+   "seven": {
+    "win": 41.0,
+    "matches": 48722
+   },
+   "vindicta": {
+    "win": 46.5,
+    "matches": 48064
+   },
+   "lady-geist": {
+    "win": 42.7,
+    "matches": 40427
+   },
+   "abrams": {
+    "win": 43.7,
+    "matches": 47186
+   },
+   "wraith": {
+    "win": 45.9,
+    "matches": 47183
+   },
+   "mcginnis": {
+    "win": 45.7,
+    "matches": 18781
+   },
+   "paradox": {
+    "win": 49.0,
+    "matches": 45471
+   },
+   "dynamo": {
+    "win": 43.9,
+    "matches": 33251
+   },
+   "kelvin": {
+    "win": 41.7,
+    "matches": 23862
+   },
+   "haze": {
+    "win": 42.8,
+    "matches": 64016
+   },
+   "holliday": {
+    "win": 48.7,
+    "matches": 33227
+   },
+   "bebop": {
+    "win": 48.7,
+    "matches": 61307
+   },
+   "calico": {
+    "win": 48.5,
+    "matches": 23506
+   },
+   "grey-talon": {
+    "win": 48.3,
+    "matches": 28850
+   }
+  },
+  "pocket": {
+   "victor": {
+    "win": 39.7,
+    "matches": 53033
+   },
+   "paige": {
+    "win": 38.6,
+    "matches": 43180
+   },
+   "the-doorman": {
+    "win": 48.8,
+    "matches": 37167
+   },
+   "billy": {
+    "win": 46.0,
+    "matches": 51110
+   },
+   "graves": {
+    "win": 36.9,
+    "matches": 92885
+   },
+   "apollo": {
+    "win": 45.0,
+    "matches": 60830
+   },
+   "deadman-danny": {
+    "win": 42.2,
+    "matches": 79071
+   },
+   "rem": {
+    "win": 48.9,
+    "matches": 67421
+   },
+   "silver": {
+    "win": 48.3,
+    "matches": 63274
+   },
+   "celeste": {
+    "win": 45.9,
+    "matches": 68710
+   },
+   "rat-king": {
+    "win": 38.9,
+    "matches": 101660
+   },
+   "solomon": {
+    "win": 46.8,
+    "matches": 31083
+   },
+   "violet": {
+    "win": 44.7,
+    "matches": 75320
+   },
+   "nurse-harrow": {
+    "win": 43.5,
+    "matches": 73903
+   },
+   "baba": {
+    "win": 40.3,
+    "matches": 29028
+   },
+   "mo-and-krill": {
+    "win": 44.5,
+    "matches": 33262
+   },
+   "shiv": {
+    "win": 49.3,
+    "matches": 51655
+   },
+   "ivy": {
+    "win": 41.5,
+    "matches": 36987
+   },
+   "warden": {
+    "win": 43.8,
+    "matches": 36788
+   },
+   "yamato": {
+    "win": 47.0,
+    "matches": 63569
+   },
+   "lash": {
+    "win": 43.5,
+    "matches": 73103
+   },
+   "viscous": {
+    "win": 48.5,
+    "matches": 30192
+   },
+   "mirage": {
+    "win": 50.1,
+    "matches": 24876
+   },
+   "vyper": {
+    "win": 47.8,
+    "matches": 22160
+   },
+   "sinclair": {
+    "win": 48.9,
+    "matches": 21336
+   },
+   "mina": {
+    "win": 49.2,
+    "matches": 93297
+   },
+   "drifter": {
+    "win": 44.0,
+    "matches": 68602
+   },
+   "venator": {
+    "win": 47.5,
+    "matches": 87739
+   },
+   "infernus": {
+    "win": 45.5,
+    "matches": 66758
+   },
+   "seven": {
+    "win": 39.2,
+    "matches": 61165
+   },
+   "vindicta": {
+    "win": 44.5,
+    "matches": 79660
+   },
+   "lady-geist": {
+    "win": 40.0,
+    "matches": 47533
+   },
+   "abrams": {
+    "win": 42.3,
+    "matches": 57896
+   },
+   "wraith": {
+    "win": 43.6,
+    "matches": 57159
+   },
+   "mcginnis": {
+    "win": 43.3,
+    "matches": 19392
+   },
+   "paradox": {
+    "win": 47.7,
+    "matches": 77960
+   },
+   "dynamo": {
+    "win": 41.7,
+    "matches": 33107
+   },
+   "kelvin": {
+    "win": 38.9,
+    "matches": 34482
+   },
+   "haze": {
+    "win": 41.4,
+    "matches": 95986
+   },
+   "holliday": {
+    "win": 46.8,
+    "matches": 59720
+   },
+   "bebop": {
+    "win": 46.4,
+    "matches": 82640
+   },
+   "calico": {
+    "win": 46.4,
+    "matches": 25943
+   },
+   "grey-talon": {
+    "win": 45.9,
+    "matches": 46362
+   }
+  },
+  "mirage": {
+   "victor": {
+    "win": 39.6,
+    "matches": 46218
+   },
+   "paige": {
+    "win": 37.5,
+    "matches": 43310
+   },
+   "the-doorman": {
+    "win": 48.3,
+    "matches": 20193
+   },
+   "billy": {
+    "win": 45.0,
+    "matches": 46207
+   },
+   "graves": {
+    "win": 36.4,
+    "matches": 55988
+   },
+   "apollo": {
+    "win": 44.1,
+    "matches": 37106
+   },
+   "deadman-danny": {
+    "win": 42.1,
+    "matches": 48763
+   },
+   "rem": {
+    "win": 48.3,
+    "matches": 39593
+   },
+   "silver": {
+    "win": 47.5,
+    "matches": 41305
+   },
+   "celeste": {
+    "win": 46.2,
+    "matches": 42026
+   },
+   "rat-king": {
+    "win": 38.8,
+    "matches": 56750
+   },
+   "solomon": {
+    "win": 46.5,
+    "matches": 20171
+   },
+   "violet": {
+    "win": 44.5,
+    "matches": 48092
+   },
+   "nurse-harrow": {
+    "win": 42.6,
+    "matches": 43072
+   },
+   "baba": {
+    "win": 39.7,
+    "matches": 19270
+   },
+   "mo-and-krill": {
+    "win": 45.0,
+    "matches": 21874
+   },
+   "shiv": {
+    "win": 49.1,
+    "matches": 40632
+   },
+   "ivy": {
+    "win": 41.8,
+    "matches": 30970
+   },
+   "warden": {
+    "win": 44.7,
+    "matches": 19585
+   },
+   "yamato": {
+    "win": 46.3,
+    "matches": 33298
+   },
+   "lash": {
+    "win": 42.7,
+    "matches": 40678
+   },
+   "viscous": {
+    "win": 48.3,
+    "matches": 18564
+   },
+   "pocket": {
+    "win": 49.9,
+    "matches": 24876
+   },
+   "vyper": {
+    "win": 48.4,
+    "matches": 19923
+   },
+   "sinclair": {
+    "win": 49.5,
+    "matches": 13983
+   },
+   "mina": {
+    "win": 48.6,
+    "matches": 52865
+   },
+   "drifter": {
+    "win": 43.0,
+    "matches": 59555
+   },
+   "venator": {
+    "win": 47.7,
+    "matches": 55731
+   },
+   "infernus": {
+    "win": 45.6,
+    "matches": 54578
+   },
+   "seven": {
+    "win": 40.1,
+    "matches": 48799
+   },
+   "vindicta": {
+    "win": 45.9,
+    "matches": 31623
+   },
+   "lady-geist": {
+    "win": 40.2,
+    "matches": 40722
+   },
+   "abrams": {
+    "win": 41.7,
+    "matches": 43268
+   },
+   "wraith": {
+    "win": 43.9,
+    "matches": 51742
+   },
+   "mcginnis": {
+    "win": 42.9,
+    "matches": 20745
+   },
+   "paradox": {
+    "win": 46.9,
+    "matches": 29950
+   },
+   "dynamo": {
+    "win": 43.0,
+    "matches": 37746
+   },
+   "kelvin": {
+    "win": 39.2,
+    "matches": 20599
+   },
+   "haze": {
+    "win": 41.1,
+    "matches": 60842
+   },
+   "holliday": {
+    "win": 47.1,
+    "matches": 22442
+   },
+   "bebop": {
+    "win": 45.9,
+    "matches": 45757
+   },
+   "calico": {
+    "win": 45.3,
+    "matches": 20745
+   },
+   "grey-talon": {
+    "win": 46.2,
+    "matches": 23713
+   }
+  },
+  "vyper": {
+   "victor": {
+    "win": 42.4,
+    "matches": 59149
+   },
+   "paige": {
+    "win": 40.0,
+    "matches": 53066
+   },
+   "the-doorman": {
+    "win": 50.1,
+    "matches": 24241
+   },
+   "billy": {
+    "win": 46.0,
+    "matches": 55567
+   },
+   "graves": {
+    "win": 37.8,
+    "matches": 69191
+   },
+   "apollo": {
+    "win": 45.7,
+    "matches": 44700
+   },
+   "deadman-danny": {
+    "win": 43.3,
+    "matches": 58184
+   },
+   "rem": {
+    "win": 50.5,
+    "matches": 51721
+   },
+   "silver": {
+    "win": 49.9,
+    "matches": 53396
+   },
+   "celeste": {
+    "win": 47.6,
+    "matches": 52956
+   },
+   "rat-king": {
+    "win": 41.7,
+    "matches": 77653
+   },
+   "solomon": {
+    "win": 49.5,
+    "matches": 25122
+   },
+   "violet": {
+    "win": 46.7,
+    "matches": 54210
+   },
+   "nurse-harrow": {
+    "win": 45.6,
+    "matches": 52673
+   },
+   "baba": {
+    "win": 42.9,
+    "matches": 22268
+   },
+   "mo-and-krill": {
+    "win": 46.7,
+    "matches": 22981
+   },
+   "shiv": {
+    "win": 51.9,
+    "matches": 44223
+   },
+   "ivy": {
+    "win": 44.6,
+    "matches": 39179
+   },
+   "warden": {
+    "win": 46.1,
+    "matches": 19621
+   },
+   "yamato": {
+    "win": 48.3,
+    "matches": 36170
+   },
+   "lash": {
+    "win": 44.8,
+    "matches": 42833
+   },
+   "viscous": {
+    "win": 50.0,
+    "matches": 24089
+   },
+   "pocket": {
+    "win": 52.2,
+    "matches": 22160
+   },
+   "mirage": {
+    "win": 51.6,
+    "matches": 19923
+   },
+   "sinclair": {
+    "win": 51.6,
+    "matches": 17763
+   },
+   "mina": {
+    "win": 50.9,
+    "matches": 57048
+   },
+   "drifter": {
+    "win": 46.1,
+    "matches": 75760
+   },
+   "venator": {
+    "win": 49.5,
+    "matches": 73021
+   },
+   "infernus": {
+    "win": 46.9,
+    "matches": 65022
+   },
+   "seven": {
+    "win": 41.4,
+    "matches": 63644
+   },
+   "vindicta": {
+    "win": 46.0,
+    "matches": 43834
+   },
+   "lady-geist": {
+    "win": 42.0,
+    "matches": 49079
+   },
+   "abrams": {
+    "win": 44.1,
+    "matches": 47932
+   },
+   "wraith": {
+    "win": 46.2,
+    "matches": 62862
+   },
+   "mcginnis": {
+    "win": 45.6,
+    "matches": 26842
+   },
+   "paradox": {
+    "win": 50.0,
+    "matches": 32022
+   },
+   "dynamo": {
+    "win": 43.1,
+    "matches": 46975
+   },
+   "kelvin": {
+    "win": 41.7,
+    "matches": 24476
+   },
+   "haze": {
+    "win": 43.8,
+    "matches": 74426
+   },
+   "holliday": {
+    "win": 48.6,
+    "matches": 25125
+   },
+   "bebop": {
+    "win": 47.4,
+    "matches": 45932
+   },
+   "calico": {
+    "win": 48.2,
+    "matches": 25137
+   },
+   "grey-talon": {
+    "win": 49.0,
+    "matches": 27948
+   }
+  },
+  "sinclair": {
+   "victor": {
+    "win": 40.7,
+    "matches": 36157
+   },
+   "paige": {
+    "win": 39.9,
+    "matches": 35432
+   },
+   "the-doorman": {
+    "win": 49.5,
+    "matches": 19769
+   },
+   "billy": {
+    "win": 44.8,
+    "matches": 42690
+   },
+   "graves": {
+    "win": 38.4,
+    "matches": 54137
+   },
+   "apollo": {
+    "win": 46.2,
+    "matches": 33600
+   },
+   "deadman-danny": {
+    "win": 42.5,
+    "matches": 41511
+   },
+   "rem": {
+    "win": 48.7,
+    "matches": 37296
+   },
+   "silver": {
+    "win": 48.3,
+    "matches": 35797
+   },
+   "celeste": {
+    "win": 47.1,
+    "matches": 36893
+   },
+   "rat-king": {
+    "win": 40.3,
+    "matches": 53563
+   },
+   "solomon": {
+    "win": 47.2,
+    "matches": 16338
+   },
+   "violet": {
+    "win": 45.6,
+    "matches": 36336
+   },
+   "nurse-harrow": {
+    "win": 45.2,
+    "matches": 40642
+   },
+   "baba": {
+    "win": 39.8,
+    "matches": 14874
+   },
+   "mo-and-krill": {
+    "win": 44.8,
+    "matches": 20104
+   },
+   "shiv": {
+    "win": 49.6,
+    "matches": 31952
+   },
+   "ivy": {
+    "win": 42.1,
+    "matches": 24541
+   },
+   "warden": {
+    "win": 45.3,
+    "matches": 16420
+   },
+   "yamato": {
+    "win": 47.5,
+    "matches": 30463
+   },
+   "lash": {
+    "win": 43.5,
+    "matches": 37033
+   },
+   "viscous": {
+    "win": 48.0,
+    "matches": 17278
+   },
+   "pocket": {
+    "win": 51.1,
+    "matches": 21336
+   },
+   "mirage": {
+    "win": 50.5,
+    "matches": 13983
+   },
+   "vyper": {
+    "win": 48.4,
+    "matches": 17763
+   },
+   "mina": {
+    "win": 51.0,
+    "matches": 45141
+   },
+   "drifter": {
+    "win": 43.4,
+    "matches": 48008
+   },
+   "venator": {
+    "win": 47.3,
+    "matches": 44074
+   },
+   "infernus": {
+    "win": 45.3,
+    "matches": 44251
+   },
+   "seven": {
+    "win": 41.2,
+    "matches": 43061
+   },
+   "vindicta": {
+    "win": 45.8,
+    "matches": 38212
+   },
+   "lady-geist": {
+    "win": 40.4,
+    "matches": 31667
+   },
+   "abrams": {
+    "win": 42.5,
+    "matches": 38395
+   },
+   "wraith": {
+    "win": 45.4,
+    "matches": 41938
+   },
+   "mcginnis": {
+    "win": 43.5,
+    "matches": 14347
+   },
+   "paradox": {
+    "win": 47.7,
+    "matches": 30312
+   },
+   "dynamo": {
+    "win": 43.4,
+    "matches": 29536
+   },
+   "kelvin": {
+    "win": 39.0,
+    "matches": 17501
+   },
+   "haze": {
+    "win": 40.8,
+    "matches": 49533
+   },
+   "holliday": {
+    "win": 47.4,
+    "matches": 22737
+   },
+   "bebop": {
+    "win": 46.9,
+    "matches": 49274
+   },
+   "calico": {
+    "win": 45.9,
+    "matches": 18453
+   },
+   "grey-talon": {
+    "win": 47.0,
+    "matches": 22721
+   }
+  },
+  "mina": {
+   "victor": {
+    "win": 40.0,
+    "matches": 127318
+   },
+   "paige": {
+    "win": 38.2,
+    "matches": 108771
+   },
+   "the-doorman": {
+    "win": 48.2,
+    "matches": 73892
+   },
+   "billy": {
+    "win": 46.2,
+    "matches": 140088
+   },
+   "graves": {
+    "win": 37.2,
+    "matches": 215543
+   },
+   "apollo": {
+    "win": 45.3,
+    "matches": 136495
+   },
+   "deadman-danny": {
+    "win": 43.9,
+    "matches": 163878
+   },
+   "rem": {
+    "win": 49.0,
+    "matches": 131202
+   },
+   "silver": {
+    "win": 48.5,
+    "matches": 147350
+   },
+   "celeste": {
+    "win": 46.6,
+    "matches": 171379
+   },
+   "rat-king": {
+    "win": 38.6,
+    "matches": 186639
+   },
+   "solomon": {
+    "win": 48.0,
+    "matches": 64589
+   },
+   "violet": {
+    "win": 44.9,
+    "matches": 163274
+   },
+   "nurse-harrow": {
+    "win": 42.8,
+    "matches": 129556
+   },
+   "baba": {
+    "win": 40.7,
+    "matches": 61257
+   },
+   "mo-and-krill": {
+    "win": 45.2,
+    "matches": 70375
+   },
+   "shiv": {
+    "win": 50.1,
+    "matches": 112121
+   },
+   "ivy": {
+    "win": 42.7,
+    "matches": 76317
+   },
+   "warden": {
+    "win": 45.4,
+    "matches": 71799
+   },
+   "yamato": {
+    "win": 48.0,
+    "matches": 148624
+   },
+   "lash": {
+    "win": 44.2,
+    "matches": 152426
+   },
+   "viscous": {
+    "win": 48.3,
+    "matches": 54644
+   },
+   "pocket": {
+    "win": 50.8,
+    "matches": 93297
+   },
+   "mirage": {
+    "win": 51.4,
+    "matches": 52865
+   },
+   "vyper": {
+    "win": 49.1,
+    "matches": 57048
+   },
+   "sinclair": {
+    "win": 49.0,
+    "matches": 45141
+   },
+   "drifter": {
+    "win": 43.9,
+    "matches": 183530
+   },
+   "venator": {
+    "win": 47.8,
+    "matches": 188639
+   },
+   "infernus": {
+    "win": 46.3,
+    "matches": 156483
+   },
+   "seven": {
+    "win": 40.4,
+    "matches": 147337
+   },
+   "vindicta": {
+    "win": 46.7,
+    "matches": 145593
+   },
+   "lady-geist": {
+    "win": 40.9,
+    "matches": 127812
+   },
+   "abrams": {
+    "win": 43.0,
+    "matches": 131130
+   },
+   "wraith": {
+    "win": 44.8,
+    "matches": 147412
+   },
+   "mcginnis": {
+    "win": 43.9,
+    "matches": 45918
+   },
+   "paradox": {
+    "win": 47.9,
+    "matches": 135883
+   },
+   "dynamo": {
+    "win": 43.5,
+    "matches": 69884
+   },
+   "kelvin": {
+    "win": 39.4,
+    "matches": 57587
+   },
+   "haze": {
+    "win": 42.3,
+    "matches": 210314
+   },
+   "holliday": {
+    "win": 47.1,
+    "matches": 97440
+   },
+   "bebop": {
+    "win": 46.4,
+    "matches": 182292
+   },
+   "calico": {
+    "win": 46.9,
+    "matches": 69513
+   },
+   "grey-talon": {
+    "win": 46.6,
+    "matches": 83915
+   }
+  },
+  "drifter": {
+   "victor": {
+    "win": 46.7,
+    "matches": 160641
+   },
+   "paige": {
+    "win": 44.6,
+    "matches": 134478
+   },
+   "the-doorman": {
+    "win": 54.9,
+    "matches": 65859
+   },
+   "billy": {
+    "win": 52.0,
+    "matches": 137990
+   },
+   "graves": {
+    "win": 43.2,
+    "matches": 200998
+   },
+   "apollo": {
+    "win": 51.6,
+    "matches": 140842
+   },
+   "deadman-danny": {
+    "win": 48.2,
+    "matches": 176365
+   },
+   "rem": {
+    "win": 55.1,
+    "matches": 147941
+   },
+   "silver": {
+    "win": 54.4,
+    "matches": 149484
+   },
+   "celeste": {
+    "win": 53.2,
+    "matches": 154229
+   },
+   "rat-king": {
+    "win": 45.8,
+    "matches": 242480
+   },
+   "solomon": {
+    "win": 53.8,
+    "matches": 68954
+   },
+   "violet": {
+    "win": 50.9,
+    "matches": 152303
+   },
+   "nurse-harrow": {
+    "win": 49.5,
+    "matches": 163440
+   },
+   "baba": {
+    "win": 45.3,
+    "matches": 65128
+   },
+   "mo-and-krill": {
+    "win": 50.4,
+    "matches": 55532
+   },
+   "shiv": {
+    "win": 55.1,
+    "matches": 146429
+   },
+   "ivy": {
+    "win": 48.1,
+    "matches": 104548
+   },
+   "warden": {
+    "win": 50.3,
+    "matches": 56819
+   },
+   "yamato": {
+    "win": 53.2,
+    "matches": 127101
+   },
+   "lash": {
+    "win": 49.0,
+    "matches": 126236
+   },
+   "viscous": {
+    "win": 53.9,
+    "matches": 60382
+   },
+   "pocket": {
+    "win": 56.0,
+    "matches": 68602
+   },
+   "mirage": {
+    "win": 57.0,
+    "matches": 59555
+   },
+   "vyper": {
+    "win": 53.9,
+    "matches": 75760
+   },
+   "sinclair": {
+    "win": 56.5,
+    "matches": 48008
+   },
+   "mina": {
+    "win": 56.1,
+    "matches": 183530
+   },
+   "venator": {
+    "win": 53.9,
+    "matches": 204841
+   },
+   "infernus": {
+    "win": 51.6,
+    "matches": 176600
+   },
+   "seven": {
+    "win": 45.7,
+    "matches": 173849
+   },
+   "vindicta": {
+    "win": 51.8,
+    "matches": 123286
+   },
+   "lady-geist": {
+    "win": 47.0,
+    "matches": 152663
+   },
+   "abrams": {
+    "win": 48.0,
+    "matches": 132352
+   },
+   "wraith": {
+    "win": 50.4,
+    "matches": 186035
+   },
+   "mcginnis": {
+    "win": 50.1,
+    "matches": 73253
+   },
+   "paradox": {
+    "win": 54.2,
+    "matches": 98948
+   },
+   "dynamo": {
+    "win": 47.5,
+    "matches": 122232
+   },
+   "kelvin": {
+    "win": 44.4,
+    "matches": 61176
+   },
+   "haze": {
+    "win": 47.6,
+    "matches": 203203
+   },
+   "holliday": {
+    "win": 52.8,
+    "matches": 77820
+   },
+   "bebop": {
+    "win": 51.8,
+    "matches": 150636
+   },
+   "calico": {
+    "win": 52.3,
+    "matches": 82097
+   },
+   "grey-talon": {
+    "win": 53.4,
+    "matches": 86124
+   }
+  },
+  "venator": {
+   "victor": {
+    "win": 43.1,
+    "matches": 155393
+   },
+   "paige": {
+    "win": 40.0,
+    "matches": 124616
+   },
+   "the-doorman": {
+    "win": 50.7,
+    "matches": 75107
+   },
+   "billy": {
+    "win": 47.7,
+    "matches": 170881
+   },
+   "graves": {
+    "win": 39.2,
+    "matches": 214779
+   },
+   "apollo": {
+    "win": 47.5,
+    "matches": 136001
+   },
+   "deadman-danny": {
+    "win": 44.5,
+    "matches": 179141
+   },
+   "rem": {
+    "win": 51.2,
+    "matches": 130820
+   },
+   "silver": {
+    "win": 50.5,
+    "matches": 155609
+   },
+   "celeste": {
+    "win": 48.8,
+    "matches": 152728
+   },
+   "rat-king": {
+    "win": 40.3,
+    "matches": 210822
+   },
+   "solomon": {
+    "win": 49.7,
+    "matches": 69631
+   },
+   "violet": {
+    "win": 47.2,
+    "matches": 156005
+   },
+   "nurse-harrow": {
+    "win": 44.4,
+    "matches": 136222
+   },
+   "baba": {
+    "win": 43.7,
+    "matches": 63005
+   },
+   "mo-and-krill": {
+    "win": 47.6,
+    "matches": 79147
+   },
+   "shiv": {
+    "win": 51.7,
+    "matches": 116056
+   },
+   "ivy": {
+    "win": 44.0,
+    "matches": 94746
+   },
+   "warden": {
+    "win": 47.1,
+    "matches": 78307
+   },
+   "yamato": {
+    "win": 49.6,
+    "matches": 121987
+   },
+   "lash": {
+    "win": 45.8,
+    "matches": 158008
+   },
+   "viscous": {
+    "win": 51.1,
+    "matches": 60411
+   },
+   "pocket": {
+    "win": 52.5,
+    "matches": 87739
+   },
+   "mirage": {
+    "win": 52.2,
+    "matches": 55731
+   },
+   "vyper": {
+    "win": 50.5,
+    "matches": 73021
+   },
+   "sinclair": {
+    "win": 52.7,
+    "matches": 44074
+   },
+   "mina": {
+    "win": 52.2,
+    "matches": 188639
+   },
+   "drifter": {
+    "win": 46.1,
+    "matches": 204841
+   },
+   "infernus": {
+    "win": 47.5,
+    "matches": 172543
+   },
+   "seven": {
+    "win": 42.2,
+    "matches": 184961
+   },
+   "vindicta": {
+    "win": 48.6,
+    "matches": 155198
+   },
+   "lady-geist": {
+    "win": 43.0,
+    "matches": 138200
+   },
+   "abrams": {
+    "win": 44.3,
+    "matches": 142622
+   },
+   "wraith": {
+    "win": 46.6,
+    "matches": 193802
+   },
+   "mcginnis": {
+    "win": 46.2,
+    "matches": 62304
+   },
+   "paradox": {
+    "win": 50.2,
+    "matches": 139693
+   },
+   "dynamo": {
+    "win": 44.1,
+    "matches": 113702
+   },
+   "kelvin": {
+    "win": 41.9,
+    "matches": 69173
+   },
+   "haze": {
+    "win": 44.0,
+    "matches": 245058
+   },
+   "holliday": {
+    "win": 49.9,
+    "matches": 100469
+   },
+   "bebop": {
+    "win": 48.3,
+    "matches": 187297
+   },
+   "calico": {
+    "win": 49.1,
+    "matches": 70944
+   },
+   "grey-talon": {
+    "win": 49.6,
+    "matches": 86113
+   }
+  },
+  "paige": {
+   "victor": {
+    "win": 51.7,
+    "matches": 117339
+   },
+   "the-doorman": {
+    "win": 59.4,
+    "matches": 48090
+   },
+   "billy": {
+    "win": 57.1,
+    "matches": 138853
+   },
+   "graves": {
+    "win": 50.7,
+    "matches": 158334
+   },
+   "apollo": {
+    "win": 57.1,
+    "matches": 85621
+   },
+   "deadman-danny": {
+    "win": 53.4,
+    "matches": 114689
+   },
+   "rem": {
+    "win": 59.5,
+    "matches": 129426
+   },
+   "silver": {
+    "win": 60.2,
+    "matches": 103392
+   },
+   "celeste": {
+    "win": 58.4,
+    "matches": 103048
+   },
+   "rat-king": {
+    "win": 50.8,
+    "matches": 151990
+   },
+   "solomon": {
+    "win": 58.0,
+    "matches": 54141
+   },
+   "violet": {
+    "win": 55.9,
+    "matches": 122566
+   },
+   "nurse-harrow": {
+    "win": 54.3,
+    "matches": 138009
+   },
+   "baba": {
+    "win": 51.0,
+    "matches": 46732
+   },
+   "mo-and-krill": {
+    "win": 56.3,
+    "matches": 58790
+   },
+   "shiv": {
+    "win": 61.5,
+    "matches": 92403
+   },
+   "ivy": {
+    "win": 52.8,
+    "matches": 89152
+   },
+   "warden": {
+    "win": 56.0,
+    "matches": 36661
+   },
+   "yamato": {
+    "win": 59.4,
+    "matches": 74618
+   },
+   "lash": {
+    "win": 54.3,
+    "matches": 84856
+   },
+   "viscous": {
+    "win": 57.9,
+    "matches": 42165
+   },
+   "pocket": {
+    "win": 61.4,
+    "matches": 43180
+   },
+   "mirage": {
+    "win": 62.5,
+    "matches": 43310
+   },
+   "vyper": {
+    "win": 60.0,
+    "matches": 53066
+   },
+   "sinclair": {
+    "win": 60.1,
+    "matches": 35432
+   },
+   "mina": {
+    "win": 61.8,
+    "matches": 108771
+   },
+   "drifter": {
+    "win": 55.4,
+    "matches": 134478
+   },
+   "venator": {
+    "win": 60.0,
+    "matches": 124616
+   },
+   "infernus": {
+    "win": 56.8,
+    "matches": 139514
+   },
+   "seven": {
+    "win": 51.3,
+    "matches": 134844
+   },
+   "vindicta": {
+    "win": 56.7,
+    "matches": 86721
+   },
+   "lady-geist": {
+    "win": 52.4,
+    "matches": 97354
+   },
+   "abrams": {
+    "win": 53.8,
+    "matches": 113324
+   },
+   "wraith": {
+    "win": 55.9,
+    "matches": 130838
+   },
+   "mcginnis": {
+    "win": 57.1,
+    "matches": 60687
+   },
+   "paradox": {
+    "win": 59.3,
+    "matches": 77341
+   },
+   "dynamo": {
+    "win": 54.2,
+    "matches": 112191
+   },
+   "kelvin": {
+    "win": 50.9,
+    "matches": 50628
+   },
+   "haze": {
+    "win": 52.3,
+    "matches": 133877
+   },
+   "holliday": {
+    "win": 58.2,
+    "matches": 50129
+   },
+   "bebop": {
+    "win": 57.9,
+    "matches": 111565
+   },
+   "calico": {
+    "win": 57.9,
+    "matches": 47298
+   },
+   "grey-talon": {
+    "win": 58.4,
+    "matches": 50964
+   }
+  },
+  "the-doorman": {
+   "victor": {
+    "win": 41.2,
+    "matches": 56241
+   },
+   "paige": {
+    "win": 40.6,
+    "matches": 48090
+   },
+   "billy": {
+    "win": 47.6,
+    "matches": 68877
+   },
+   "graves": {
+    "win": 38.4,
+    "matches": 87098
+   },
+   "apollo": {
+    "win": 46.9,
+    "matches": 54604
+   },
+   "deadman-danny": {
+    "win": 43.0,
+    "matches": 67064
+   },
+   "rem": {
+    "win": 49.8,
+    "matches": 65804
+   },
+   "silver": {
+    "win": 50.3,
+    "matches": 59554
+   },
+   "celeste": {
+    "win": 47.9,
+    "matches": 59675
+   },
+   "rat-king": {
+    "win": 39.5,
+    "matches": 82592
+   },
+   "solomon": {
+    "win": 48.4,
+    "matches": 28596
+   },
+   "violet": {
+    "win": 44.7,
+    "matches": 59917
+   },
+   "nurse-harrow": {
+    "win": 44.4,
+    "matches": 70032
+   },
+   "baba": {
+    "win": 40.5,
+    "matches": 23561
+   },
+   "grey-talon": {
+    "win": 47.9,
+    "matches": 35942
+   },
+   "mo-and-krill": {
+    "win": 45.9,
+    "matches": 36053
+   },
+   "shiv": {
+    "win": 50.7,
+    "matches": 44438
+   },
+   "ivy": {
+    "win": 43.5,
+    "matches": 35944
+   },
+   "warden": {
+    "win": 45.8,
+    "matches": 30391
+   },
+   "yamato": {
+    "win": 49.0,
+    "matches": 51100
+   },
+   "lash": {
+    "win": 44.6,
+    "matches": 63309
+   },
+   "viscous": {
+    "win": 49.4,
+    "matches": 28047
+   },
+   "pocket": {
+    "win": 51.2,
+    "matches": 37167
+   },
+   "mirage": {
+    "win": 51.7,
+    "matches": 20193
+   },
+   "vyper": {
+    "win": 49.9,
+    "matches": 24241
+   },
+   "sinclair": {
+    "win": 50.5,
+    "matches": 19769
+   },
+   "mina": {
+    "win": 51.8,
+    "matches": 73892
+   },
+   "drifter": {
+    "win": 45.1,
+    "matches": 65859
+   },
+   "venator": {
+    "win": 49.3,
+    "matches": 75107
+   },
+   "infernus": {
+    "win": 47.5,
+    "matches": 61795
+   },
+   "seven": {
+    "win": 41.0,
+    "matches": 62459
+   },
+   "vindicta": {
+    "win": 47.4,
+    "matches": 60972
+   },
+   "lady-geist": {
+    "win": 41.3,
+    "matches": 46558
+   },
+   "abrams": {
+    "win": 43.4,
+    "matches": 63334
+   },
+   "wraith": {
+    "win": 45.9,
+    "matches": 60504
+   },
+   "mcginnis": {
+    "win": 45.4,
+    "matches": 19640
+   },
+   "paradox": {
+    "win": 49.3,
+    "matches": 59429
+   },
+   "dynamo": {
+    "win": 43.7,
+    "matches": 37559
+   },
+   "kelvin": {
+    "win": 40.9,
+    "matches": 28296
+   },
+   "haze": {
+    "win": 43.1,
+    "matches": 86271
+   },
+   "holliday": {
+    "win": 48.5,
+    "matches": 45308
+   },
+   "bebop": {
+    "win": 47.2,
+    "matches": 80817
+   },
+   "calico": {
+    "win": 48.0,
+    "matches": 26577
+   }
+  },
+  "billy": {
+   "victor": {
+    "win": 45.0,
+    "matches": 158161
+   },
+   "paige": {
+    "win": 42.8,
+    "matches": 138853
+   },
+   "the-doorman": {
+    "win": 52.4,
+    "matches": 68877
+   },
+   "graves": {
+    "win": 40.9,
+    "matches": 179409
+   },
+   "apollo": {
+    "win": 49.9,
+    "matches": 106803
+   },
+   "deadman-danny": {
+    "win": 45.6,
+    "matches": 115737
+   },
+   "rem": {
+    "win": 54.1,
+    "matches": 112758
+   },
+   "silver": {
+    "win": 52.1,
+    "matches": 140856
+   },
+   "celeste": {
+    "win": 50.3,
+    "matches": 122511
+   },
+   "rat-king": {
+    "win": 44.5,
+    "matches": 223094
+   },
+   "solomon": {
+    "win": 51.6,
+    "matches": 59800
+   },
+   "violet": {
+    "win": 49.3,
+    "matches": 119280
+   },
+   "nurse-harrow": {
+    "win": 47.2,
+    "matches": 103870
+   },
+   "baba": {
+    "win": 44.1,
+    "matches": 52897
+   },
+   "grey-talon": {
+    "win": 51.2,
+    "matches": 59367
+   },
+   "mo-and-krill": {
+    "win": 50.0,
+    "matches": 76608
+   },
+   "shiv": {
+    "win": 53.4,
+    "matches": 122990
+   },
+   "ivy": {
+    "win": 46.5,
+    "matches": 89144
+   },
+   "warden": {
+    "win": 48.8,
+    "matches": 58442
+   },
+   "yamato": {
+    "win": 52.1,
+    "matches": 107343
+   },
+   "lash": {
+    "win": 48.7,
+    "matches": 123708
+   },
+   "viscous": {
+    "win": 52.5,
+    "matches": 49660
+   },
+   "pocket": {
+    "win": 54.0,
+    "matches": 51110
+   },
+   "mirage": {
+    "win": 55.0,
+    "matches": 46207
+   },
+   "vyper": {
+    "win": 54.0,
+    "matches": 55567
+   },
+   "sinclair": {
+    "win": 55.1,
+    "matches": 42690
+   },
+   "mina": {
+    "win": 53.7,
+    "matches": 140088
+   },
+   "drifter": {
+    "win": 48.0,
+    "matches": 137990
+   },
+   "venator": {
+    "win": 52.3,
+    "matches": 170881
+   },
+   "infernus": {
+    "win": 50.2,
+    "matches": 150862
+   },
+   "seven": {
+    "win": 43.3,
+    "matches": 156517
+   },
+   "vindicta": {
+    "win": 49.6,
+    "matches": 97758
+   },
+   "lady-geist": {
+    "win": 45.3,
+    "matches": 121787
+   },
+   "abrams": {
+    "win": 47.1,
+    "matches": 160538
+   },
+   "wraith": {
+    "win": 49.9,
+    "matches": 145931
+   },
+   "mcginnis": {
+    "win": 48.5,
+    "matches": 51770
+   },
+   "paradox": {
+    "win": 53.0,
+    "matches": 104479
+   },
+   "dynamo": {
+    "win": 47.0,
+    "matches": 102377
+   },
+   "kelvin": {
+    "win": 44.3,
+    "matches": 55554
+   },
+   "haze": {
+    "win": 45.9,
+    "matches": 180083
+   },
+   "holliday": {
+    "win": 51.9,
+    "matches": 73400
+   },
+   "bebop": {
+    "win": 50.1,
+    "matches": 140508
+   },
+   "calico": {
+    "win": 51.5,
+    "matches": 49427
+   }
+  },
+  "graves": {
+   "victor": {
+    "win": 53.0,
+    "matches": 148552
+   },
+   "paige": {
+    "win": 49.3,
+    "matches": 158334
+   },
+   "the-doorman": {
+    "win": 61.6,
+    "matches": 87098
+   },
+   "billy": {
+    "win": 59.1,
+    "matches": 179409
+   },
+   "apollo": {
+    "win": 59.0,
+    "matches": 150116
+   },
+   "deadman-danny": {
+    "win": 55.4,
+    "matches": 182297
+   },
+   "rem": {
+    "win": 62.2,
+    "matches": 169322
+   },
+   "silver": {
+    "win": 62.9,
+    "matches": 153683
+   },
+   "celeste": {
+    "win": 58.2,
+    "matches": 181249
+   },
+   "rat-king": {
+    "win": 50.7,
+    "matches": 241436
+   },
+   "solomon": {
+    "win": 60.3,
+    "matches": 77371
+   },
+   "violet": {
+    "win": 56.9,
+    "matches": 181829
+   },
+   "nurse-harrow": {
+    "win": 55.4,
+    "matches": 170655
+   },
+   "baba": {
+    "win": 52.1,
+    "matches": 68426
+   },
+   "grey-talon": {
+    "win": 59.7,
+    "matches": 91121
+   },
+   "mo-and-krill": {
+    "win": 57.1,
+    "matches": 94898
+   },
+   "shiv": {
+    "win": 62.9,
+    "matches": 121987
+   },
+   "ivy": {
+    "win": 54.7,
+    "matches": 93221
+   },
+   "warden": {
+    "win": 57.6,
+    "matches": 71650
+   },
+   "yamato": {
+    "win": 60.8,
+    "matches": 134935
+   },
+   "lash": {
+    "win": 56.0,
+    "matches": 159141
+   },
+   "viscous": {
+    "win": 62.0,
+    "matches": 65796
+   },
+   "pocket": {
+    "win": 63.0,
+    "matches": 92885
+   },
+   "mirage": {
+    "win": 63.6,
+    "matches": 55988
+   },
+   "vyper": {
+    "win": 62.2,
+    "matches": 69191
+   },
+   "sinclair": {
+    "win": 61.6,
+    "matches": 54137
+   },
+   "mina": {
+    "win": 62.8,
+    "matches": 215543
+   },
+   "drifter": {
+    "win": 56.8,
+    "matches": 200998
+   },
+   "venator": {
+    "win": 60.8,
+    "matches": 214779
+   },
+   "infernus": {
+    "win": 58.0,
+    "matches": 187840
+   },
+   "seven": {
+    "win": 51.2,
+    "matches": 175664
+   },
+   "vindicta": {
+    "win": 58.5,
+    "matches": 170098
+   },
+   "lady-geist": {
+    "win": 53.1,
+    "matches": 125029
+   },
+   "abrams": {
+    "win": 55.7,
+    "matches": 159355
+   },
+   "wraith": {
+    "win": 56.4,
+    "matches": 169748
+   },
+   "mcginnis": {
+    "win": 54.7,
+    "matches": 109814
+   },
+   "paradox": {
+    "win": 61.5,
+    "matches": 148258
+   },
+   "dynamo": {
+    "win": 54.9,
+    "matches": 107757
+   },
+   "kelvin": {
+    "win": 52.5,
+    "matches": 67276
+   },
+   "haze": {
+    "win": 53.2,
+    "matches": 229466
+   },
+   "holliday": {
+    "win": 59.7,
+    "matches": 114951
+   },
+   "bebop": {
+    "win": 57.9,
+    "matches": 205524
+   },
+   "calico": {
+    "win": 59.5,
+    "matches": 76472
+   }
+  },
+  "apollo": {
+   "victor": {
+    "win": 44.7,
+    "matches": 89756
+   },
+   "paige": {
+    "win": 42.9,
+    "matches": 85621
+   },
+   "the-doorman": {
+    "win": 53.1,
+    "matches": 54604
+   },
+   "billy": {
+    "win": 50.1,
+    "matches": 106803
+   },
+   "graves": {
+    "win": 41.0,
+    "matches": 150116
+   },
+   "deadman-danny": {
+    "win": 47.8,
+    "matches": 122138
+   },
+   "rem": {
+    "win": 54.0,
+    "matches": 99583
+   },
+   "silver": {
+    "win": 53.5,
+    "matches": 96899
+   },
+   "celeste": {
+    "win": 50.6,
+    "matches": 113955
+   },
+   "rat-king": {
+    "win": 44.4,
+    "matches": 159782
+   },
+   "solomon": {
+    "win": 52.0,
+    "matches": 47639
+   },
+   "violet": {
+    "win": 48.5,
+    "matches": 106033
+   },
+   "nurse-harrow": {
+    "win": 48.2,
+    "matches": 105915
+   },
+   "baba": {
+    "win": 43.3,
+    "matches": 43823
+   },
+   "grey-talon": {
+    "win": 51.9,
+    "matches": 62939
+   },
+   "mo-and-krill": {
+    "win": 49.3,
+    "matches": 54178
+   },
+   "shiv": {
+    "win": 53.8,
+    "matches": 82729
+   },
+   "ivy": {
+    "win": 46.9,
+    "matches": 61397
+   },
+   "warden": {
+    "win": 48.7,
+    "matches": 43268
+   },
+   "yamato": {
+    "win": 51.7,
+    "matches": 89741
+   },
+   "lash": {
+    "win": 49.5,
+    "matches": 107441
+   },
+   "viscous": {
+    "win": 53.4,
+    "matches": 44362
+   },
+   "pocket": {
+    "win": 54.9,
+    "matches": 60830
+   },
+   "mirage": {
+    "win": 55.9,
+    "matches": 37106
+   },
+   "vyper": {
+    "win": 54.2,
+    "matches": 44700
+   },
+   "sinclair": {
+    "win": 53.8,
+    "matches": 33600
+   },
+   "mina": {
+    "win": 54.7,
+    "matches": 136495
+   },
+   "drifter": {
+    "win": 48.4,
+    "matches": 140842
+   },
+   "venator": {
+    "win": 52.5,
+    "matches": 136001
+   },
+   "infernus": {
+    "win": 50.3,
+    "matches": 116271
+   },
+   "seven": {
+    "win": 44.0,
+    "matches": 104902
+   },
+   "vindicta": {
+    "win": 51.8,
+    "matches": 104796
+   },
+   "lady-geist": {
+    "win": 45.0,
+    "matches": 81485
+   },
+   "abrams": {
+    "win": 47.0,
+    "matches": 97336
+   },
+   "wraith": {
+    "win": 49.8,
+    "matches": 108269
+   },
+   "mcginnis": {
+    "win": 48.6,
+    "matches": 43085
+   },
+   "paradox": {
+    "win": 53.9,
+    "matches": 100931
+   },
+   "dynamo": {
+    "win": 46.7,
+    "matches": 70284
+   },
+   "kelvin": {
+    "win": 45.2,
+    "matches": 45583
+   },
+   "haze": {
+    "win": 46.5,
+    "matches": 133919
+   },
+   "holliday": {
+    "win": 52.7,
+    "matches": 76591
+   },
+   "bebop": {
+    "win": 51.2,
+    "matches": 136407
+   },
+   "calico": {
+    "win": 51.7,
+    "matches": 52517
+   }
+  },
+  "deadman-danny": {
+   "victor": {
+    "win": 48.0,
+    "matches": 124524
+   },
+   "paige": {
+    "win": 46.6,
+    "matches": 114689
+   },
+   "the-doorman": {
+    "win": 57.0,
+    "matches": 67064
+   },
+   "billy": {
+    "win": 54.3,
+    "matches": 115737
+   },
+   "graves": {
+    "win": 44.5,
+    "matches": 182297
+   },
+   "apollo": {
+    "win": 52.2,
+    "matches": 122138
+   },
+   "rem": {
+    "win": 56.6,
+    "matches": 131481
+   },
+   "silver": {
+    "win": 57.3,
+    "matches": 124150
+   },
+   "celeste": {
+    "win": 54.1,
+    "matches": 136753
+   },
+   "rat-king": {
+    "win": 46.1,
+    "matches": 248142
+   },
+   "solomon": {
+    "win": 55.2,
+    "matches": 83415
+   },
+   "violet": {
+    "win": 50.6,
+    "matches": 205596
+   },
+   "nurse-harrow": {
+    "win": 51.6,
+    "matches": 180142
+   },
+   "baba": {
+    "win": 48.2,
+    "matches": 70212
+   },
+   "grey-talon": {
+    "win": 54.1,
+    "matches": 76823
+   },
+   "mo-and-krill": {
+    "win": 52.1,
+    "matches": 69869
+   },
+   "shiv": {
+    "win": 57.3,
+    "matches": 121445
+   },
+   "ivy": {
+    "win": 48.8,
+    "matches": 82504
+   },
+   "warden": {
+    "win": 53.9,
+    "matches": 60812
+   },
+   "yamato": {
+    "win": 53.8,
+    "matches": 116796
+   },
+   "lash": {
+    "win": 50.1,
+    "matches": 141555
+   },
+   "viscous": {
+    "win": 56.5,
+    "matches": 54232
+   },
+   "pocket": {
+    "win": 57.8,
+    "matches": 79071
+   },
+   "mirage": {
+    "win": 57.9,
+    "matches": 48763
+   },
+   "vyper": {
+    "win": 56.7,
+    "matches": 58184
+   },
+   "sinclair": {
+    "win": 57.5,
+    "matches": 41511
+   },
+   "mina": {
+    "win": 56.1,
+    "matches": 163878
+   },
+   "drifter": {
+    "win": 51.8,
+    "matches": 176365
+   },
+   "venator": {
+    "win": 55.5,
+    "matches": 179141
+   },
+   "infernus": {
+    "win": 53.2,
+    "matches": 149323
+   },
+   "seven": {
+    "win": 46.5,
+    "matches": 139648
+   },
+   "vindicta": {
+    "win": 51.4,
+    "matches": 128068
+   },
+   "lady-geist": {
+    "win": 49.3,
+    "matches": 110115
+   },
+   "abrams": {
+    "win": 50.6,
+    "matches": 121318
+   },
+   "wraith": {
+    "win": 51.0,
+    "matches": 147758
+   },
+   "mcginnis": {
+    "win": 50.8,
+    "matches": 52510
+   },
+   "paradox": {
+    "win": 56.1,
+    "matches": 124275
+   },
+   "dynamo": {
+    "win": 49.7,
+    "matches": 83646
+   },
+   "kelvin": {
+    "win": 45.5,
+    "matches": 57159
+   },
+   "haze": {
+    "win": 49.5,
+    "matches": 188049
+   },
+   "holliday": {
+    "win": 55.4,
+    "matches": 92588
+   },
+   "bebop": {
+    "win": 53.7,
+    "matches": 169358
+   },
+   "calico": {
+    "win": 54.3,
+    "matches": 66492
+   }
+  },
+  "rem": {
+   "victor": {
+    "win": 40.3,
+    "matches": 109512
+   },
+   "paige": {
+    "win": 40.5,
+    "matches": 129426
+   },
+   "the-doorman": {
+    "win": 50.2,
+    "matches": 65804
+   },
+   "billy": {
+    "win": 45.8,
+    "matches": 112758
+   },
+   "graves": {
+    "win": 37.8,
+    "matches": 169322
+   },
+   "apollo": {
+    "win": 46.0,
+    "matches": 99583
+   },
+   "deadman-danny": {
+    "win": 43.4,
+    "matches": 131481
+   },
+   "silver": {
+    "win": 49.0,
+    "matches": 117507
+   },
+   "celeste": {
+    "win": 47.0,
+    "matches": 116900
+   },
+   "rat-king": {
+    "win": 40.4,
+    "matches": 191555
+   },
+   "solomon": {
+    "win": 48.7,
+    "matches": 57924
+   },
+   "violet": {
+    "win": 45.0,
+    "matches": 122399
+   },
+   "nurse-harrow": {
+    "win": 44.9,
+    "matches": 139670
+   },
+   "baba": {
+    "win": 41.2,
+    "matches": 47593
+   },
+   "grey-talon": {
+    "win": 48.7,
+    "matches": 65420
+   },
+   "mo-and-krill": {
+    "win": 46.0,
+    "matches": 60324
+   },
+   "shiv": {
+    "win": 50.4,
+    "matches": 93359
+   },
+   "ivy": {
+    "win": 43.7,
+    "matches": 79983
+   },
+   "warden": {
+    "win": 45.2,
+    "matches": 51281
+   },
+   "yamato": {
+    "win": 47.9,
+    "matches": 96039
+   },
+   "lash": {
+    "win": 44.8,
+    "matches": 105901
+   },
+   "viscous": {
+    "win": 50.2,
+    "matches": 53517
+   },
+   "pocket": {
+    "win": 51.1,
+    "matches": 67421
+   },
+   "mirage": {
+    "win": 51.7,
+    "matches": 39593
+   },
+   "vyper": {
+    "win": 49.5,
+    "matches": 51721
+   },
+   "sinclair": {
+    "win": 51.3,
+    "matches": 37296
+   },
+   "mina": {
+    "win": 51.0,
+    "matches": 131202
+   },
+   "drifter": {
+    "win": 44.9,
+    "matches": 147941
+   },
+   "venator": {
+    "win": 48.8,
+    "matches": 130820
+   },
+   "infernus": {
+    "win": 46.0,
+    "matches": 130782
+   },
+   "seven": {
+    "win": 39.4,
+    "matches": 122191
+   },
+   "vindicta": {
+    "win": 47.2,
+    "matches": 123704
+   },
+   "lady-geist": {
+    "win": 41.6,
+    "matches": 97236
+   },
+   "abrams": {
+    "win": 42.7,
+    "matches": 104843
+   },
+   "wraith": {
+    "win": 45.3,
+    "matches": 121562
+   },
+   "mcginnis": {
+    "win": 45.3,
+    "matches": 53962
+   },
+   "paradox": {
+    "win": 49.8,
+    "matches": 104581
+   },
+   "dynamo": {
+    "win": 43.5,
+    "matches": 94813
+   },
+   "kelvin": {
+    "win": 41.4,
+    "matches": 53465
+   },
+   "haze": {
+    "win": 41.7,
+    "matches": 151437
+   },
+   "holliday": {
+    "win": 48.6,
+    "matches": 74373
+   },
+   "bebop": {
+    "win": 46.9,
+    "matches": 136535
+   },
+   "calico": {
+    "win": 47.7,
+    "matches": 53780
+   }
+  },
+  "silver": {
+   "victor": {
+    "win": 42.5,
+    "matches": 128422
+   },
+   "paige": {
+    "win": 39.8,
+    "matches": 103392
+   },
+   "the-doorman": {
+    "win": 49.6,
+    "matches": 59554
+   },
+   "billy": {
+    "win": 47.9,
+    "matches": 140856
+   },
+   "graves": {
+    "win": 37.1,
+    "matches": 153683
+   },
+   "apollo": {
+    "win": 46.5,
+    "matches": 96899
+   },
+   "deadman-danny": {
+    "win": 42.7,
+    "matches": 124150
+   },
+   "rem": {
+    "win": 51.0,
+    "matches": 117507
+   },
+   "celeste": {
+    "win": 47.5,
+    "matches": 119822
+   },
+   "rat-king": {
+    "win": 41.3,
+    "matches": 200994
+   },
+   "solomon": {
+    "win": 49.4,
+    "matches": 54559
+   },
+   "violet": {
+    "win": 46.2,
+    "matches": 120914
+   },
+   "nurse-harrow": {
+    "win": 45.0,
+    "matches": 116994
+   },
+   "baba": {
+    "win": 41.7,
+    "matches": 45997
+   },
+   "grey-talon": {
+    "win": 48.9,
+    "matches": 62133
+   },
+   "mo-and-krill": {
+    "win": 47.6,
+    "matches": 63078
+   },
+   "shiv": {
+    "win": 51.7,
+    "matches": 103167
+   },
+   "ivy": {
+    "win": 43.8,
+    "matches": 70537
+   },
+   "warden": {
+    "win": 46.4,
+    "matches": 49046
+   },
+   "yamato": {
+    "win": 49.4,
+    "matches": 88148
+   },
+   "lash": {
+    "win": 45.7,
+    "matches": 101182
+   },
+   "viscous": {
+    "win": 50.0,
+    "matches": 48710
+   },
+   "pocket": {
+    "win": 51.7,
+    "matches": 63274
+   },
+   "mirage": {
+    "win": 52.5,
+    "matches": 41305
+   },
+   "vyper": {
+    "win": 50.1,
+    "matches": 53396
+   },
+   "sinclair": {
+    "win": 51.7,
+    "matches": 35797
+   },
+   "mina": {
+    "win": 51.5,
+    "matches": 147350
+   },
+   "drifter": {
+    "win": 45.6,
+    "matches": 149484
+   },
+   "venator": {
+    "win": 49.5,
+    "matches": 155609
+   },
+   "infernus": {
+    "win": 47.8,
+    "matches": 130636
+   },
+   "seven": {
+    "win": 40.6,
+    "matches": 122335
+   },
+   "vindicta": {
+    "win": 48.0,
+    "matches": 119547
+   },
+   "lady-geist": {
+    "win": 43.4,
+    "matches": 90183
+   },
+   "abrams": {
+    "win": 44.9,
+    "matches": 122001
+   },
+   "wraith": {
+    "win": 46.4,
+    "matches": 122496
+   },
+   "mcginnis": {
+    "win": 45.7,
+    "matches": 52245
+   },
+   "paradox": {
+    "win": 50.3,
+    "matches": 95574
+   },
+   "dynamo": {
+    "win": 43.3,
+    "matches": 78159
+   },
+   "kelvin": {
+    "win": 42.7,
+    "matches": 47629
+   },
+   "haze": {
+    "win": 43.3,
+    "matches": 159925
+   },
+   "holliday": {
+    "win": 50.1,
+    "matches": 73618
+   },
+   "bebop": {
+    "win": 48.1,
+    "matches": 130224
+   },
+   "calico": {
+    "win": 49.0,
+    "matches": 52903
+   }
+  },
+  "celeste": {
+   "victor": {
+    "win": 43.1,
+    "matches": 107610
+   },
+   "paige": {
+    "win": 41.6,
+    "matches": 103048
+   },
+   "the-doorman": {
+    "win": 52.1,
+    "matches": 59675
+   },
+   "billy": {
+    "win": 49.7,
+    "matches": 122511
+   },
+   "graves": {
+    "win": 41.7,
+    "matches": 181249
+   },
+   "apollo": {
+    "win": 49.3,
+    "matches": 113955
+   },
+   "deadman-danny": {
+    "win": 45.9,
+    "matches": 136753
+   },
+   "rem": {
+    "win": 53.0,
+    "matches": 116900
+   },
+   "silver": {
+    "win": 52.5,
+    "matches": 119822
+   },
+   "rat-king": {
+    "win": 42.4,
+    "matches": 181429
+   },
+   "solomon": {
+    "win": 51.5,
+    "matches": 55079
+   },
+   "violet": {
+    "win": 47.5,
+    "matches": 133234
+   },
+   "nurse-harrow": {
+    "win": 46.6,
+    "matches": 116175
+   },
+   "baba": {
+    "win": 43.8,
+    "matches": 51800
+   },
+   "grey-talon": {
+    "win": 50.6,
+    "matches": 67426
+   },
+   "mo-and-krill": {
+    "win": 48.8,
+    "matches": 60854
+   },
+   "shiv": {
+    "win": 52.2,
+    "matches": 90715
+   },
+   "ivy": {
+    "win": 45.6,
+    "matches": 68736
+   },
+   "warden": {
+    "win": 48.0,
+    "matches": 51643
+   },
+   "yamato": {
+    "win": 51.4,
+    "matches": 106723
+   },
+   "lash": {
+    "win": 47.5,
+    "matches": 115079
+   },
+   "viscous": {
+    "win": 52.1,
+    "matches": 48620
+   },
+   "pocket": {
+    "win": 54.1,
+    "matches": 68710
+   },
+   "mirage": {
+    "win": 53.8,
+    "matches": 42026
+   },
+   "vyper": {
+    "win": 52.4,
+    "matches": 52956
+   },
+   "sinclair": {
+    "win": 52.9,
+    "matches": 36893
+   },
+   "mina": {
+    "win": 53.3,
+    "matches": 171379
+   },
+   "drifter": {
+    "win": 46.8,
+    "matches": 154229
+   },
+   "venator": {
+    "win": 51.2,
+    "matches": 152728
+   },
+   "infernus": {
+    "win": 48.6,
+    "matches": 133212
+   },
+   "seven": {
+    "win": 42.5,
+    "matches": 129098
+   },
+   "vindicta": {
+    "win": 49.2,
+    "matches": 118447
+   },
+   "lady-geist": {
+    "win": 44.2,
+    "matches": 98453
+   },
+   "abrams": {
+    "win": 45.8,
+    "matches": 109994
+   },
+   "wraith": {
+    "win": 48.1,
+    "matches": 127499
+   },
+   "mcginnis": {
+    "win": 48.2,
+    "matches": 50090
+   },
+   "paradox": {
+    "win": 51.9,
+    "matches": 110068
+   },
+   "dynamo": {
+    "win": 46.5,
+    "matches": 81107
+   },
+   "kelvin": {
+    "win": 43.6,
+    "matches": 50966
+   },
+   "haze": {
+    "win": 44.3,
+    "matches": 159030
+   },
+   "holliday": {
+    "win": 51.1,
+    "matches": 82181
+   },
+   "bebop": {
+    "win": 49.5,
+    "matches": 147012
+   },
+   "calico": {
+    "win": 50.0,
+    "matches": 56890
+   }
+  },
+  "rat-king": {
+   "victor": {
+    "win": 49.9,
+    "matches": 223943
+   },
+   "paige": {
+    "win": 49.2,
+    "matches": 151990
+   },
+   "the-doorman": {
+    "win": 60.5,
+    "matches": 82592
+   },
+   "billy": {
+    "win": 55.5,
+    "matches": 223094
+   },
+   "graves": {
+    "win": 49.3,
+    "matches": 241436
+   },
+   "apollo": {
+    "win": 55.6,
+    "matches": 159782
+   },
+   "deadman-danny": {
+    "win": 53.9,
+    "matches": 248142
+   },
+   "rem": {
+    "win": 59.6,
+    "matches": 191555
+   },
+   "silver": {
+    "win": 58.6,
+    "matches": 200994
+   },
+   "celeste": {
+    "win": 57.6,
+    "matches": 181429
+   },
+   "solomon": {
+    "win": 60.0,
+    "matches": 91671
+   },
+   "violet": {
+    "win": 56.2,
+    "matches": 205698
+   },
+   "nurse-harrow": {
+    "win": 53.3,
+    "matches": 244472
+   },
+   "baba": {
+    "win": 53.3,
+    "matches": 81585
+   },
+   "grey-talon": {
+    "win": 57.3,
+    "matches": 102231
+   },
+   "mo-and-krill": {
+    "win": 54.7,
+    "matches": 116338
+   },
+   "shiv": {
+    "win": 58.4,
+    "matches": 187990
+   },
+   "ivy": {
+    "win": 52.5,
+    "matches": 103376
+   },
+   "warden": {
+    "win": 55.9,
+    "matches": 87260
+   },
+   "yamato": {
+    "win": 57.2,
+    "matches": 180802
+   },
+   "lash": {
+    "win": 54.9,
+    "matches": 149655
+   },
+   "viscous": {
+    "win": 59.8,
+    "matches": 76138
+   },
+   "pocket": {
+    "win": 61.0,
+    "matches": 101660
+   },
+   "mirage": {
+    "win": 61.2,
+    "matches": 56750
+   },
+   "vyper": {
+    "win": 58.3,
+    "matches": 77653
+   },
+   "sinclair": {
+    "win": 59.6,
+    "matches": 53563
+   },
+   "mina": {
+    "win": 61.4,
+    "matches": 186639
+   },
+   "drifter": {
+    "win": 54.2,
+    "matches": 242480
+   },
+   "venator": {
+    "win": 59.7,
+    "matches": 210822
+   },
+   "infernus": {
+    "win": 55.5,
+    "matches": 191232
+   },
+   "seven": {
+    "win": 50.1,
+    "matches": 171493
+   },
+   "vindicta": {
+    "win": 55.6,
+    "matches": 193338
+   },
+   "lady-geist": {
+    "win": 51.3,
+    "matches": 178383
+   },
+   "abrams": {
+    "win": 51.9,
+    "matches": 206351
+   },
+   "wraith": {
+    "win": 54.2,
+    "matches": 183922
+   },
+   "mcginnis": {
+    "win": 56.5,
+    "matches": 78198
+   },
+   "paradox": {
+    "win": 59.1,
+    "matches": 146712
+   },
+   "dynamo": {
+    "win": 53.2,
+    "matches": 111677
+   },
+   "kelvin": {
+    "win": 50.5,
+    "matches": 75705
+   },
+   "haze": {
+    "win": 51.1,
+    "matches": 210169
+   },
+   "holliday": {
+    "win": 58.4,
+    "matches": 115470
+   },
+   "bebop": {
+    "win": 56.9,
+    "matches": 207331
+   },
+   "calico": {
+    "win": 55.9,
+    "matches": 88044
+   }
+  },
+  "solomon": {
+   "victor": {
+    "win": 42.5,
+    "matches": 55474
+   },
+   "paige": {
+    "win": 42.0,
+    "matches": 54141
+   },
+   "the-doorman": {
+    "win": 51.6,
+    "matches": 28596
+   },
+   "billy": {
+    "win": 48.4,
+    "matches": 59800
+   },
+   "graves": {
+    "win": 39.7,
+    "matches": 77371
+   },
+   "apollo": {
+    "win": 48.0,
+    "matches": 47639
+   },
+   "deadman-danny": {
+    "win": 44.8,
+    "matches": 83415
+   },
+   "rem": {
+    "win": 51.2,
+    "matches": 57924
+   },
+   "silver": {
+    "win": 50.6,
+    "matches": 54559
+   },
+   "celeste": {
+    "win": 48.5,
+    "matches": 55079
+   },
+   "rat-king": {
+    "win": 40.0,
+    "matches": 91671
+   },
+   "violet": {
+    "win": 46.4,
+    "matches": 82375
+   },
+   "nurse-harrow": {
+    "win": 45.8,
+    "matches": 73082
+   },
+   "baba": {
+    "win": 42.4,
+    "matches": 29660
+   },
+   "grey-talon": {
+    "win": 49.2,
+    "matches": 30049
+   },
+   "mo-and-krill": {
+    "win": 47.4,
+    "matches": 32671
+   },
+   "shiv": {
+    "win": 52.3,
+    "matches": 48899
+   },
+   "ivy": {
+    "win": 44.9,
+    "matches": 36475
+   },
+   "warden": {
+    "win": 47.7,
+    "matches": 26265
+   },
+   "yamato": {
+    "win": 50.0,
+    "matches": 45617
+   },
+   "lash": {
+    "win": 46.1,
+    "matches": 55774
+   },
+   "viscous": {
+    "win": 50.7,
+    "matches": 24254
+   },
+   "pocket": {
+    "win": 53.2,
+    "matches": 31083
+   },
+   "mirage": {
+    "win": 53.5,
+    "matches": 20171
+   },
+   "vyper": {
+    "win": 50.5,
+    "matches": 25122
+   },
+   "sinclair": {
+    "win": 52.8,
+    "matches": 16338
+   },
+   "mina": {
+    "win": 52.0,
+    "matches": 64589
+   },
+   "drifter": {
+    "win": 46.2,
+    "matches": 68954
+   },
+   "venator": {
+    "win": 50.2,
+    "matches": 69631
+   },
+   "infernus": {
+    "win": 48.3,
+    "matches": 61590
+   },
+   "seven": {
+    "win": 42.6,
+    "matches": 59837
+   },
+   "vindicta": {
+    "win": 47.5,
+    "matches": 50100
+   },
+   "lady-geist": {
+    "win": 43.9,
+    "matches": 45496
+   },
+   "abrams": {
+    "win": 44.4,
+    "matches": 55529
+   },
+   "wraith": {
+    "win": 46.2,
+    "matches": 61931
+   },
+   "mcginnis": {
+    "win": 47.7,
+    "matches": 21927
+   },
+   "paradox": {
+    "win": 50.6,
+    "matches": 48040
+   },
+   "dynamo": {
+    "win": 45.6,
+    "matches": 42019
+   },
+   "kelvin": {
+    "win": 41.9,
+    "matches": 25383
+   },
+   "haze": {
+    "win": 44.0,
+    "matches": 78786
+   },
+   "holliday": {
+    "win": 50.1,
+    "matches": 35314
+   },
+   "bebop": {
+    "win": 49.3,
+    "matches": 65428
+   },
+   "calico": {
+    "win": 49.3,
+    "matches": 25116
+   }
+  },
+  "violet": {
+   "victor": {
+    "win": 44.9,
+    "matches": 120624
+   },
+   "paige": {
+    "win": 44.1,
+    "matches": 122566
+   },
+   "the-doorman": {
+    "win": 55.3,
+    "matches": 59917
+   },
+   "billy": {
+    "win": 50.7,
+    "matches": 119280
+   },
+   "graves": {
+    "win": 43.1,
+    "matches": 181829
+   },
+   "apollo": {
+    "win": 51.5,
+    "matches": 106033
+   },
+   "deadman-danny": {
+    "win": 49.4,
+    "matches": 205596
+   },
+   "rem": {
+    "win": 55.0,
+    "matches": 122399
+   },
+   "silver": {
+    "win": 53.8,
+    "matches": 120914
+   },
+   "celeste": {
+    "win": 52.5,
+    "matches": 133234
+   },
+   "rat-king": {
+    "win": 43.8,
+    "matches": 205698
+   },
+   "solomon": {
+    "win": 53.6,
+    "matches": 82375
+   },
+   "nurse-harrow": {
+    "win": 49.6,
+    "matches": 156965
+   },
+   "baba": {
+    "win": 45.1,
+    "matches": 75308
+   },
+   "grey-talon": {
+    "win": 52.6,
+    "matches": 66697
+   },
+   "mo-and-krill": {
+    "win": 49.7,
+    "matches": 66761
+   },
+   "shiv": {
+    "win": 54.4,
+    "matches": 110846
+   },
+   "ivy": {
+    "win": 46.4,
+    "matches": 80897
+   },
+   "warden": {
+    "win": 50.0,
+    "matches": 54175
+   },
+   "yamato": {
+    "win": 53.3,
+    "matches": 106423
+   },
+   "lash": {
+    "win": 49.2,
+    "matches": 125016
+   },
+   "viscous": {
+    "win": 54.1,
+    "matches": 48960
+   },
+   "pocket": {
+    "win": 55.3,
+    "matches": 75320
+   },
+   "mirage": {
+    "win": 55.5,
+    "matches": 48092
+   },
+   "vyper": {
+    "win": 53.3,
+    "matches": 54210
+   },
+   "sinclair": {
+    "win": 54.4,
+    "matches": 36336
+   },
+   "mina": {
+    "win": 55.1,
+    "matches": 163274
+   },
+   "drifter": {
+    "win": 49.1,
+    "matches": 152303
+   },
+   "venator": {
+    "win": 52.8,
+    "matches": 156005
+   },
+   "infernus": {
+    "win": 50.5,
+    "matches": 149623
+   },
+   "seven": {
+    "win": 46.2,
+    "matches": 131374
+   },
+   "vindicta": {
+    "win": 51.3,
+    "matches": 119602
+   },
+   "lady-geist": {
+    "win": 46.8,
+    "matches": 100333
+   },
+   "abrams": {
+    "win": 47.3,
+    "matches": 113344
+   },
+   "wraith": {
+    "win": 49.0,
+    "matches": 140011
+   },
+   "mcginnis": {
+    "win": 49.9,
+    "matches": 47579
+   },
+   "paradox": {
+    "win": 54.1,
+    "matches": 108171
+   },
+   "dynamo": {
+    "win": 47.4,
+    "matches": 89888
+   },
+   "kelvin": {
+    "win": 44.3,
+    "matches": 54306
+   },
+   "haze": {
+    "win": 47.3,
+    "matches": 177436
+   },
+   "holliday": {
+    "win": 53.1,
+    "matches": 75811
+   },
+   "bebop": {
+    "win": 50.9,
+    "matches": 136949
+   },
+   "calico": {
+    "win": 50.9,
+    "matches": 55807
+   }
+  },
+  "nurse-harrow": {
+   "victor": {
+    "win": 47.1,
+    "matches": 113281
+   },
+   "paige": {
+    "win": 45.7,
+    "matches": 138009
+   },
+   "the-doorman": {
+    "win": 55.5,
+    "matches": 70032
+   },
+   "billy": {
+    "win": 52.8,
+    "matches": 103870
+   },
+   "graves": {
+    "win": 44.6,
+    "matches": 170655
+   },
+   "apollo": {
+    "win": 51.8,
+    "matches": 105915
+   },
+   "deadman-danny": {
+    "win": 48.4,
+    "matches": 180142
+   },
+   "rem": {
+    "win": 55.1,
+    "matches": 139670
+   },
+   "silver": {
+    "win": 55.0,
+    "matches": 116994
+   },
+   "celeste": {
+    "win": 53.4,
+    "matches": 116175
+   },
+   "rat-king": {
+    "win": 46.7,
+    "matches": 244472
+   },
+   "solomon": {
+    "win": 54.2,
+    "matches": 73082
+   },
+   "violet": {
+    "win": 50.4,
+    "matches": 156965
+   },
+   "baba": {
+    "win": 45.9,
+    "matches": 58767
+   },
+   "grey-talon": {
+    "win": 53.9,
+    "matches": 73643
+   },
+   "mo-and-krill": {
+    "win": 51.7,
+    "matches": 66449
+   },
+   "shiv": {
+    "win": 55.9,
+    "matches": 114338
+   },
+   "ivy": {
+    "win": 48.4,
+    "matches": 92433
+   },
+   "warden": {
+    "win": 52.2,
+    "matches": 53934
+   },
+   "yamato": {
+    "win": 53.9,
+    "matches": 103231
+   },
+   "lash": {
+    "win": 49.8,
+    "matches": 118507
+   },
+   "viscous": {
+    "win": 55.4,
+    "matches": 56489
+   },
+   "pocket": {
+    "win": 56.4,
+    "matches": 73903
+   },
+   "mirage": {
+    "win": 57.4,
+    "matches": 43072
+   },
+   "vyper": {
+    "win": 54.4,
+    "matches": 52673
+   },
+   "sinclair": {
+    "win": 54.8,
+    "matches": 40642
+   },
+   "mina": {
+    "win": 57.1,
+    "matches": 129556
+   },
+   "drifter": {
+    "win": 50.5,
+    "matches": 163440
+   },
+   "venator": {
+    "win": 55.5,
+    "matches": 136222
+   },
+   "infernus": {
+    "win": 51.6,
+    "matches": 135518
+   },
+   "seven": {
+    "win": 46.3,
+    "matches": 115118
+   },
+   "vindicta": {
+    "win": 52.2,
+    "matches": 126659
+   },
+   "lady-geist": {
+    "win": 48.5,
+    "matches": 104977
+   },
+   "abrams": {
+    "win": 49.3,
+    "matches": 108919
+   },
+   "wraith": {
+    "win": 50.6,
+    "matches": 130048
+   },
+   "mcginnis": {
+    "win": 50.9,
+    "matches": 53880
+   },
+   "paradox": {
+    "win": 55.3,
+    "matches": 115172
+   },
+   "dynamo": {
+    "win": 49.7,
+    "matches": 101274
+   },
+   "kelvin": {
+    "win": 47.1,
+    "matches": 63904
+   },
+   "haze": {
+    "win": 47.9,
+    "matches": 157487
+   },
+   "holliday": {
+    "win": 53.8,
+    "matches": 83923
+   },
+   "bebop": {
+    "win": 52.7,
+    "matches": 151306
+   },
+   "calico": {
+    "win": 52.2,
+    "matches": 63053
+   }
+  },
+  "baba": {
+   "victor": {
+    "win": 51.3,
+    "matches": 49162
+   },
+   "paige": {
+    "win": 49.0,
+    "matches": 46732
+   },
+   "the-doorman": {
+    "win": 59.5,
+    "matches": 23561
+   },
+   "billy": {
+    "win": 55.8,
+    "matches": 52897
+   },
+   "graves": {
+    "win": 47.9,
+    "matches": 68426
+   },
+   "apollo": {
+    "win": 56.7,
+    "matches": 43823
+   },
+   "deadman-danny": {
+    "win": 51.8,
+    "matches": 70212
+   },
+   "rem": {
+    "win": 58.8,
+    "matches": 47593
+   },
+   "silver": {
+    "win": 58.3,
+    "matches": 45997
+   },
+   "celeste": {
+    "win": 56.2,
+    "matches": 51800
+   },
+   "rat-king": {
+    "win": 46.6,
+    "matches": 81585
+   },
+   "solomon": {
+    "win": 57.5,
+    "matches": 29660
+   },
+   "violet": {
+    "win": 54.8,
+    "matches": 75308
+   },
+   "nurse-harrow": {
+    "win": 54.1,
+    "matches": 58767
+   },
+   "grey-talon": {
+    "win": 56.4,
+    "matches": 27157
+   },
+   "mo-and-krill": {
+    "win": 56.8,
+    "matches": 26629
+   },
+   "shiv": {
+    "win": 59.0,
+    "matches": 44065
+   },
+   "ivy": {
+    "win": 51.9,
+    "matches": 33321
+   },
+   "warden": {
+    "win": 55.0,
+    "matches": 21329
+   },
+   "yamato": {
+    "win": 56.8,
+    "matches": 38911
+   },
+   "lash": {
+    "win": 54.5,
+    "matches": 47845
+   },
+   "viscous": {
+    "win": 58.3,
+    "matches": 21626
+   },
+   "pocket": {
+    "win": 59.7,
+    "matches": 29028
+   },
+   "mirage": {
+    "win": 60.3,
+    "matches": 19270
+   },
+   "vyper": {
+    "win": 57.1,
+    "matches": 22268
+   },
+   "sinclair": {
+    "win": 60.2,
+    "matches": 14874
+   },
+   "mina": {
+    "win": 59.3,
+    "matches": 61257
+   },
+   "drifter": {
+    "win": 54.7,
+    "matches": 65128
+   },
+   "venator": {
+    "win": 56.2,
+    "matches": 63005
+   },
+   "infernus": {
+    "win": 54.6,
+    "matches": 59183
+   },
+   "seven": {
+    "win": 48.5,
+    "matches": 52425
+   },
+   "vindicta": {
+    "win": 53.0,
+    "matches": 45523
+   },
+   "lady-geist": {
+    "win": 52.3,
+    "matches": 40829
+   },
+   "abrams": {
+    "win": 53.2,
+    "matches": 47734
+   },
+   "wraith": {
+    "win": 53.4,
+    "matches": 54784
+   },
+   "mcginnis": {
+    "win": 53.7,
+    "matches": 21856
+   },
+   "paradox": {
+    "win": 58.1,
+    "matches": 42474
+   },
+   "dynamo": {
+    "win": 52.1,
+    "matches": 39897
+   },
+   "kelvin": {
+    "win": 50.4,
+    "matches": 24253
+   },
+   "haze": {
+    "win": 49.9,
+    "matches": 67010
+   },
+   "holliday": {
+    "win": 57.6,
+    "matches": 29675
+   },
+   "bebop": {
+    "win": 56.2,
+    "matches": 57658
+   },
+   "calico": {
+    "win": 57.4,
+    "matches": 22995
+   }
+  },
+  "infernus": {
+   "paige": {
+    "win": 43.1,
+    "matches": 139514
+   },
+   "the-doorman": {
+    "win": 52.5,
+    "matches": 61795
+   },
+   "billy": {
+    "win": 49.8,
+    "matches": 150862
+   },
+   "graves": {
+    "win": 42.0,
+    "matches": 187840
+   },
+   "apollo": {
+    "win": 49.6,
+    "matches": 116271
+   },
+   "deadman-danny": {
+    "win": 46.8,
+    "matches": 149323
+   },
+   "rem": {
+    "win": 54.0,
+    "matches": 130782
+   },
+   "silver": {
+    "win": 52.2,
+    "matches": 130636
+   },
+   "celeste": {
+    "win": 51.4,
+    "matches": 133212
+   },
+   "rat-king": {
+    "win": 44.5,
+    "matches": 191232
+   },
+   "solomon": {
+    "win": 51.7,
+    "matches": 61590
+   },
+   "violet": {
+    "win": 49.5,
+    "matches": 149623
+   },
+   "nurse-harrow": {
+    "win": 48.4,
+    "matches": 135518
+   },
+   "baba": {
+    "win": 45.4,
+    "matches": 59183
+   },
+   "mo-and-krill": {
+    "win": 51.4,
+    "matches": 72073
+   },
+   "shiv": {
+    "win": 54.0,
+    "matches": 120907
+   },
+   "ivy": {
+    "win": 46.9,
+    "matches": 98909
+   },
+   "warden": {
+    "win": 51.0,
+    "matches": 65518
+   },
+   "yamato": {
+    "win": 51.5,
+    "matches": 106242
+   },
+   "lash": {
+    "win": 48.1,
+    "matches": 119643
+   },
+   "viscous": {
+    "win": 52.5,
+    "matches": 57951
+   },
+   "pocket": {
+    "win": 54.5,
+    "matches": 66758
+   },
+   "mirage": {
+    "win": 54.4,
+    "matches": 54578
+   },
+   "vyper": {
+    "win": 53.1,
+    "matches": 65022
+   },
+   "sinclair": {
+    "win": 54.7,
+    "matches": 44251
+   },
+   "mina": {
+    "win": 53.7,
+    "matches": 156483
+   },
+   "drifter": {
+    "win": 48.4,
+    "matches": 176600
+   },
+   "venator": {
+    "win": 52.5,
+    "matches": 172543
+   },
+   "victor": {
+    "win": 45.5,
+    "matches": 145653
+   },
+   "seven": {
+    "win": 45.1,
+    "matches": 166521
+   },
+   "vindicta": {
+    "win": 50.1,
+    "matches": 116867
+   },
+   "lady-geist": {
+    "win": 46.1,
+    "matches": 128475
+   },
+   "abrams": {
+    "win": 46.9,
+    "matches": 134720
+   },
+   "wraith": {
+    "win": 48.9,
+    "matches": 169163
+   },
+   "mcginnis": {
+    "win": 50.1,
+    "matches": 61112
+   },
+   "paradox": {
+    "win": 52.3,
+    "matches": 96278
+   },
+   "dynamo": {
+    "win": 47.6,
+    "matches": 124810
+   },
+   "kelvin": {
+    "win": 45.7,
+    "matches": 68384
+   },
+   "haze": {
+    "win": 45.4,
+    "matches": 197533
+   },
+   "holliday": {
+    "win": 51.6,
+    "matches": 65480
+   },
+   "bebop": {
+    "win": 51.0,
+    "matches": 141675
+   },
+   "calico": {
+    "win": 50.2,
+    "matches": 62039
+   },
+   "grey-talon": {
+    "win": 51.0,
+    "matches": 70622
+   }
+  },
+  "seven": {
+   "paige": {
+    "win": 48.7,
+    "matches": 134844
+   },
+   "the-doorman": {
+    "win": 59.0,
+    "matches": 62459
+   },
+   "billy": {
+    "win": 56.7,
+    "matches": 156517
+   },
+   "graves": {
+    "win": 48.8,
+    "matches": 175664
+   },
+   "apollo": {
+    "win": 56.0,
+    "matches": 104902
+   },
+   "deadman-danny": {
+    "win": 53.5,
+    "matches": 139648
+   },
+   "rem": {
+    "win": 60.6,
+    "matches": 122191
+   },
+   "silver": {
+    "win": 59.4,
+    "matches": 122335
+   },
+   "celeste": {
+    "win": 57.5,
+    "matches": 129098
+   },
+   "rat-king": {
+    "win": 49.9,
+    "matches": 171493
+   },
+   "solomon": {
+    "win": 57.4,
+    "matches": 59837
+   },
+   "violet": {
+    "win": 53.8,
+    "matches": 131374
+   },
+   "nurse-harrow": {
+    "win": 53.7,
+    "matches": 115118
+   },
+   "baba": {
+    "win": 51.5,
+    "matches": 52425
+   },
+   "mo-and-krill": {
+    "win": 56.4,
+    "matches": 66472
+   },
+   "shiv": {
+    "win": 60.2,
+    "matches": 95616
+   },
+   "ivy": {
+    "win": 52.8,
+    "matches": 86527
+   },
+   "warden": {
+    "win": 55.4,
+    "matches": 53822
+   },
+   "yamato": {
+    "win": 58.3,
+    "matches": 95357
+   },
+   "lash": {
+    "win": 54.4,
+    "matches": 112406
+   },
+   "viscous": {
+    "win": 59.0,
+    "matches": 48722
+   },
+   "pocket": {
+    "win": 60.8,
+    "matches": 61165
+   },
+   "mirage": {
+    "win": 59.9,
+    "matches": 48799
+   },
+   "vyper": {
+    "win": 58.6,
+    "matches": 63644
+   },
+   "sinclair": {
+    "win": 58.8,
+    "matches": 43061
+   },
+   "mina": {
+    "win": 59.6,
+    "matches": 147337
+   },
+   "drifter": {
+    "win": 54.3,
+    "matches": 173849
+   },
+   "venator": {
+    "win": 57.8,
+    "matches": 184961
+   },
+   "victor": {
+    "win": 50.6,
+    "matches": 148263
+   },
+   "infernus": {
+    "win": 54.9,
+    "matches": 166521
+   },
+   "vindicta": {
+    "win": 54.6,
+    "matches": 104838
+   },
+   "lady-geist": {
+    "win": 51.1,
+    "matches": 119533
+   },
+   "abrams": {
+    "win": 53.4,
+    "matches": 121797
+   },
+   "wraith": {
+    "win": 53.8,
+    "matches": 154714
+   },
+   "mcginnis": {
+    "win": 56.6,
+    "matches": 60746
+   },
+   "paradox": {
+    "win": 57.6,
+    "matches": 83774
+   },
+   "dynamo": {
+    "win": 54.2,
+    "matches": 100304
+   },
+   "kelvin": {
+    "win": 50.8,
+    "matches": 54296
+   },
+   "haze": {
+    "win": 50.7,
+    "matches": 191514
+   },
+   "holliday": {
+    "win": 57.4,
+    "matches": 60026
+   },
+   "bebop": {
+    "win": 56.4,
+    "matches": 134252
+   },
+   "calico": {
+    "win": 56.1,
+    "matches": 55455
+   },
+   "grey-talon": {
+    "win": 56.6,
+    "matches": 60083
+   }
+  },
+  "vindicta": {
+   "paige": {
+    "win": 43.3,
+    "matches": 86721
+   },
+   "the-doorman": {
+    "win": 52.6,
+    "matches": 60972
+   },
+   "billy": {
+    "win": 50.3,
+    "matches": 97758
+   },
+   "graves": {
+    "win": 41.5,
+    "matches": 170098
+   },
+   "apollo": {
+    "win": 48.2,
+    "matches": 104796
+   },
+   "deadman-danny": {
+    "win": 48.6,
+    "matches": 128068
+   },
+   "rem": {
+    "win": 52.8,
+    "matches": 123704
+   },
+   "silver": {
+    "win": 52.0,
+    "matches": 119547
+   },
+   "celeste": {
+    "win": 50.7,
+    "matches": 118447
+   },
+   "rat-king": {
+    "win": 44.4,
+    "matches": 193338
+   },
+   "solomon": {
+    "win": 52.5,
+    "matches": 50100
+   },
+   "violet": {
+    "win": 48.7,
+    "matches": 119602
+   },
+   "nurse-harrow": {
+    "win": 47.8,
+    "matches": 126659
+   },
+   "baba": {
+    "win": 47.0,
+    "matches": 45523
+   },
+   "mo-and-krill": {
+    "win": 51.6,
+    "matches": 49660
+   },
+   "shiv": {
+    "win": 54.7,
+    "matches": 77164
+   },
+   "ivy": {
+    "win": 47.1,
+    "matches": 53658
+   },
+   "warden": {
+    "win": 50.4,
+    "matches": 61438
+   },
+   "yamato": {
+    "win": 50.7,
+    "matches": 104083
+   },
+   "lash": {
+    "win": 48.7,
+    "matches": 111812
+   },
+   "viscous": {
+    "win": 53.5,
+    "matches": 48064
+   },
+   "pocket": {
+    "win": 55.5,
+    "matches": 79660
+   },
+   "mirage": {
+    "win": 54.0,
+    "matches": 31623
+   },
+   "vyper": {
+    "win": 54.0,
+    "matches": 43834
+   },
+   "sinclair": {
+    "win": 54.2,
+    "matches": 38212
+   },
+   "mina": {
+    "win": 53.3,
+    "matches": 145593
+   },
+   "drifter": {
+    "win": 48.2,
+    "matches": 123286
+   },
+   "venator": {
+    "win": 51.4,
+    "matches": 155198
+   },
+   "victor": {
+    "win": 45.9,
+    "matches": 95884
+   },
+   "infernus": {
+    "win": 49.8,
+    "matches": 116867
+   },
+   "seven": {
+    "win": 45.4,
+    "matches": 104838
+   },
+   "lady-geist": {
+    "win": 46.2,
+    "matches": 79226
+   },
+   "abrams": {
+    "win": 47.7,
+    "matches": 90539
+   },
+   "wraith": {
+    "win": 49.0,
+    "matches": 106123
+   },
+   "mcginnis": {
+    "win": 48.3,
+    "matches": 38974
+   },
+   "paradox": {
+    "win": 50.8,
+    "matches": 130832
+   },
+   "dynamo": {
+    "win": 48.8,
+    "matches": 50796
+   },
+   "kelvin": {
+    "win": 44.5,
+    "matches": 51736
+   },
+   "haze": {
+    "win": 45.7,
+    "matches": 180559
+   },
+   "holliday": {
+    "win": 51.2,
+    "matches": 91506
+   },
+   "bebop": {
+    "win": 50.4,
+    "matches": 150733
+   },
+   "calico": {
+    "win": 50.7,
+    "matches": 49766
+   },
+   "grey-talon": {
+    "win": 50.7,
+    "matches": 73694
+   }
+  },
+  "lady-geist": {
+   "paige": {
+    "win": 47.6,
+    "matches": 97354
+   },
+   "the-doorman": {
+    "win": 58.6,
+    "matches": 46558
+   },
+   "billy": {
+    "win": 54.7,
+    "matches": 121787
+   },
+   "graves": {
+    "win": 46.9,
+    "matches": 125029
+   },
+   "apollo": {
+    "win": 55.0,
+    "matches": 81485
+   },
+   "deadman-danny": {
+    "win": 50.7,
+    "matches": 110115
+   },
+   "rem": {
+    "win": 58.4,
+    "matches": 97236
+   },
+   "silver": {
+    "win": 56.6,
+    "matches": 90183
+   },
+   "celeste": {
+    "win": 55.8,
+    "matches": 98453
+   },
+   "rat-king": {
+    "win": 48.7,
+    "matches": 178383
+   },
+   "solomon": {
+    "win": 56.0,
+    "matches": 45496
+   },
+   "violet": {
+    "win": 53.2,
+    "matches": 100333
+   },
+   "nurse-harrow": {
+    "win": 51.5,
+    "matches": 104977
+   },
+   "baba": {
+    "win": 47.6,
+    "matches": 40829
+   },
+   "mo-and-krill": {
+    "win": 54.5,
+    "matches": 48522
+   },
+   "shiv": {
+    "win": 57.7,
+    "matches": 106961
+   },
+   "ivy": {
+    "win": 51.1,
+    "matches": 73460
+   },
+   "warden": {
+    "win": 53.8,
+    "matches": 37266
+   },
+   "yamato": {
+    "win": 56.8,
+    "matches": 77804
+   },
+   "lash": {
+    "win": 52.9,
+    "matches": 83355
+   },
+   "viscous": {
+    "win": 57.3,
+    "matches": 40427
+   },
+   "pocket": {
+    "win": 60.0,
+    "matches": 47533
+   },
+   "mirage": {
+    "win": 59.8,
+    "matches": 40722
+   },
+   "vyper": {
+    "win": 58.0,
+    "matches": 49079
+   },
+   "sinclair": {
+    "win": 59.5,
+    "matches": 31667
+   },
+   "mina": {
+    "win": 59.1,
+    "matches": 127812
+   },
+   "drifter": {
+    "win": 53.0,
+    "matches": 152663
+   },
+   "venator": {
+    "win": 57.0,
+    "matches": 138200
+   },
+   "victor": {
+    "win": 49.1,
+    "matches": 123013
+   },
+   "infernus": {
+    "win": 53.9,
+    "matches": 128475
+   },
+   "seven": {
+    "win": 48.8,
+    "matches": 119533
+   },
+   "vindicta": {
+    "win": 53.8,
+    "matches": 79226
+   },
+   "abrams": {
+    "win": 51.2,
+    "matches": 103822
+   },
+   "wraith": {
+    "win": 53.7,
+    "matches": 126774
+   },
+   "mcginnis": {
+    "win": 54.5,
+    "matches": 50222
+   },
+   "paradox": {
+    "win": 58.4,
+    "matches": 65300
+   },
+   "dynamo": {
+    "win": 52.5,
+    "matches": 80588
+   },
+   "kelvin": {
+    "win": 48.5,
+    "matches": 43117
+   },
+   "haze": {
+    "win": 49.6,
+    "matches": 151550
+   },
+   "holliday": {
+    "win": 56.8,
+    "matches": 44143
+   },
+   "bebop": {
+    "win": 55.9,
+    "matches": 107145
+   },
+   "calico": {
+    "win": 54.7,
+    "matches": 52723
+   },
+   "grey-talon": {
+    "win": 55.8,
+    "matches": 53167
+   }
+  },
+  "abrams": {
+   "paige": {
+    "win": 46.1,
+    "matches": 113324
+   },
+   "the-doorman": {
+    "win": 56.6,
+    "matches": 63334
+   },
+   "billy": {
+    "win": 52.9,
+    "matches": 160538
+   },
+   "graves": {
+    "win": 44.3,
+    "matches": 159355
+   },
+   "apollo": {
+    "win": 53.0,
+    "matches": 97336
+   },
+   "deadman-danny": {
+    "win": 49.3,
+    "matches": 121318
+   },
+   "rem": {
+    "win": 57.3,
+    "matches": 104843
+   },
+   "silver": {
+    "win": 55.0,
+    "matches": 122001
+   },
+   "celeste": {
+    "win": 54.1,
+    "matches": 109994
+   },
+   "rat-king": {
+    "win": 48.1,
+    "matches": 206351
+   },
+   "solomon": {
+    "win": 55.6,
+    "matches": 55529
+   },
+   "violet": {
+    "win": 52.7,
+    "matches": 113344
+   },
+   "nurse-harrow": {
+    "win": 50.7,
+    "matches": 108919
+   },
+   "baba": {
+    "win": 46.8,
+    "matches": 47734
+   },
+   "mo-and-krill": {
+    "win": 52.2,
+    "matches": 73976
+   },
+   "shiv": {
+    "win": 55.6,
+    "matches": 118244
+   },
+   "ivy": {
+    "win": 49.6,
+    "matches": 79316
+   },
+   "warden": {
+    "win": 51.7,
+    "matches": 58006
+   },
+   "yamato": {
+    "win": 54.8,
+    "matches": 102723
+   },
+   "lash": {
+    "win": 51.6,
+    "matches": 123674
+   },
+   "viscous": {
+    "win": 56.3,
+    "matches": 47186
+   },
+   "pocket": {
+    "win": 57.7,
+    "matches": 57896
+   },
+   "mirage": {
+    "win": 58.3,
+    "matches": 43268
+   },
+   "vyper": {
+    "win": 55.9,
+    "matches": 47932
+   },
+   "sinclair": {
+    "win": 57.5,
+    "matches": 38395
+   },
+   "mina": {
+    "win": 57.0,
+    "matches": 131130
+   },
+   "drifter": {
+    "win": 52.0,
+    "matches": 132352
+   },
+   "venator": {
+    "win": 55.7,
+    "matches": 142622
+   },
+   "victor": {
+    "win": 47.5,
+    "matches": 130236
+   },
+   "infernus": {
+    "win": 53.1,
+    "matches": 134720
+   },
+   "seven": {
+    "win": 46.6,
+    "matches": 121797
+   },
+   "vindicta": {
+    "win": 52.3,
+    "matches": 90539
+   },
+   "lady-geist": {
+    "win": 48.8,
+    "matches": 103822
+   },
+   "wraith": {
+    "win": 52.1,
+    "matches": 121683
+   },
+   "mcginnis": {
+    "win": 52.2,
+    "matches": 41803
+   },
+   "paradox": {
+    "win": 55.8,
+    "matches": 104870
+   },
+   "dynamo": {
+    "win": 50.0,
+    "matches": 85650
+   },
+   "kelvin": {
+    "win": 46.8,
+    "matches": 54387
+   },
+   "haze": {
+    "win": 49.4,
+    "matches": 154000
+   },
+   "holliday": {
+    "win": 54.8,
+    "matches": 74362
+   },
+   "bebop": {
+    "win": 53.7,
+    "matches": 148670
+   },
+   "calico": {
+    "win": 54.6,
+    "matches": 50074
+   },
+   "grey-talon": {
+    "win": 54.3,
+    "matches": 64463
+   }
+  },
+  "wraith": {
+   "paige": {
+    "win": 44.1,
+    "matches": 130838
+   },
+   "the-doorman": {
+    "win": 54.1,
+    "matches": 60504
+   },
+   "billy": {
+    "win": 50.1,
+    "matches": 145931
+   },
+   "graves": {
+    "win": 43.6,
+    "matches": 169748
+   },
+   "apollo": {
+    "win": 50.2,
+    "matches": 108269
+   },
+   "deadman-danny": {
+    "win": 49.0,
+    "matches": 147758
+   },
+   "rem": {
+    "win": 54.7,
+    "matches": 121562
+   },
+   "silver": {
+    "win": 53.6,
+    "matches": 122496
+   },
+   "celeste": {
+    "win": 51.9,
+    "matches": 127499
+   },
+   "rat-king": {
+    "win": 45.8,
+    "matches": 183922
+   },
+   "solomon": {
+    "win": 53.8,
+    "matches": 61931
+   },
+   "violet": {
+    "win": 50.9,
+    "matches": 140011
+   },
+   "nurse-harrow": {
+    "win": 49.4,
+    "matches": 130048
+   },
+   "baba": {
+    "win": 46.6,
+    "matches": 54784
+   },
+   "mo-and-krill": {
+    "win": 52.0,
+    "matches": 70775
+   },
+   "shiv": {
+    "win": 56.2,
+    "matches": 109961
+   },
+   "ivy": {
+    "win": 47.9,
+    "matches": 93017
+   },
+   "warden": {
+    "win": 51.3,
+    "matches": 61537
+   },
+   "yamato": {
+    "win": 52.4,
+    "matches": 91578
+   },
+   "lash": {
+    "win": 49.7,
+    "matches": 118813
+   },
+   "viscous": {
+    "win": 54.1,
+    "matches": 47183
+   },
+   "pocket": {
+    "win": 56.4,
+    "matches": 57159
+   },
+   "mirage": {
+    "win": 56.1,
+    "matches": 51742
+   },
+   "vyper": {
+    "win": 53.8,
+    "matches": 62862
+   },
+   "sinclair": {
+    "win": 54.6,
+    "matches": 41938
+   },
+   "mina": {
+    "win": 55.1,
+    "matches": 147412
+   },
+   "drifter": {
+    "win": 49.6,
+    "matches": 186035
+   },
+   "venator": {
+    "win": 53.4,
+    "matches": 193802
+   },
+   "victor": {
+    "win": 46.6,
+    "matches": 149669
+   },
+   "infernus": {
+    "win": 51.1,
+    "matches": 169163
+   },
+   "seven": {
+    "win": 46.1,
+    "matches": 154714
+   },
+   "vindicta": {
+    "win": 51.0,
+    "matches": 106123
+   },
+   "lady-geist": {
+    "win": 46.2,
+    "matches": 126774
+   },
+   "abrams": {
+    "win": 47.9,
+    "matches": 121683
+   },
+   "mcginnis": {
+    "win": 50.1,
+    "matches": 61919
+   },
+   "paradox": {
+    "win": 53.1,
+    "matches": 81580
+   },
+   "dynamo": {
+    "win": 49.4,
+    "matches": 109254
+   },
+   "kelvin": {
+    "win": 46.7,
+    "matches": 59828
+   },
+   "haze": {
+    "win": 47.0,
+    "matches": 201156
+   },
+   "holliday": {
+    "win": 52.4,
+    "matches": 59869
+   },
+   "bebop": {
+    "win": 51.9,
+    "matches": 128733
+   },
+   "calico": {
+    "win": 51.4,
+    "matches": 62505
+   },
+   "grey-talon": {
+    "win": 52.8,
+    "matches": 65695
+   }
+  },
+  "mcginnis": {
+   "paige": {
+    "win": 42.9,
+    "matches": 60687
+   },
+   "the-doorman": {
+    "win": 54.5,
+    "matches": 19640
+   },
+   "billy": {
+    "win": 51.4,
+    "matches": 51770
+   },
+   "graves": {
+    "win": 45.3,
+    "matches": 109814
+   },
+   "apollo": {
+    "win": 51.4,
+    "matches": 43085
+   },
+   "deadman-danny": {
+    "win": 49.2,
+    "matches": 52510
+   },
+   "rem": {
+    "win": 54.6,
+    "matches": 53962
+   },
+   "silver": {
+    "win": 54.3,
+    "matches": 52245
+   },
+   "celeste": {
+    "win": 51.8,
+    "matches": 50090
+   },
+   "rat-king": {
+    "win": 43.4,
+    "matches": 78198
+   },
+   "solomon": {
+    "win": 52.3,
+    "matches": 21927
+   },
+   "violet": {
+    "win": 50.0,
+    "matches": 47579
+   },
+   "nurse-harrow": {
+    "win": 49.0,
+    "matches": 53880
+   },
+   "baba": {
+    "win": 46.3,
+    "matches": 21856
+   },
+   "mo-and-krill": {
+    "win": 50.7,
+    "matches": 19282
+   },
+   "shiv": {
+    "win": 55.7,
+    "matches": 43954
+   },
+   "ivy": {
+    "win": 47.9,
+    "matches": 37963
+   },
+   "warden": {
+    "win": 51.1,
+    "matches": 18308
+   },
+   "yamato": {
+    "win": 53.5,
+    "matches": 34723
+   },
+   "lash": {
+    "win": 49.9,
+    "matches": 36068
+   },
+   "viscous": {
+    "win": 54.3,
+    "matches": 18781
+   },
+   "pocket": {
+    "win": 56.6,
+    "matches": 19392
+   },
+   "mirage": {
+    "win": 57.1,
+    "matches": 20745
+   },
+   "vyper": {
+    "win": 54.4,
+    "matches": 26842
+   },
+   "sinclair": {
+    "win": 56.5,
+    "matches": 14347
+   },
+   "mina": {
+    "win": 56.1,
+    "matches": 45918
+   },
+   "drifter": {
+    "win": 49.9,
+    "matches": 73253
+   },
+   "venator": {
+    "win": 53.7,
+    "matches": 62304
+   },
+   "victor": {
+    "win": 45.4,
+    "matches": 56116
+   },
+   "infernus": {
+    "win": 49.9,
+    "matches": 61112
+   },
+   "seven": {
+    "win": 43.3,
+    "matches": 60746
+   },
+   "vindicta": {
+    "win": 51.7,
+    "matches": 38974
+   },
+   "lady-geist": {
+    "win": 45.5,
+    "matches": 50222
+   },
+   "abrams": {
+    "win": 47.8,
+    "matches": 41803
+   },
+   "wraith": {
+    "win": 49.9,
+    "matches": 61919
+   },
+   "paradox": {
+    "win": 54.1,
+    "matches": 28179
+   },
+   "dynamo": {
+    "win": 49.3,
+    "matches": 49709
+   },
+   "kelvin": {
+    "win": 46.1,
+    "matches": 23635
+   },
+   "haze": {
+    "win": 47.1,
+    "matches": 59495
+   },
+   "holliday": {
+    "win": 53.9,
+    "matches": 21044
+   },
+   "bebop": {
+    "win": 51.9,
+    "matches": 42865
+   },
+   "calico": {
+    "win": 51.9,
+    "matches": 22038
+   },
+   "grey-talon": {
+    "win": 53.3,
+    "matches": 23929
+   }
+  },
+  "paradox": {
+   "paige": {
+    "win": 40.7,
+    "matches": 77341
+   },
+   "the-doorman": {
+    "win": 50.7,
+    "matches": 59429
+   },
+   "billy": {
+    "win": 47.0,
+    "matches": 104479
+   },
+   "graves": {
+    "win": 38.5,
+    "matches": 148258
+   },
+   "apollo": {
+    "win": 46.1,
+    "matches": 100931
+   },
+   "deadman-danny": {
+    "win": 43.9,
+    "matches": 124275
+   },
+   "rem": {
+    "win": 50.2,
+    "matches": 104581
+   },
+   "silver": {
+    "win": 49.7,
+    "matches": 95574
+   },
+   "celeste": {
+    "win": 48.1,
+    "matches": 110068
+   },
+   "rat-king": {
+    "win": 40.9,
+    "matches": 146712
+   },
+   "solomon": {
+    "win": 49.4,
+    "matches": 48040
+   },
+   "violet": {
+    "win": 45.9,
+    "matches": 108171
+   },
+   "nurse-harrow": {
+    "win": 44.7,
+    "matches": 115172
+   },
+   "baba": {
+    "win": 41.9,
+    "matches": 42474
+   },
+   "mo-and-krill": {
+    "win": 47.0,
+    "matches": 67968
+   },
+   "shiv": {
+    "win": 51.9,
+    "matches": 70322
+   },
+   "ivy": {
+    "win": 44.1,
+    "matches": 49399
+   },
+   "warden": {
+    "win": 46.6,
+    "matches": 54792
+   },
+   "yamato": {
+    "win": 48.7,
+    "matches": 94509
+   },
+   "lash": {
+    "win": 45.4,
+    "matches": 122086
+   },
+   "viscous": {
+    "win": 51.0,
+    "matches": 45471
+   },
+   "pocket": {
+    "win": 52.2,
+    "matches": 77960
+   },
+   "mirage": {
+    "win": 53.1,
+    "matches": 29950
+   },
+   "vyper": {
+    "win": 50.0,
+    "matches": 32022
+   },
+   "sinclair": {
+    "win": 52.3,
+    "matches": 30312
+   },
+   "mina": {
+    "win": 52.1,
+    "matches": 135883
+   },
+   "drifter": {
+    "win": 45.8,
+    "matches": 98948
+   },
+   "venator": {
+    "win": 49.8,
+    "matches": 139693
+   },
+   "victor": {
+    "win": 41.1,
+    "matches": 71817
+   },
+   "infernus": {
+    "win": 47.7,
+    "matches": 96278
+   },
+   "seven": {
+    "win": 42.3,
+    "matches": 83774
+   },
+   "vindicta": {
+    "win": 49.2,
+    "matches": 130832
+   },
+   "lady-geist": {
+    "win": 41.6,
+    "matches": 65300
+   },
+   "abrams": {
+    "win": 44.2,
+    "matches": 104870
+   },
+   "wraith": {
+    "win": 46.9,
+    "matches": 81580
+   },
+   "mcginnis": {
+    "win": 45.9,
+    "matches": 28179
+   },
+   "dynamo": {
+    "win": 45.0,
+    "matches": 47878
+   },
+   "kelvin": {
+    "win": 41.1,
+    "matches": 45024
+   },
+   "haze": {
+    "win": 43.8,
+    "matches": 151574
+   },
+   "holliday": {
+    "win": 49.4,
+    "matches": 101033
+   },
+   "bebop": {
+    "win": 48.2,
+    "matches": 170233
+   },
+   "calico": {
+    "win": 47.8,
+    "matches": 47422
+   },
+   "grey-talon": {
+    "win": 49.5,
+    "matches": 73825
+   }
+  },
+  "dynamo": {
+   "paige": {
+    "win": 45.8,
+    "matches": 112191
+   },
+   "the-doorman": {
+    "win": 56.3,
+    "matches": 37559
+   },
+   "billy": {
+    "win": 53.0,
+    "matches": 102377
+   },
+   "graves": {
+    "win": 45.1,
+    "matches": 107757
+   },
+   "apollo": {
+    "win": 53.3,
+    "matches": 70284
+   },
+   "deadman-danny": {
+    "win": 50.3,
+    "matches": 83646
+   },
+   "rem": {
+    "win": 56.4,
+    "matches": 94813
+   },
+   "silver": {
+    "win": 56.7,
+    "matches": 78159
+   },
+   "celeste": {
+    "win": 53.5,
+    "matches": 81107
+   },
+   "rat-king": {
+    "win": 46.8,
+    "matches": 111677
+   },
+   "solomon": {
+    "win": 54.4,
+    "matches": 42019
+   },
+   "violet": {
+    "win": 52.6,
+    "matches": 89888
+   },
+   "nurse-harrow": {
+    "win": 50.3,
+    "matches": 101274
+   },
+   "baba": {
+    "win": 47.9,
+    "matches": 39897
+   },
+   "mo-and-krill": {
+    "win": 52.5,
+    "matches": 39101
+   },
+   "shiv": {
+    "win": 56.3,
+    "matches": 73974
+   },
+   "ivy": {
+    "win": 48.9,
+    "matches": 70827
+   },
+   "warden": {
+    "win": 53.0,
+    "matches": 27550
+   },
+   "yamato": {
+    "win": 54.8,
+    "matches": 49166
+   },
+   "lash": {
+    "win": 51.9,
+    "matches": 65560
+   },
+   "viscous": {
+    "win": 56.1,
+    "matches": 33251
+   },
+   "pocket": {
+    "win": 58.3,
+    "matches": 33107
+   },
+   "mirage": {
+    "win": 57.0,
+    "matches": 37746
+   },
+   "vyper": {
+    "win": 56.8,
+    "matches": 46975
+   },
+   "sinclair": {
+    "win": 56.6,
+    "matches": 29536
+   },
+   "mina": {
+    "win": 56.5,
+    "matches": 69884
+   },
+   "drifter": {
+    "win": 52.5,
+    "matches": 122232
+   },
+   "venator": {
+    "win": 55.9,
+    "matches": 113702
+   },
+   "victor": {
+    "win": 46.8,
+    "matches": 97047
+   },
+   "infernus": {
+    "win": 52.4,
+    "matches": 124810
+   },
+   "seven": {
+    "win": 45.8,
+    "matches": 100304
+   },
+   "vindicta": {
+    "win": 51.2,
+    "matches": 50796
+   },
+   "lady-geist": {
+    "win": 47.5,
+    "matches": 80588
+   },
+   "abrams": {
+    "win": 50.0,
+    "matches": 85650
+   },
+   "wraith": {
+    "win": 50.6,
+    "matches": 109254
+   },
+   "mcginnis": {
+    "win": 50.6,
+    "matches": 49709
+   },
+   "paradox": {
+    "win": 55.0,
+    "matches": 47878
+   },
+   "kelvin": {
+    "win": 46.7,
+    "matches": 32575
+   },
+   "haze": {
+    "win": 48.5,
+    "matches": 94256
+   },
+   "holliday": {
+    "win": 55.5,
+    "matches": 32221
+   },
+   "bebop": {
+    "win": 54.3,
+    "matches": 76829
+   },
+   "calico": {
+    "win": 54.1,
+    "matches": 36120
+   },
+   "grey-talon": {
+    "win": 53.7,
+    "matches": 34183
+   }
+  },
+  "kelvin": {
+   "paige": {
+    "win": 49.1,
+    "matches": 50628
+   },
+   "the-doorman": {
+    "win": 59.1,
+    "matches": 28296
+   },
+   "billy": {
+    "win": 55.7,
+    "matches": 55554
+   },
+   "graves": {
+    "win": 47.5,
+    "matches": 67276
+   },
+   "apollo": {
+    "win": 54.8,
+    "matches": 45583
+   },
+   "deadman-danny": {
+    "win": 54.5,
+    "matches": 57159
+   },
+   "rem": {
+    "win": 58.6,
+    "matches": 53465
+   },
+   "silver": {
+    "win": 57.3,
+    "matches": 47629
+   },
+   "celeste": {
+    "win": 56.3,
+    "matches": 50966
+   },
+   "rat-king": {
+    "win": 49.5,
+    "matches": 75705
+   },
+   "solomon": {
+    "win": 58.0,
+    "matches": 25383
+   },
+   "violet": {
+    "win": 55.7,
+    "matches": 54306
+   },
+   "nurse-harrow": {
+    "win": 52.8,
+    "matches": 63904
+   },
+   "baba": {
+    "win": 49.6,
+    "matches": 24253
+   },
+   "mo-and-krill": {
+    "win": 55.6,
+    "matches": 28422
+   },
+   "shiv": {
+    "win": 59.5,
+    "matches": 45085
+   },
+   "ivy": {
+    "win": 52.3,
+    "matches": 36094
+   },
+   "warden": {
+    "win": 54.4,
+    "matches": 23136
+   },
+   "yamato": {
+    "win": 57.8,
+    "matches": 41720
+   },
+   "lash": {
+    "win": 55.4,
+    "matches": 53219
+   },
+   "viscous": {
+    "win": 58.3,
+    "matches": 23862
+   },
+   "pocket": {
+    "win": 61.1,
+    "matches": 34482
+   },
+   "mirage": {
+    "win": 60.8,
+    "matches": 20599
+   },
+   "vyper": {
+    "win": 58.2,
+    "matches": 24476
+   },
+   "sinclair": {
+    "win": 61.0,
+    "matches": 17501
+   },
+   "mina": {
+    "win": 60.6,
+    "matches": 57587
+   },
+   "drifter": {
+    "win": 55.6,
+    "matches": 61176
+   },
+   "venator": {
+    "win": 58.0,
+    "matches": 69173
+   },
+   "victor": {
+    "win": 52.4,
+    "matches": 49551
+   },
+   "infernus": {
+    "win": 54.3,
+    "matches": 68384
+   },
+   "seven": {
+    "win": 49.2,
+    "matches": 54296
+   },
+   "vindicta": {
+    "win": 55.5,
+    "matches": 51736
+   },
+   "lady-geist": {
+    "win": 51.5,
+    "matches": 43117
+   },
+   "abrams": {
+    "win": 53.2,
+    "matches": 54387
+   },
+   "wraith": {
+    "win": 53.3,
+    "matches": 59828
+   },
+   "mcginnis": {
+    "win": 53.9,
+    "matches": 23635
+   },
+   "paradox": {
+    "win": 58.9,
+    "matches": 45024
+   },
+   "dynamo": {
+    "win": 53.3,
+    "matches": 32575
+   },
+   "haze": {
+    "win": 50.3,
+    "matches": 71335
+   },
+   "holliday": {
+    "win": 57.9,
+    "matches": 33080
+   },
+   "bebop": {
+    "win": 56.7,
+    "matches": 67389
+   },
+   "calico": {
+    "win": 57.6,
+    "matches": 24639
+   },
+   "grey-talon": {
+    "win": 58.5,
+    "matches": 30346
+   }
+  },
+  "haze": {
+   "paige": {
+    "win": 47.7,
+    "matches": 133877
+   },
+   "the-doorman": {
+    "win": 56.9,
+    "matches": 86271
+   },
+   "billy": {
+    "win": 54.1,
+    "matches": 180083
+   },
+   "graves": {
+    "win": 46.8,
+    "matches": 229466
+   },
+   "apollo": {
+    "win": 53.5,
+    "matches": 133919
+   },
+   "deadman-danny": {
+    "win": 50.5,
+    "matches": 188049
+   },
+   "rem": {
+    "win": 58.3,
+    "matches": 151437
+   },
+   "silver": {
+    "win": 56.7,
+    "matches": 159925
+   },
+   "celeste": {
+    "win": 55.6,
+    "matches": 159030
+   },
+   "rat-king": {
+    "win": 48.8,
+    "matches": 210169
+   },
+   "solomon": {
+    "win": 55.9,
+    "matches": 78786
+   },
+   "violet": {
+    "win": 52.7,
+    "matches": 177436
+   },
+   "nurse-harrow": {
+    "win": 52.1,
+    "matches": 157487
+   },
+   "baba": {
+    "win": 50.1,
+    "matches": 67010
+   },
+   "mo-and-krill": {
+    "win": 54.3,
+    "matches": 87494
+   },
+   "shiv": {
+    "win": 59.6,
+    "matches": 111476
+   },
+   "ivy": {
+    "win": 50.9,
+    "matches": 93605
+   },
+   "warden": {
+    "win": 54.2,
+    "matches": 92249
+   },
+   "yamato": {
+    "win": 55.3,
+    "matches": 141909
+   },
+   "lash": {
+    "win": 52.4,
+    "matches": 181259
+   },
+   "viscous": {
+    "win": 57.1,
+    "matches": 64016
+   },
+   "pocket": {
+    "win": 58.6,
+    "matches": 95986
+   },
+   "mirage": {
+    "win": 58.9,
+    "matches": 60842
+   },
+   "vyper": {
+    "win": 56.2,
+    "matches": 74426
+   },
+   "sinclair": {
+    "win": 59.1,
+    "matches": 49533
+   },
+   "mina": {
+    "win": 57.7,
+    "matches": 210314
+   },
+   "drifter": {
+    "win": 52.4,
+    "matches": 203203
+   },
+   "venator": {
+    "win": 56.0,
+    "matches": 245058
+   },
+   "victor": {
+    "win": 48.7,
+    "matches": 169591
+   },
+   "infernus": {
+    "win": 54.6,
+    "matches": 197533
+   },
+   "seven": {
+    "win": 49.3,
+    "matches": 191514
+   },
+   "vindicta": {
+    "win": 54.3,
+    "matches": 180559
+   },
+   "lady-geist": {
+    "win": 50.4,
+    "matches": 151550
+   },
+   "abrams": {
+    "win": 50.6,
+    "matches": 154000
+   },
+   "wraith": {
+    "win": 53.0,
+    "matches": 201156
+   },
+   "mcginnis": {
+    "win": 52.9,
+    "matches": 59495
+   },
+   "paradox": {
+    "win": 56.2,
+    "matches": 151574
+   },
+   "dynamo": {
+    "win": 51.5,
+    "matches": 94256
+   },
+   "kelvin": {
+    "win": 49.6,
+    "matches": 71335
+   },
+   "holliday": {
+    "win": 55.1,
+    "matches": 98635
+   },
+   "bebop": {
+    "win": 55.1,
+    "matches": 212164
+   },
+   "calico": {
+    "win": 54.0,
+    "matches": 75853
+   },
+   "grey-talon": {
+    "win": 56.4,
+    "matches": 98403
+   }
+  },
+  "holliday": {
+   "paige": {
+    "win": 41.8,
+    "matches": 50129
+   },
+   "the-doorman": {
+    "win": 51.5,
+    "matches": 45308
+   },
+   "billy": {
+    "win": 48.1,
+    "matches": 73400
+   },
+   "graves": {
+    "win": 40.3,
+    "matches": 114951
+   },
+   "apollo": {
+    "win": 47.3,
+    "matches": 76591
+   },
+   "deadman-danny": {
+    "win": 44.6,
+    "matches": 92588
+   },
+   "rem": {
+    "win": 51.4,
+    "matches": 74373
+   },
+   "silver": {
+    "win": 49.9,
+    "matches": 73618
+   },
+   "celeste": {
+    "win": 48.9,
+    "matches": 82181
+   },
+   "rat-king": {
+    "win": 41.6,
+    "matches": 115470
+   },
+   "solomon": {
+    "win": 49.9,
+    "matches": 35314
+   },
+   "violet": {
+    "win": 46.9,
+    "matches": 75811
+   },
+   "nurse-harrow": {
+    "win": 46.2,
+    "matches": 83923
+   },
+   "baba": {
+    "win": 42.4,
+    "matches": 29675
+   },
+   "mo-and-krill": {
+    "win": 48.2,
+    "matches": 49199
+   },
+   "shiv": {
+    "win": 52.6,
+    "matches": 51549
+   },
+   "ivy": {
+    "win": 45.4,
+    "matches": 36613
+   },
+   "warden": {
+    "win": 47.8,
+    "matches": 39657
+   },
+   "yamato": {
+    "win": 49.6,
+    "matches": 67809
+   },
+   "lash": {
+    "win": 46.1,
+    "matches": 93690
+   },
+   "viscous": {
+    "win": 51.3,
+    "matches": 33227
+   },
+   "pocket": {
+    "win": 53.1,
+    "matches": 59720
+   },
+   "mirage": {
+    "win": 52.9,
+    "matches": 22442
+   },
+   "vyper": {
+    "win": 51.4,
+    "matches": 25125
+   },
+   "sinclair": {
+    "win": 52.6,
+    "matches": 22737
+   },
+   "mina": {
+    "win": 52.9,
+    "matches": 97440
+   },
+   "drifter": {
+    "win": 47.2,
+    "matches": 77820
+   },
+   "venator": {
+    "win": 50.1,
+    "matches": 100469
+   },
+   "victor": {
+    "win": 42.1,
+    "matches": 49428
+   },
+   "infernus": {
+    "win": 48.4,
+    "matches": 65480
+   },
+   "seven": {
+    "win": 42.6,
+    "matches": 60026
+   },
+   "vindicta": {
+    "win": 48.8,
+    "matches": 91506
+   },
+   "lady-geist": {
+    "win": 43.2,
+    "matches": 44143
+   },
+   "abrams": {
+    "win": 45.2,
+    "matches": 74362
+   },
+   "wraith": {
+    "win": 47.5,
+    "matches": 59869
+   },
+   "mcginnis": {
+    "win": 46.1,
+    "matches": 21044
+   },
+   "paradox": {
+    "win": 50.6,
+    "matches": 101033
+   },
+   "dynamo": {
+    "win": 44.5,
+    "matches": 32221
+   },
+   "kelvin": {
+    "win": 42.1,
+    "matches": 33080
+   },
+   "haze": {
+    "win": 44.9,
+    "matches": 98635
+   },
+   "bebop": {
+    "win": 49.1,
+    "matches": 127907
+   },
+   "calico": {
+    "win": 48.9,
+    "matches": 36987
+   },
+   "grey-talon": {
+    "win": 49.6,
+    "matches": 52472
+   }
+  },
+  "bebop": {
+   "paige": {
+    "win": 42.0,
+    "matches": 111565
+   },
+   "the-doorman": {
+    "win": 52.8,
+    "matches": 80817
+   },
+   "billy": {
+    "win": 49.9,
+    "matches": 140508
+   },
+   "graves": {
+    "win": 42.1,
+    "matches": 205524
+   },
+   "apollo": {
+    "win": 48.8,
+    "matches": 136407
+   },
+   "deadman-danny": {
+    "win": 46.3,
+    "matches": 169358
+   },
+   "rem": {
+    "win": 53.1,
+    "matches": 136535
+   },
+   "silver": {
+    "win": 51.9,
+    "matches": 130224
+   },
+   "celeste": {
+    "win": 50.5,
+    "matches": 147012
+   },
+   "rat-king": {
+    "win": 43.1,
+    "matches": 207331
+   },
+   "solomon": {
+    "win": 50.7,
+    "matches": 65428
+   },
+   "violet": {
+    "win": 49.0,
+    "matches": 136949
+   },
+   "nurse-harrow": {
+    "win": 47.3,
+    "matches": 151306
+   },
+   "baba": {
+    "win": 43.8,
+    "matches": 57658
+   },
+   "mo-and-krill": {
+    "win": 49.7,
+    "matches": 91258
+   },
+   "shiv": {
+    "win": 52.8,
+    "matches": 107263
+   },
+   "ivy": {
+    "win": 44.7,
+    "matches": 78434
+   },
+   "warden": {
+    "win": 48.3,
+    "matches": 66519
+   },
+   "yamato": {
+    "win": 51.2,
+    "matches": 132035
+   },
+   "lash": {
+    "win": 48.0,
+    "matches": 174106
+   },
+   "viscous": {
+    "win": 51.3,
+    "matches": 61307
+   },
+   "pocket": {
+    "win": 53.6,
+    "matches": 82640
+   },
+   "mirage": {
+    "win": 54.1,
+    "matches": 45757
+   },
+   "vyper": {
+    "win": 52.6,
+    "matches": 45932
+   },
+   "sinclair": {
+    "win": 53.1,
+    "matches": 49274
+   },
+   "mina": {
+    "win": 53.6,
+    "matches": 182292
+   },
+   "drifter": {
+    "win": 48.2,
+    "matches": 150636
+   },
+   "venator": {
+    "win": 51.7,
+    "matches": 187297
+   },
+   "victor": {
+    "win": 44.6,
+    "matches": 101625
+   },
+   "infernus": {
+    "win": 48.9,
+    "matches": 141675
+   },
+   "seven": {
+    "win": 43.6,
+    "matches": 134252
+   },
+   "vindicta": {
+    "win": 49.6,
+    "matches": 150733
+   },
+   "lady-geist": {
+    "win": 44.1,
+    "matches": 107145
+   },
+   "abrams": {
+    "win": 46.3,
+    "matches": 148670
+   },
+   "wraith": {
+    "win": 48.1,
+    "matches": 128733
+   },
+   "mcginnis": {
+    "win": 48.1,
+    "matches": 42865
+   },
+   "paradox": {
+    "win": 51.8,
+    "matches": 170233
+   },
+   "dynamo": {
+    "win": 45.7,
+    "matches": 76829
+   },
+   "kelvin": {
+    "win": 43.3,
+    "matches": 67389
+   },
+   "haze": {
+    "win": 44.9,
+    "matches": 212164
+   },
+   "holliday": {
+    "win": 50.9,
+    "matches": 127907
+   },
+   "calico": {
+    "win": 49.9,
+    "matches": 70158
+   },
+   "grey-talon": {
+    "win": 50.9,
+    "matches": 98915
+   }
+  },
+  "calico": {
+   "paige": {
+    "win": 42.1,
+    "matches": 47298
+   },
+   "the-doorman": {
+    "win": 52.0,
+    "matches": 26577
+   },
+   "billy": {
+    "win": 48.4,
+    "matches": 49427
+   },
+   "graves": {
+    "win": 40.5,
+    "matches": 76472
+   },
+   "apollo": {
+    "win": 48.3,
+    "matches": 52517
+   },
+   "deadman-danny": {
+    "win": 45.6,
+    "matches": 66492
+   },
+   "rem": {
+    "win": 52.3,
+    "matches": 53780
+   },
+   "silver": {
+    "win": 51.0,
+    "matches": 52903
+   },
+   "celeste": {
+    "win": 50.0,
+    "matches": 56890
+   },
+   "rat-king": {
+    "win": 44.0,
+    "matches": 88044
+   },
+   "solomon": {
+    "win": 50.6,
+    "matches": 25116
+   },
+   "violet": {
+    "win": 49.0,
+    "matches": 55807
+   },
+   "nurse-harrow": {
+    "win": 47.8,
+    "matches": 63053
+   },
+   "baba": {
+    "win": 42.6,
+    "matches": 22995
+   },
+   "mo-and-krill": {
+    "win": 48.4,
+    "matches": 27324
+   },
+   "shiv": {
+    "win": 53.0,
+    "matches": 51635
+   },
+   "ivy": {
+    "win": 45.8,
+    "matches": 35372
+   },
+   "warden": {
+    "win": 47.8,
+    "matches": 24107
+   },
+   "yamato": {
+    "win": 50.8,
+    "matches": 52697
+   },
+   "lash": {
+    "win": 47.5,
+    "matches": 53630
+   },
+   "viscous": {
+    "win": 51.5,
+    "matches": 23506
+   },
+   "pocket": {
+    "win": 53.6,
+    "matches": 25943
+   },
+   "mirage": {
+    "win": 54.7,
+    "matches": 20745
+   },
+   "vyper": {
+    "win": 51.7,
+    "matches": 25137
+   },
+   "sinclair": {
+    "win": 54.1,
+    "matches": 18453
+   },
+   "mina": {
+    "win": 53.1,
+    "matches": 69513
+   },
+   "drifter": {
+    "win": 47.7,
+    "matches": 82097
+   },
+   "venator": {
+    "win": 50.9,
+    "matches": 70944
+   },
+   "victor": {
+    "win": 43.6,
+    "matches": 50009
+   },
+   "infernus": {
+    "win": 49.8,
+    "matches": 62039
+   },
+   "seven": {
+    "win": 43.9,
+    "matches": 55455
+   },
+   "vindicta": {
+    "win": 49.3,
+    "matches": 49766
+   },
+   "lady-geist": {
+    "win": 45.3,
+    "matches": 52723
+   },
+   "abrams": {
+    "win": 45.4,
+    "matches": 50074
+   },
+   "wraith": {
+    "win": 48.6,
+    "matches": 62505
+   },
+   "mcginnis": {
+    "win": 48.0,
+    "matches": 22038
+   },
+   "paradox": {
+    "win": 52.2,
+    "matches": 47422
+   },
+   "dynamo": {
+    "win": 45.9,
+    "matches": 36120
+   },
+   "kelvin": {
+    "win": 42.4,
+    "matches": 24639
+   },
+   "haze": {
+    "win": 46.0,
+    "matches": 75853
+   },
+   "holliday": {
+    "win": 51.1,
+    "matches": 36987
+   },
+   "bebop": {
+    "win": 50.1,
+    "matches": 70158
+   },
+   "grey-talon": {
+    "win": 50.9,
+    "matches": 32762
+   }
+  },
+  "grey-talon": {
+   "paige": {
+    "win": 41.5,
+    "matches": 50964
+   },
+   "the-doorman": {
+    "win": 52.1,
+    "matches": 35942
+   },
+   "billy": {
+    "win": 48.8,
+    "matches": 59367
+   },
+   "graves": {
+    "win": 40.3,
+    "matches": 91121
+   },
+   "apollo": {
+    "win": 48.1,
+    "matches": 62939
+   },
+   "deadman-danny": {
+    "win": 45.9,
+    "matches": 76823
+   },
+   "rem": {
+    "win": 51.2,
+    "matches": 65420
+   },
+   "silver": {
+    "win": 51.0,
+    "matches": 62133
+   },
+   "celeste": {
+    "win": 49.4,
+    "matches": 67426
+   },
+   "rat-king": {
+    "win": 42.7,
+    "matches": 102231
+   },
+   "solomon": {
+    "win": 50.8,
+    "matches": 30049
+   },
+   "violet": {
+    "win": 47.4,
+    "matches": 66697
+   },
+   "nurse-harrow": {
+    "win": 46.1,
+    "matches": 73643
+   },
+   "baba": {
+    "win": 43.6,
+    "matches": 27157
+   },
+   "mo-and-krill": {
+    "win": 48.8,
+    "matches": 36545
+   },
+   "shiv": {
+    "win": 52.7,
+    "matches": 54381
+   },
+   "ivy": {
+    "win": 44.5,
+    "matches": 37193
+   },
+   "warden": {
+    "win": 48.4,
+    "matches": 34283
+   },
+   "yamato": {
+    "win": 49.9,
+    "matches": 62302
+   },
+   "lash": {
+    "win": 46.5,
+    "matches": 74652
+   },
+   "viscous": {
+    "win": 51.7,
+    "matches": 28850
+   },
+   "pocket": {
+    "win": 54.1,
+    "matches": 46362
+   },
+   "mirage": {
+    "win": 53.8,
+    "matches": 23713
+   },
+   "vyper": {
+    "win": 51.0,
+    "matches": 27948
+   },
+   "sinclair": {
+    "win": 53.0,
+    "matches": 22721
+   },
+   "mina": {
+    "win": 53.4,
+    "matches": 83915
+   },
+   "drifter": {
+    "win": 46.5,
+    "matches": 86124
+   },
+   "venator": {
+    "win": 50.4,
+    "matches": 86113
+   },
+   "victor": {
+    "win": 43.4,
+    "matches": 57886
+   },
+   "infernus": {
+    "win": 49.0,
+    "matches": 70622
+   },
+   "seven": {
+    "win": 43.4,
+    "matches": 60083
+   },
+   "vindicta": {
+    "win": 49.3,
+    "matches": 73694
+   },
+   "lady-geist": {
+    "win": 44.2,
+    "matches": 53167
+   },
+   "abrams": {
+    "win": 45.6,
+    "matches": 64463
+   },
+   "wraith": {
+    "win": 47.2,
+    "matches": 65695
+   },
+   "mcginnis": {
+    "win": 46.6,
+    "matches": 23929
+   },
+   "paradox": {
+    "win": 50.5,
+    "matches": 73825
+   },
+   "dynamo": {
+    "win": 46.3,
+    "matches": 34183
+   },
+   "kelvin": {
+    "win": 41.5,
+    "matches": 30346
+   },
+   "haze": {
+    "win": 43.5,
+    "matches": 98403
+   },
+   "holliday": {
+    "win": 50.3,
+    "matches": 52472
+   },
+   "bebop": {
+    "win": 49.1,
+    "matches": 98915
+   },
+   "calico": {
+    "win": 49.1,
+    "matches": 32762
+   }
+  },
+  "mo-and-krill": {
+   "paige": {
+    "win": 43.7,
+    "matches": 58790
+   },
+   "the-doorman": {
+    "win": 54.1,
+    "matches": 36053
+   },
+   "billy": {
+    "win": 50.0,
+    "matches": 76608
+   },
+   "graves": {
+    "win": 42.9,
+    "matches": 94898
+   },
+   "apollo": {
+    "win": 50.7,
+    "matches": 54178
+   },
+   "deadman-danny": {
+    "win": 47.9,
+    "matches": 69869
+   },
+   "rem": {
+    "win": 54.0,
+    "matches": 60324
+   },
+   "silver": {
+    "win": 52.3,
+    "matches": 63078
+   },
+   "celeste": {
+    "win": 51.2,
+    "matches": 60854
+   },
+   "rat-king": {
+    "win": 45.3,
+    "matches": 116338
+   },
+   "solomon": {
+    "win": 52.6,
+    "matches": 32671
+   },
+   "violet": {
+    "win": 50.3,
+    "matches": 66761
+   },
+   "nurse-harrow": {
+    "win": 48.3,
+    "matches": 66449
+   },
+   "baba": {
+    "win": 43.2,
+    "matches": 26629
+   },
+   "shiv": {
+    "win": 52.7,
+    "matches": 60878
+   },
+   "ivy": {
+    "win": 45.8,
+    "matches": 39697
+   },
+   "warden": {
+    "win": 50.1,
+    "matches": 31588
+   },
+   "yamato": {
+    "win": 51.7,
+    "matches": 56007
+   },
+   "lash": {
+    "win": 48.4,
+    "matches": 75689
+   },
+   "viscous": {
+    "win": 53.3,
+    "matches": 25646
+   },
+   "pocket": {
+    "win": 55.5,
+    "matches": 33262
+   },
+   "mirage": {
+    "win": 55.0,
+    "matches": 21874
+   },
+   "vyper": {
+    "win": 53.3,
+    "matches": 22981
+   },
+   "sinclair": {
+    "win": 55.2,
+    "matches": 20104
+   },
+   "mina": {
+    "win": 54.7,
+    "matches": 70375
+   },
+   "drifter": {
+    "win": 49.5,
+    "matches": 55532
+   },
+   "venator": {
+    "win": 52.4,
+    "matches": 79147
+   },
+   "victor": {
+    "win": 45.5,
+    "matches": 66828
+   },
+   "infernus": {
+    "win": 48.6,
+    "matches": 72073
+   },
+   "seven": {
+    "win": 43.6,
+    "matches": 66472
+   },
+   "vindicta": {
+    "win": 48.4,
+    "matches": 49660
+   },
+   "lady-geist": {
+    "win": 45.5,
+    "matches": 48522
+   },
+   "abrams": {
+    "win": 47.8,
+    "matches": 73976
+   },
+   "wraith": {
+    "win": 48.0,
+    "matches": 70775
+   },
+   "mcginnis": {
+    "win": 49.3,
+    "matches": 19282
+   },
+   "paradox": {
+    "win": 53.0,
+    "matches": 67968
+   },
+   "dynamo": {
+    "win": 47.5,
+    "matches": 39101
+   },
+   "kelvin": {
+    "win": 44.4,
+    "matches": 28422
+   },
+   "haze": {
+    "win": 45.7,
+    "matches": 87494
+   },
+   "holliday": {
+    "win": 51.8,
+    "matches": 49199
+   },
+   "bebop": {
+    "win": 50.3,
+    "matches": 91258
+   },
+   "calico": {
+    "win": 51.6,
+    "matches": 27324
+   },
+   "grey-talon": {
+    "win": 51.2,
+    "matches": 36545
+   }
+  },
+  "shiv": {
+   "paige": {
+    "win": 38.4,
+    "matches": 92403
+   },
+   "the-doorman": {
+    "win": 49.3,
+    "matches": 44438
+   },
+   "billy": {
+    "win": 46.6,
+    "matches": 122990
+   },
+   "graves": {
+    "win": 37.1,
+    "matches": 121987
+   },
+   "apollo": {
+    "win": 46.2,
+    "matches": 82729
+   },
+   "deadman-danny": {
+    "win": 42.7,
+    "matches": 121445
+   },
+   "rem": {
+    "win": 49.6,
+    "matches": 93359
+   },
+   "silver": {
+    "win": 48.3,
+    "matches": 103167
+   },
+   "celeste": {
+    "win": 47.8,
+    "matches": 90715
+   },
+   "rat-king": {
+    "win": 41.6,
+    "matches": 187990
+   },
+   "solomon": {
+    "win": 47.7,
+    "matches": 48899
+   },
+   "violet": {
+    "win": 45.6,
+    "matches": 110846
+   },
+   "nurse-harrow": {
+    "win": 44.1,
+    "matches": 114338
+   },
+   "baba": {
+    "win": 41.0,
+    "matches": 44065
+   },
+   "mo-and-krill": {
+    "win": 47.2,
+    "matches": 60878
+   },
+   "ivy": {
+    "win": 42.5,
+    "matches": 70848
+   },
+   "warden": {
+    "win": 44.9,
+    "matches": 45698
+   },
+   "yamato": {
+    "win": 47.9,
+    "matches": 89711
+   },
+   "lash": {
+    "win": 44.0,
+    "matches": 90626
+   },
+   "viscous": {
+    "win": 48.8,
+    "matches": 40364
+   },
+   "pocket": {
+    "win": 50.7,
+    "matches": 51655
+   },
+   "mirage": {
+    "win": 50.9,
+    "matches": 40632
+   },
+   "vyper": {
+    "win": 48.1,
+    "matches": 44223
+   },
+   "sinclair": {
+    "win": 50.4,
+    "matches": 31952
+   },
+   "mina": {
+    "win": 49.9,
+    "matches": 112121
+   },
+   "drifter": {
+    "win": 44.9,
+    "matches": 146429
+   },
+   "venator": {
+    "win": 48.3,
+    "matches": 116056
+   },
+   "victor": {
+    "win": 42.2,
+    "matches": 116788
+   },
+   "infernus": {
+    "win": 46.0,
+    "matches": 120907
+   },
+   "seven": {
+    "win": 39.8,
+    "matches": 95616
+   },
+   "vindicta": {
+    "win": 45.3,
+    "matches": 77164
+   },
+   "lady-geist": {
+    "win": 42.3,
+    "matches": 106961
+   },
+   "abrams": {
+    "win": 44.4,
+    "matches": 118244
+   },
+   "wraith": {
+    "win": 43.7,
+    "matches": 109961
+   },
+   "mcginnis": {
+    "win": 44.3,
+    "matches": 43954
+   },
+   "paradox": {
+    "win": 48.1,
+    "matches": 70322
+   },
+   "dynamo": {
+    "win": 43.7,
+    "matches": 73974
+   },
+   "kelvin": {
+    "win": 40.5,
+    "matches": 45085
+   },
+   "haze": {
+    "win": 40.3,
+    "matches": 111476
+   },
+   "holliday": {
+    "win": 47.4,
+    "matches": 51549
+   },
+   "bebop": {
+    "win": 47.1,
+    "matches": 107263
+   },
+   "calico": {
+    "win": 47.0,
+    "matches": 51635
+   },
+   "grey-talon": {
+    "win": 47.3,
+    "matches": 54381
+   }
+  },
+  "victor": {
+   "paige": {
+    "win": 48.3,
+    "matches": 117339
+   },
+   "the-doorman": {
+    "win": 58.8,
+    "matches": 56241
+   },
+   "billy": {
+    "win": 55.0,
+    "matches": 158161
+   },
+   "graves": {
+    "win": 47.0,
+    "matches": 148552
+   },
+   "apollo": {
+    "win": 55.3,
+    "matches": 89756
+   },
+   "deadman-danny": {
+    "win": 52.0,
+    "matches": 124524
+   },
+   "rem": {
+    "win": 59.7,
+    "matches": 109512
+   },
+   "silver": {
+    "win": 57.5,
+    "matches": 128422
+   },
+   "celeste": {
+    "win": 56.9,
+    "matches": 107610
+   },
+   "rat-king": {
+    "win": 50.0,
+    "matches": 223943
+   },
+   "solomon": {
+    "win": 57.5,
+    "matches": 55474
+   },
+   "violet": {
+    "win": 55.1,
+    "matches": 120624
+   },
+   "nurse-harrow": {
+    "win": 52.9,
+    "matches": 113281
+   },
+   "baba": {
+    "win": 48.7,
+    "matches": 49162
+   },
+   "mo-and-krill": {
+    "win": 54.5,
+    "matches": 66828
+   },
+   "shiv": {
+    "win": 57.8,
+    "matches": 116788
+   },
+   "ivy": {
+    "win": 51.1,
+    "matches": 84173
+   },
+   "warden": {
+    "win": 54.0,
+    "matches": 51140
+   },
+   "yamato": {
+    "win": 56.5,
+    "matches": 92059
+   },
+   "lash": {
+    "win": 53.9,
+    "matches": 92858
+   },
+   "viscous": {
+    "win": 58.0,
+    "matches": 48553
+   },
+   "pocket": {
+    "win": 60.3,
+    "matches": 53033
+   },
+   "mirage": {
+    "win": 60.4,
+    "matches": 46218
+   },
+   "vyper": {
+    "win": 57.5,
+    "matches": 59149
+   },
+   "sinclair": {
+    "win": 59.3,
+    "matches": 36157
+   },
+   "mina": {
+    "win": 60.0,
+    "matches": 127318
+   },
+   "drifter": {
+    "win": 53.2,
+    "matches": 160641
+   },
+   "venator": {
+    "win": 56.9,
+    "matches": 155393
+   },
+   "infernus": {
+    "win": 54.5,
+    "matches": 145653
+   },
+   "seven": {
+    "win": 49.4,
+    "matches": 148263
+   },
+   "vindicta": {
+    "win": 54.1,
+    "matches": 95884
+   },
+   "lady-geist": {
+    "win": 50.9,
+    "matches": 123013
+   },
+   "abrams": {
+    "win": 52.4,
+    "matches": 130236
+   },
+   "wraith": {
+    "win": 53.4,
+    "matches": 149669
+   },
+   "mcginnis": {
+    "win": 54.6,
+    "matches": 56116
+   },
+   "paradox": {
+    "win": 58.9,
+    "matches": 71817
+   },
+   "dynamo": {
+    "win": 53.2,
+    "matches": 97047
+   },
+   "kelvin": {
+    "win": 47.6,
+    "matches": 49551
+   },
+   "haze": {
+    "win": 51.3,
+    "matches": 169591
+   },
+   "holliday": {
+    "win": 57.9,
+    "matches": 49428
+   },
+   "bebop": {
+    "win": 55.4,
+    "matches": 101625
+   },
+   "calico": {
+    "win": 56.4,
+    "matches": 50009
+   },
+   "grey-talon": {
+    "win": 56.6,
+    "matches": 57886
+   }
+  }
+ }
+}

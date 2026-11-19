@@ -1,0 +1,22 @@
+services:
+  # Dica: troque "name" por algo aleatório (ex.: dc-7f3k9a). A URL do Render não é
+  # secreta; o segredo real é ACCESS_KEY.
+  - type: web
+    name: dc-7f3k9a
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: ADDR
+        value: ":8080"
+      - key: DATA_DIR
+        value: /data
+      # full = arte real (amigos/unlisted). placeholder = SVGs originais.
+      - key: ART_MODE
+        value: full
+      # chave compartilhada: o site só abre com /?k=CHAVE. Defina no Render.
+      - key: ACCESS_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true

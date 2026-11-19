@@ -1,0 +1,37 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        VERSION: ${VERSION:-dev}
+    image: deadlock-coach:${VERSION:-dev}
+    ports:
+      - "8787:8080"
+    environment:
+      ADDR: ":8080"
+      DATA_DIR: /data
+      ART_MODE: ${ART_MODE:-full}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-dev-token}
+      ACCESS_KEY: ${ACCESS_KEY:-}
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+
+  # Roda sob demanda: docker compose run --rm sync
+  sync:
+    image: python:3.12-slim
+    working_dir: /src
+    environment:
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    volumes:
+      - .:/src
+      - ./data:/data
+    command: >
+      sh -c "pip install --quiet pillow &&
+             python3 scripts/sync-game-data.py --data-dir /data"
+    profiles: ["tools"]

@@ -1,0 +1,47 @@
+name: sync-data
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # segundas, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install --quiet pillow
+
+      - name: Atualizar snapshot
+        run: python3 scripts/sync-game-data.py
+
+      - name: Commitar mudanças
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "sem mudanças nos dados"
+            exit 0
+          fi
+          git config user.name "deadlock-coach bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add internal/data internal/web/static/assets/abilities
+          git commit -m "chore: sync dados do Deadlock"
+          git push
+
+      - name: Disparar deploy (opcional)
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$RENDER_DEPLOY_HOOK" ]; then
+            curl -fsSL "$RENDER_DEPLOY_HOOK"
+          else
+            echo "sem RENDER_DEPLOY_HOOK; o auto-deploy do Render cuida disso"
+          fi

@@ -1,0 +1,2533 @@
+{
+ "version": "2026.11",
+ "items": [
+  {
+   "name": "Extra Charge",
+   "slug": "extra-charge",
+   "category": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "id": 3776945997,
+   "active": false,
+   "stats": [
+    "Bonus Ability Charges: 1",
+    "Bonus Spirit Power for Charged Abilities: 7"
+   ],
+   "description": "Concede Bonus Ability Charges: 1, Bonus Spirit Power for Charged Abilities: 7."
+  },
+  {
+   "name": "Extra Spirit",
+   "slug": "extra-spirit",
+   "category": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "id": 968099481,
+   "active": false,
+   "stats": [
+    "Spirit Power: 10"
+   ],
+   "description": "Concede Spirit Power: 10."
+  },
+  {
+   "name": "Golden Goose Egg",
+   "slug": "golden-goose-egg",
+   "category": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "id": 2462046703,
+   "active": true,
+   "stats": [
+    "Soul Value per Minute: 80",
+    "Damage Penalty: -12%",
+    "Sprint Speed: 1m",
+    "Out of Combat Regen: 1"
+   ],
+   "description": "Gain souls over time, as long as you are alive. Hatch the egg, gaining souls and permanent buffs. The value of the egg grows the longer you hold onto it. Gain a permanent buff per 80 Souls accrued when hatched."
+  },
+  {
+   "name": "Mystic Burst",
+   "slug": "mystic-burst",
+   "category": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "id": 1998374645,
+   "active": false,
+   "stats": [
+    "Bonus Damage: 40",
+    "Charge-Up Time: 14s"
+   ],
+   "description": "Charges up over time with bonus spirit damage, causing abilities dealing more than 80 damage to deal additional damage."
+  },
+  {
+   "name": "Mystic Expansion",
+   "slug": "mystic-expansion",
+   "category": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "id": 754480263,
+   "active": false,
+   "stats": [
+    "Ability Range: 20%",
+    "Radius: 20%"
+   ],
+   "description": "Imbue an ability to increase its range and effect radius."
+  },
+  {
+   "name": "Mystic Regeneration",
+   "slug": "mystic-regeneration",
+   "category": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "id": 1439347412,
+   "active": false,
+   "stats": [
+    "Regeneration: 4HP/s",
+    "Regeneration Duration: 7s",
+    "Bonus Health: 50"
+   ],
+   "description": "Dealing spirit damage to enemy Heroes grants you Bonus regeneration. Stacks when dealing damage to different heroes."
+  },
+  {
+   "name": "Rusted Barrel",
+   "slug": "rusted-barrel",
+   "category": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "id": 2922054143,
+   "active": true,
+   "stats": [
+    "Fire Rate: 32%",
+    "Bonus Health: 60",
+    "Sprint Speed: 0.5m",
+    "Bullet Resist: -8%"
+   ],
+   "description": "Target an enemy to reduce their Fire Rate and Bullet Resistance."
+  },
+  {
+   "name": "Spirit Strike",
+   "slug": "spirit-strike",
+   "category": "spirit",
+   "tier": 1,
+   "cost": 800,
+   "id": 465043967,
+   "active": false,
+   "stats": [
+    "Spirit Damage: 40",
+    "Spirit Resist: -6%"
+   ],
+   "description": "When you perform a Light or Heavy Melee attack against a hero, deal extra spirit damage with the attack and reduce the target's Spirit Resist. Cooldown is 2x longer for Light Melee hits."
+  },
+  {
+   "name": "Arcane Surge",
+   "slug": "arcane-surge",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1150006784,
+   "active": false,
+   "stats": [
+    "Ability Duration: 15%",
+    "Spirit Power: 20",
+    "Radius: 12%",
+    "Ability Range: 12%",
+    "Stamina: 1",
+    "Stamina Recovery: 12%"
+   ],
+   "description": "After you Dash-Jump, the next ability you use within 7s will have bonus Range, Duration, and Spirit Power."
+  },
+  {
+   "name": "Bullet Resist Shredder",
+   "slug": "bullet-resist-shredder",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2971868509,
+   "active": false,
+   "stats": [
+    "Bullet Resist: -10%",
+    "Weapon Damage: 9%",
+    "Bullet Resist: 9%"
+   ],
+   "description": "Reduces Bullet Resist on enemies when you deal spirit damage."
+  },
+  {
+   "name": "Cold Front",
+   "slug": "cold-front",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1976391348,
+   "active": true,
+   "stats": [
+    "End Radius: 10m",
+    "Move Speed: 48%",
+    "Damage: 95",
+    "Spirit Resist: 6%"
+   ],
+   "description": "Release an expanding ice blast that deals spirit damage and Slows targets it hits."
+  },
+  {
+   "name": "Compress Cooldown",
+   "slug": "compress-cooldown",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 380806748,
+   "active": false,
+   "stats": [
+    "Ability Cooldown Reduction: 18%"
+   ],
+   "description": "Imbue an ability to reduce its Cooldown."
+  },
+  {
+   "name": "Duration Extender",
+   "slug": "duration-extender",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2951612397,
+   "active": false,
+   "stats": [
+    "Ability Duration: 22%"
+   ],
+   "description": "Imbue an ability to increase its Duration."
+  },
+  {
+   "name": "Improved Spirit",
+   "slug": "improved-spirit",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 7409189,
+   "active": false,
+   "stats": [
+    "Spirit Power: 18",
+    "Sprint Speed: 1m",
+    "Bonus Health: 75",
+    "Out of Combat Regen: 1.5"
+   ],
+   "description": "Concede Spirit Power: 18, Sprint Speed: 1m."
+  },
+  {
+   "name": "Mystic Slow",
+   "slug": "mystic-slow",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1102081447,
+   "active": false,
+   "stats": [
+    "Move Speed: 24%",
+    "Dash Distance: -12%",
+    "Sprint Speed: 0.75m",
+    "Bonus Health: 50"
+   ],
+   "description": "When the target takes spirit damage, they have their Move Speed reduced."
+  },
+  {
+   "name": "Mystic Vulnerability",
+   "slug": "mystic-vulnerability",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2081037738,
+   "active": false,
+   "stats": [
+    "Spirit Resist: -8%",
+    "Spirit Resist: 8%"
+   ],
+   "description": "When an enemy takes spirit damage, they have their spirit resist reduced."
+  },
+  {
+   "name": "Quicksilver Reload",
+   "slug": "quicksilver-reload",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 84321454,
+   "active": false,
+   "stats": [
+    "Fire Rate: 10%",
+    "Buff Duration: 12s",
+    "Damage: 44",
+    "Bullets Reloaded: 100%",
+    "Charge-Up Time: 18s"
+   ],
+   "description": "Your imbued ability charges up over time with bonus spirit damage, bonus fire rate, and reloads bullets on use."
+  },
+  {
+   "name": "Slowing Hex",
+   "slug": "slowing-hex",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1813726886,
+   "active": true,
+   "stats": [
+    "Move Speed: 16%",
+    "Dash Distance: -26%",
+    "Sprint Speed: 0.5m"
+   ],
+   "description": "Slows movement of enemy target. Also Silences their movement-based items and abilities. Increases the target's gravity. Does not affect target's stamina usage."
+  },
+  {
+   "name": "Spirit Sap",
+   "slug": "spirit-sap",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1219329868,
+   "active": true,
+   "stats": [
+    "Spirit Resist: -9%",
+    "Bonus Health: 50",
+    "Spirit Power: -30"
+   ],
+   "description": "Target an enemy to reduce their Spirit Resist and Spirit Power."
+  },
+  {
+   "name": "Suppressor",
+   "slug": "suppressor",
+   "category": "spirit",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1925087134,
+   "active": false,
+   "stats": [
+    "Spirit Power: 6",
+    "Fire Rate: 28%",
+    "Bullet Resist: 8%"
+   ],
+   "description": "When you deal spirit damage to enemies, you also reduce their Fire Rate."
+  },
+  {
+   "name": "Decay",
+   "slug": "decay",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3144988365,
+   "active": true,
+   "stats": [
+    "Spirit Power: 8",
+    "Incoming Healing: -55%",
+    "Bleed Damage: 1.95% DPS",
+    "Bonus Health: 65"
+   ],
+   "description": "Inflict damage over time to a target, dealing damage based on their current health. Decay's damage is non-lethal and does not apply item procs."
+  },
+  {
+   "name": "Disarming Hex",
+   "slug": "disarming-hex",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2061878743,
+   "active": true,
+   "stats": [
+    "Sprint Speed: 0.75m",
+    "Bonus Health: 75",
+    "Bullet Resist: -13%"
+   ],
+   "description": "Disarms enemy target and reduces their Bullet Resist."
+  },
+  {
+   "name": "Greater Expansion",
+   "slug": "greater-expansion",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1193964439,
+   "active": false,
+   "stats": [
+    "Ability Range: 30%",
+    "Radius: 30%",
+    "Spirit Resist: 10%"
+   ],
+   "description": "Increases the range and effect radius of your abilities and items."
+  },
+  {
+   "name": "Knockdown",
+   "slug": "knockdown",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1254091416,
+   "active": true,
+   "stats": [
+    "Stun Delay: 2s",
+    "Stun Duration: 0.5s",
+    "Bonus Health: 75",
+    "Ability Range: 5%",
+    "Radius: 5%"
+   ],
+   "description": "Apply a Stun after 2s. Stun duration is increased against airborne targets. Increases the target's gravity for the duration of the stun."
+  },
+  {
+   "name": "Radiant Regeneration",
+   "slug": "radiant-regeneration",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2947183272,
+   "active": false,
+   "stats": [
+    "Healing on Ability Cast: 40",
+    "Move Speed: 1.75m",
+    "Regeneration: 4HP/s",
+    "Regeneration Duration: 7s",
+    "Bonus Health: 90"
+   ],
+   "description": "While in-combat, Heal and gain bonus Movement Speed for a short duration when you cast an ability."
+  },
+  {
+   "name": "Rapid Recharge",
+   "slug": "rapid-recharge",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 787198704,
+   "active": false,
+   "stats": [
+    "Faster Time Between Charges: 30%",
+    "Bonus Ability Charges: 2",
+    "Cooldown Reduction For Charged Abilities: 14%",
+    "Bonus Spirit Power for Charged Abilities: 14"
+   ],
+   "description": "Concede Faster Time Between Charges: 30%, Bonus Ability Charges: 2."
+  },
+  {
+   "name": "Silence Wave",
+   "slug": "silence-wave",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 619484391,
+   "active": true,
+   "stats": [
+    "Bonus Health: 90",
+    "Damage: 75"
+   ],
+   "description": "Launch an expanding projectile which Silences enemies for a short duration and deals impact damage. Silence does not interrupt channeling abilities."
+  },
+  {
+   "name": "Spirit Snatch",
+   "slug": "spirit-snatch",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3190916303,
+   "active": false,
+   "stats": [
+    "Spirit Damage: 50",
+    "Spirit Resist: -12%",
+    "Spirit Resist Steal: 12%",
+    "Spirit Power: -25",
+    "Spirit Power Steal: 25",
+    "Melee Damage: 7%"
+   ],
+   "description": "When you perform a Light or Heavy Melee attack against a hero, the attack deals extra spirit damage and steals Spirit Resist and Spirit Power. Effects are reduced by 30% for Light Melee hits."
+  },
+  {
+   "name": "Superior Cooldown",
+   "slug": "superior-cooldown",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3261353684,
+   "active": false,
+   "stats": [
+    "Ability Cooldown Reduction: 20%",
+    "Out of Combat Regen: 4"
+   ],
+   "description": "Reduces the Cooldown of your abilities."
+  },
+  {
+   "name": "Superior Duration",
+   "slug": "superior-duration",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2717651715,
+   "active": false,
+   "stats": [
+    "Ability Duration: 28%",
+    "Bullet Resist: 8%"
+   ],
+   "description": "Increases the duration of your abilities and items."
+  },
+  {
+   "name": "Surge of Power",
+   "slug": "surge-of-power",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1292979587,
+   "active": false,
+   "stats": [
+    "Imbued Ability Spirit Power: 28",
+    "Fire Rate Bonus: 20%",
+    "Move Speed: 1.75m",
+    "Move Speed Duration: 8s"
+   ],
+   "description": "Imbue an ability with permanent Spirit Power. When that ability is used, gain bonus Move Speed and maintain full speed while attacking."
+  },
+  {
+   "name": "Tankbuster",
+   "slug": "tankbuster",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2121044373,
+   "active": false,
+   "stats": [
+    "Current Health Bonus Damage: 7.5%",
+    "Damage: 40",
+    "Charge-Up Time: 14s",
+    "Bonus Health: 50"
+   ],
+   "description": "Charges up over time with bonus spirit damage, causing abilities dealing more than 165 damage to deal additional damage. Ignores Spirit Resistance."
+  },
+  {
+   "name": "Torment Pulse",
+   "slug": "torment-pulse",
+   "category": "spirit",
+   "tier": 3,
+   "cost": 3200,
+   "id": 395944548,
+   "active": false,
+   "stats": [
+    "Bonus Health: 100",
+    "Pulse Damage: 25",
+    "Pulse Radius: 9m",
+    "Melee Resist: 22%"
+   ],
+   "description": "Periodically deals spirit damage to the closest two enemies nearby."
+  },
+  {
+   "name": "Arctic Blast",
+   "slug": "arctic-blast",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3812615317,
+   "active": true,
+   "stats": [
+    "End Radius: 16m",
+    "Move Speed: 48%",
+    "Slow Duration: 4s",
+    "Damage: 175",
+    "Spirit Resist: 10%",
+    "Freeze Duration: 1s"
+   ],
+   "description": "Release an expanding ice blast that deals spirit damage, Freezing and then Slowing targets it hits. Slowed targets have their stamina regen frozen"
+  },
+  {
+   "name": "Boundless Spirit",
+   "slug": "boundless-spirit",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2519598785,
+   "active": false,
+   "stats": [
+    "Spirit Power: 30",
+    "Bonus Health: 75",
+    "Out of Combat Regen: 4",
+    "Spirit Power: 15%"
+   ],
+   "description": "Concede Spirit Power: 30, Bonus Health: 75."
+  },
+  {
+   "name": "Cursed Relic",
+   "slug": "cursed-relic",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2617435668,
+   "active": true,
+   "stats": [
+    "Damage Penalty: -25%"
+   ],
+   "description": "Curses an enemy - interrupting, Silencing, Disarming, and preventing item usage. Removes all non-ultimate buffs. Your own Damage Output is reduced for the duration."
+  },
+  {
+   "name": "Echo Shard",
+   "slug": "echo-shard",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 630839635,
+   "active": true,
+   "stats": [
+    "Spirit Resist: 5%",
+    "Bullet Resist: 5%",
+    "Imbued Ability Cooldown: 100%"
+   ],
+   "description": "Reset the cooldown of the imbued non-ultimate ability. This item's cooldown is increased by the cooldown of the imbued ability."
+  },
+  {
+   "name": "Escalating Exposure",
+   "slug": "escalating-exposure",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3005970438,
+   "active": false,
+   "stats": [
+    "Max Frequency Per Target: 0.7s",
+    "Spirit Amp per Stack: 4.5%",
+    "Spirit Resist: 17%",
+    "Max Stacks: 12",
+    "Spirit Resist On Spirit Damage: -8%"
+   ],
+   "description": "Dealing spirit damage applies a stacking Spirit Amp that increases your spirit damage to the target."
+  },
+  {
+   "name": "Ethereal Shift",
+   "slug": "ethereal-shift",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2533252781,
+   "active": true,
+   "stats": [
+    "Buff Duration: 5s",
+    "Spirit Resist: 30%",
+    "Spirit Power: 20",
+    "Float Speed: 2.5m",
+    "Move Speed: 3m"
+   ],
+   "description": "Instantly enter a void state and become Invulnerable for a short duration."
+  },
+  {
+   "name": "Focus Lens",
+   "slug": "focus-lens",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2142980412,
+   "active": true,
+   "stats": [
+    "Damage On Expire: 35%",
+    "Fire Rate: 10%",
+    "Spirit Resist: -9%",
+    "Spirit Power: -30",
+    "Resist Reduction Duration: 12s"
+   ],
+   "description": "Target an enemy to Silence them. A portion of all damage dealt during the silence gets applied to the target when the silence wears off."
+  },
+  {
+   "name": "Lightning Scroll",
+   "slug": "lightning-scroll",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 493591231,
+   "active": false,
+   "stats": [
+    "Damage: 150",
+    "Move Speed: 64%",
+    "Bonus Health: 50",
+    "Stun Duration: 0.75s",
+    "Delay Before Effect: 3s",
+    "Sprint Speed: 0.75m"
+   ],
+   "description": "Damage from your ultimate applies a stun and deals bonus spirit damage after a short delay."
+  },
+  {
+   "name": "Magic Carpet",
+   "slug": "magic-carpet",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2800629741,
+   "active": true,
+   "stats": [
+    "Spirit Power: 14",
+    "Summon Duration: 1.3s",
+    "Bonus Fly Speed: 7m",
+    "Ability Duration: 15%",
+    "Air Control: 25%",
+    "Gravity Scale: -15%"
+   ],
+   "description": "Summon a Magic Carpet that will fly you away. While flying you are immune to slows and doing any action will dismiss the carpet. Cannot use abilities while the carpet is being summoned."
+  },
+  {
+   "name": "Mercurial Magnum",
+   "slug": "mercurial-magnum",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3919289022,
+   "active": false,
+   "stats": [
+    "Spirit Power: 7",
+    "Fire Rate: 22%",
+    "Buff Duration: 12s",
+    "Damage: 60",
+    "Bullets Reloaded: 100%",
+    "Charge-Up Time: 14s"
+   ],
+   "description": "Your imbued ability charges up over time with bonus spirit damage, bonus fire rate, and reloads bullets on use. Until your next reload, your bullets deal bonus spirit damage based on your Spirit Power."
+  },
+  {
+   "name": "Mystic Reverb",
+   "slug": "mystic-reverb",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3577481646,
+   "active": false,
+   "stats": [
+    "Damage: 50%",
+    "Delay Duration: 3s",
+    "Radius: 16m",
+    "Spirit Lifesteal: 8%",
+    "Imbued Lifesteal: 22%",
+    "Move Speed: 32%"
+   ],
+   "description": "Imbue an ability with Lifesteal and to apply slow on a hit target and deal an additional percentage of the damage dealt to enemies around the target after a short delay."
+  },
+  {
+   "name": "Refresher",
+   "slug": "refresher",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 677738769,
+   "active": true,
+   "stats": [
+    "Spirit Resist: 14%",
+    "Bullet Resist: 15%"
+   ],
+   "description": "Reset the cooldown of all your abilities and restore all your charges."
+  },
+  {
+   "name": "Scourge",
+   "slug": "scourge",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2417568017,
+   "active": true,
+   "stats": [
+    "Max Health per second: 2.3%",
+    "Radius: 10m",
+    "Spirit Resist: 40%",
+    "Bonus Health: 100",
+    "Debuff Resist: 20%"
+   ],
+   "description": "Apply Spirit Resist, Debuff Resist and an aura on a friendly target that deals damage to enemies proportional to their max health. Existing debuffs on the target are reduced. Can be self cast."
+  },
+  {
+   "name": "Spirit Burn",
+   "slug": "spirit-burn",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 343572757,
+   "active": false,
+   "stats": [
+    "Ability Range: 6%",
+    "Radius: 6%",
+    "Damage Threshold: 500",
+    "Explosion Damage: 50",
+    "Explosion Radius: 3m",
+    "Damage Per Second: 24"
+   ],
+   "description": "Dealing significant spirit damage to an enemy within 5s causes an explosion dealing damage and a burn to that enemy. While burning, enemies take damage over time and receive reduced healing. The cooldown is per enemy, so each target can only be burned once per cooldown. Deals half-damage on non-heroes."
+  },
+  {
+   "name": "Transcendent Cooldown",
+   "slug": "transcendent-cooldown",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 915014646,
+   "active": false,
+   "stats": [
+    "Ability Cooldown Reduction: 25%",
+    "Item Cooldown Reduction: 25%",
+    "Out of Combat Regen: 4"
+   ],
+   "description": "Reduces the Cooldown of your abilities and items."
+  },
+  {
+   "name": "Vortex Web",
+   "slug": "vortex-web",
+   "category": "spirit",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1152158042,
+   "active": true,
+   "stats": [
+    "Capture Radius: 12m",
+    "Tether Duration: 0.5s",
+    "Move Speed: 28%",
+    "Dash Distance: -36%",
+    "Ability Range: 8%",
+    "Radius: 8%"
+   ],
+   "description": "Throw a vacuum grenade, pulling all enemies into a small area and applying Slowing Hex. Alt Cast to Target Unit Directly."
+  },
+  {
+   "name": "Extra Health",
+   "slug": "extra-health",
+   "category": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "id": 3633614685,
+   "active": false,
+   "stats": [
+    "Bonus Health: 210"
+   ],
+   "description": "Concede Bonus Health: 210."
+  },
+  {
+   "name": "Extra Regen",
+   "slug": "extra-regen",
+   "category": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "id": 2829638276,
+   "active": false,
+   "stats": [
+    "Health Regen: 2.5",
+    "Out of Combat Regen: 1.5"
+   ],
+   "description": "Concede Health Regen: 2.5, Out of Combat Regen: 1.5."
+  },
+  {
+   "name": "Extra Stamina",
+   "slug": "extra-stamina",
+   "category": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "id": 4139877411,
+   "active": false,
+   "stats": [
+    "Stamina: 1",
+    "Stamina Recovery: 12%"
+   ],
+   "description": "Concede Stamina: 1, Stamina Recovery: 12%."
+  },
+  {
+   "name": "Grit",
+   "slug": "grit",
+   "category": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "id": 1672893796,
+   "active": true,
+   "stats": [
+    "Barrier: 200",
+    "Out of Combat Regen: 1.0",
+    "Barrier Duration: 4s"
+   ],
+   "description": "Gain a Barrier for a short duration."
+  },
+  {
+   "name": "Healing Rite",
+   "slug": "healing-rite",
+   "category": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "id": 1710079648,
+   "active": true,
+   "stats": [
+    "Total HP Regen: 300",
+    "Regen Duration: 20s",
+    "Sprint Speed: 2m"
+   ],
+   "description": "Grant Regen and Sprint Speed to the target. Gets dispelled if you take damage from enemy players or objectives. Can be self-cast."
+  },
+  {
+   "name": "Melee Lifesteal",
+   "slug": "melee-lifesteal",
+   "category": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "id": 1437614329,
+   "active": false,
+   "stats": [
+    "Melee Damage: 12%",
+    "Heal on Melee Hit: 100"
+   ],
+   "description": "Your next Melee attack heals you. This heal is 30% effective vs non-heroes. Cooldown is 1.5x as long for Light Melee hits."
+  },
+  {
+   "name": "Rebuttal",
+   "slug": "rebuttal",
+   "category": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "id": 4204808176,
+   "active": false,
+   "stats": [
+    "Bonus Health: 75",
+    "Parry Cooldown: 1.25s",
+    "Buff Duration: 6s",
+    "Bonus Damage: 30%",
+    "Damage Parried as Heal: 100%",
+    "Melee Resist: 18%"
+   ],
+   "description": "On a successful Parry against an enemy Hero, Heal yourself for the damage parried and returns that damage to the target, and temporarily gain increased damage."
+  },
+  {
+   "name": "Sprint Boots",
+   "slug": "sprint-boots",
+   "category": "vitality",
+   "tier": 1,
+   "cost": 800,
+   "id": 3399065363,
+   "active": false,
+   "stats": [
+    "Sprint Speed: 2.0m",
+    "Out of Combat Regen: 2"
+   ],
+   "description": "Concede Sprint Speed: 2.0m, Out of Combat Regen: 2."
+  },
+  {
+   "name": "Battle Vest",
+   "slug": "battle-vest",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1235347618,
+   "active": false,
+   "stats": [
+    "Bullet Resist: 18%",
+    "Out of Combat Regen: 3",
+    "Weapon Damage: 22%",
+    "Fire Rate: 7%"
+   ],
+   "description": "While you are above 65% health, gain weapon damage and bonus fire rate."
+  },
+  {
+   "name": "Bullet Lifesteal",
+   "slug": "bullet-lifesteal",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 499683006,
+   "active": false,
+   "stats": [
+    "Bullet Lifesteal: 15%",
+    "Bonus Health: 90",
+    "Weapon Damage: 10%"
+   ],
+   "description": "Concede Bullet Lifesteal: 15%, Bonus Health: 90."
+  },
+  {
+   "name": "Debuff Reducer",
+   "slug": "debuff-reducer",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1047818222,
+   "active": false,
+   "stats": [
+    "Debuff Resist: 25%",
+    "Bonus Health: 90"
+   ],
+   "description": "Reduces the duration of all negative effects applied to you."
+  },
+  {
+   "name": "Enchanter's Emblem",
+   "slug": "enchanters-emblem",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 3970837787,
+   "active": false,
+   "stats": [
+    "Spirit Power: 15",
+    "Spirit Resist: 18%",
+    "Out of Combat Regen: 2",
+    "Ability Cooldown Reduction: 5%"
+   ],
+   "description": "While you are above 65% health, gain bonus Spirit and Cooldown Reduction."
+  },
+  {
+   "name": "Enduring Speed",
+   "slug": "enduring-speed",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2447176615,
+   "active": false,
+   "stats": [
+    "Move Speed: 2.0m",
+    "Slow Resist: 25%",
+    "Out of Combat Regen: 2"
+   ],
+   "description": "Reduces the effect of enemy Move Speed penalties."
+  },
+  {
+   "name": "Guardian Ward",
+   "slug": "guardian-ward",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 857669956,
+   "active": true,
+   "stats": [
+    "Out of Combat Regen: 1.5",
+    "Buff Duration: 6s",
+    "Barrier: 250",
+    "Move Speed: 2.75m",
+    "Ability Range: 8%",
+    "Radius: 8%"
+   ],
+   "description": "Provide the target with a Barrier and temporary Move Speed. Can be self-cast. Cooldown is reduced by half when cast on someone else."
+  },
+  {
+   "name": "Healbane",
+   "slug": "healbane",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2603935618,
+   "active": false,
+   "stats": [
+    "Spirit Power: 7",
+    "Incoming Healing: -35%",
+    "Heal On Hero Kill: 170"
+   ],
+   "description": "Your spirit damage reduces the enemy's Incoming Healing. If an enemy hero dies under this effect, you receive a large heal."
+  },
+  {
+   "name": "Healing Booster",
+   "slug": "healing-booster",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2566692615,
+   "active": false,
+   "stats": [
+    "Outgoing Healing: 20%",
+    "Out of Combat Regen: 2"
+   ],
+   "description": "Increases the effectiveness of your healing."
+  },
+  {
+   "name": "Reactive Barrier",
+   "slug": "reactive-barrier",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1644605047,
+   "active": false,
+   "stats": [
+    "Barrier: 325",
+    "Out of Combat Regen: 1.0"
+   ],
+   "description": "Gain a Barrier when you are Stunned, Chained, Immobilized, Slept or Silenced."
+  },
+  {
+   "name": "Restorative Locket",
+   "slug": "restorative-locket",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2059712766,
+   "active": true,
+   "stats": [
+    "Radius: 32m",
+    "Spirit Resist: 8%",
+    "Heal Per Stack: 16",
+    "Max Stacks: 25",
+    "Max Stamina Restore: 3"
+   ],
+   "description": "When an enemy uses an ability within 32mm range from you, store one Restoration Stack. Consume all stacks to heal yourself and replenish up to 3 stamina based on how many stacks you have."
+  },
+  {
+   "name": "Return Fire",
+   "slug": "return-fire",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 3361075077,
+   "active": true,
+   "stats": [
+    "Bullet Damage Returned: 65%",
+    "Spirit Damage Returned: 25%",
+    "Bullet Resist: 10%"
+   ],
+   "description": "Automatically fire a bullet towards any attacker who damages you with their abilities or weapon."
+  },
+  {
+   "name": "Spirit Lifesteal",
+   "slug": "spirit-lifesteal",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 876563814,
+   "active": false,
+   "stats": [
+    "Spirit Power: 8",
+    "Spirit Lifesteal: 15%",
+    "Bonus Health: 90"
+   ],
+   "description": "Concede Spirit Power: 8, Spirit Lifesteal: 15%."
+  },
+  {
+   "name": "Spirit Shielding",
+   "slug": "spirit-shielding",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 112198670,
+   "active": false,
+   "stats": [
+    "Time Frame: 3.5s",
+    "Damage Threshold: 225",
+    "Barrier: 300",
+    "Out of Combat Regen: 2.5",
+    "Barrier Duration: 8s",
+    "Spirit Resist: 15%"
+   ],
+   "description": "Gain a Barrier whenever you take significant spirit damage from enemy Heroes in a small time frame."
+  },
+  {
+   "name": "Trophy Collector",
+   "slug": "trophy-collector",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 3074274290,
+   "active": false,
+   "stats": [
+    "Sprint Speed: 2.0m",
+    "Out of Combat Regen: 2",
+    "Sprint Speed: 0.15m",
+    "Ability Range: 0.75%",
+    "Souls per Minute: 16",
+    "Max Stacks: 16"
+   ],
+   "description": "Whenever you score an assist or kill, gain extra sprint, ability range and passive soul generation. This effect stacks and persists through death."
+  },
+  {
+   "name": "Weapon Shielding",
+   "slug": "weapon-shielding",
+   "category": "vitality",
+   "tier": 2,
+   "cost": 1600,
+   "id": 805079544,
+   "active": false,
+   "stats": [
+    "Time Frame: 4.0s",
+    "Damage Threshold: 250",
+    "Barrier: 300",
+    "Out of Combat Regen: 2.5",
+    "Barrier Duration: 8s",
+    "Bullet Resist: 18%"
+   ],
+   "description": "Gain a Barrier whenever you take significant weapon damage from enemy Heroes in a small time frame."
+  },
+  {
+   "name": "Bullet Resilience",
+   "slug": "bullet-resilience",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3140772621,
+   "active": false,
+   "stats": [
+    "Bullet Resist: 35%",
+    "Bullet Resist: 15%",
+    "Out of Combat Regen: 5"
+   ],
+   "description": "When below 50% health, gain additional Bullet Resist."
+  },
+  {
+   "name": "Counterspell",
+   "slug": "counterspell",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1414025773,
+   "active": false,
+   "stats": [
+    "Spirit Power: 20",
+    "Move Speed: 1.75m",
+    "Buff Duration: 6s",
+    "Spell Parry Duration: 0.8s",
+    "Bonus Health: 50",
+    "Spirit Power: 5"
+   ],
+   "description": "Your next parry protects you from the damage and effects of enemy abilities and items. On a successful spell parry heal and gain move speed and Spirit."
+  },
+  {
+   "name": "Dispel Magic",
+   "slug": "dispel-magic",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3731635960,
+   "active": true,
+   "stats": [
+    "Spirit Resist: 10%",
+    "Move Speed: 2m",
+    "Buff Duration: 3s",
+    "Heal Amount: 250"
+   ],
+   "description": "Purge all non-ultimate negative effects currently applied to you. If any effects were removed, heal yourself and gain a move speed bonus. Cannot be used while Stunned or Slept."
+  },
+  {
+   "name": "Fortitude",
+   "slug": "fortitude",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3585132399,
+   "active": false,
+   "stats": [
+    "Restore Delay: 10s",
+    "Max Health Regen: 2.25%",
+    "Move Speed: 1.5m",
+    "Bonus Health: 375"
+   ],
+   "description": "After not taking damage for a period, gain health regen. When you are above 75% health, you have bonus Move Speed."
+  },
+  {
+   "name": "Fury Trance",
+   "slug": "fury-trance",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1409190604,
+   "active": true,
+   "stats": [
+    "Bullet Lifesteal: 15%",
+    "Fire Rate: 32%",
+    "Spirit Resist: 40%",
+    "Bonus Health: 100",
+    "Weapon Damage: 10%",
+    "Move Speed: 1.5m"
+   ],
+   "description": "Grants Fire Rate, Spirit Resistance and Move Speed, and removes the Move Speed penalty while shooting, but Silences you and disables stamina usage and regeneration."
+  },
+  {
+   "name": "Healing Nova",
+   "slug": "healing-nova",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2956256701,
+   "active": true,
+   "stats": [
+    "Total HP Regen: 325",
+    "Regen Duration: 2s",
+    "Radius: 18m",
+    "Spirit Power: 8",
+    "Ability Range: 5%",
+    "Radius: 5%"
+   ],
+   "description": "Heal yourself and nearby allies."
+  },
+  {
+   "name": "Lifestrike",
+   "slug": "lifestrike",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1252627263,
+   "active": false,
+   "stats": [
+    "Move Speed: 48%",
+    "Slow Duration: 2.5s",
+    "Melee Damage: 16%",
+    "Heal on Melee Hit: 120",
+    "Melee Hit Heal: 35%",
+    "Bonus Health: 125"
+   ],
+   "description": "Your Melee Attack applies Movement Slow and heals you for a percentage of the Melee Damage dealt plus a fixed amount. This heal is 40% effective vs non-heroes. Cooldown is 1.5x as long for Light Melee hits."
+  },
+  {
+   "name": "Majestic Leap",
+   "slug": "majestic-leap",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 600033864,
+   "active": true,
+   "stats": [
+    "Interrupt Cooldown: 5s",
+    "Air Control: 100%",
+    "Air Control: 50%",
+    "Move Speed: 32%",
+    "Slow Duration: 2.5s",
+    "Barrier: 200"
+   ],
+   "description": "Launch yourself high into the air and grant yourself a Barrier. While in the air, you can use the active again to drop down faster. Cannot be used for 5s if attacked by enemy Hero."
+  },
+  {
+   "name": "Metal Skin",
+   "slug": "metal-skin",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1378931225,
+   "active": true,
+   "stats": [
+    "Bullet Resist: 12%",
+    "Active Movespeed Penalty: -1.5m",
+    "Dash Distance: -20%",
+    "Gravity Scale: 20%"
+   ],
+   "description": "Become immune to bullets."
+  },
+  {
+   "name": "Rescue Beam",
+   "slug": "rescue-beam",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1804594021,
+   "active": true,
+   "stats": [
+    "Heal Amount: 20%",
+    "Heal Interval: 0.2s",
+    "Move Speed: 0m",
+    "Sprint Speed: 0.75m",
+    "Ability Range: 6%",
+    "Radius: 6%"
+   ],
+   "description": "Heals a target allied hero and yourself for a percentage of Max Health. Once while healing, you can Pull the target towards you. Can be self-cast."
+  },
+  {
+   "name": "Spirit Resilience",
+   "slug": "spirit-resilience",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2163598980,
+   "active": false,
+   "stats": [
+    "Spirit Resist: 30%",
+    "Spirit Resist: 15%",
+    "Out of Combat Regen: 3"
+   ],
+   "description": "When below 50% health, gain additional Spirit Resist."
+  },
+  {
+   "name": "Stamina Mastery",
+   "slug": "stamina-mastery",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 334300056,
+   "active": false,
+   "stats": [
+    "Stamina: 2",
+    "Stamina Recovery: 18%",
+    "Air Jump/Dash Distance: 23%"
+   ],
+   "description": "Allows an additional use of Air Jump or Air Dash before landing."
+  },
+  {
+   "name": "Veil Walker",
+   "slug": "veil-walker",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 865958998,
+   "active": false,
+   "stats": [
+    "Fade Time: 0.25s",
+    "Spot Radius: 20m",
+    "Sprint Speed: 0m",
+    "Bonus Health: 125",
+    "Spirit Power: 6",
+    "Invisibility Duration: 8s"
+   ],
+   "description": "Walking through a cosmic veil grants you Stealth, Heal and increased Move Speed."
+  },
+  {
+   "name": "Warp Stone",
+   "slug": "warp-stone",
+   "category": "vitality",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3270001687,
+   "active": true,
+   "stats": [
+    "Bullet Resist: 30%",
+    "Buff Duration: 6s"
+   ],
+   "description": "Teleport straight ahead, gaining Bullet Resist."
+  },
+  {
+   "name": "Cheat Death",
+   "slug": "cheat-death",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3361811174,
+   "active": false,
+   "stats": [
+    "Death Immunity Duration: 4.5s",
+    "Bonus Health: 200",
+    "Bullet Resist: 15%",
+    "Damage Reduction: -60%",
+    "Incoming Healing: -60%",
+    "Move Speed: 0m"
+   ],
+   "description": "When you would take lethal damage, instead become temporarily death immune and remove all non-stun debuffs. While death immune, you deal reduced damage and have reduced healing."
+  },
+  {
+   "name": "Colossus",
+   "slug": "colossus",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2407781327,
+   "active": true,
+   "stats": [
+    "Base Health: 25%",
+    "Weapon Damage: 15%",
+    "Bullet Resist: 35%",
+    "Spirit Resist: 35%",
+    "Move Speed: 24%",
+    "Dash Distance: -22%"
+   ],
+   "description": "Grow larger in size, gaining bullet resist, spirit resist, and melee damage. Nearby enemies suffer from slow and have reduced dash speed."
+  },
+  {
+   "name": "Divine Barrier",
+   "slug": "divine-barrier",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1662311306,
+   "active": true,
+   "stats": [
+    "Out of Combat Regen: 1.5",
+    "Buff Duration: 6s",
+    "Barrier: 600",
+    "Move Speed: 2.75m",
+    "Ability Range: 10%",
+    "Radius: 10%"
+   ],
+   "description": "Remove all non-stun debuffs from the target and provide them with a Barrier and Move Speed. Can be self-cast. Cooldown is reduced by half when cast on someone else."
+  },
+  {
+   "name": "Diviner's Kevlar",
+   "slug": "diviners-kevlar",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2820116164,
+   "active": false,
+   "stats": [
+    "Spirit Power: 40",
+    "Barrier: 1000",
+    "Buff Duration: 20s",
+    "Ability Duration: 15%",
+    "Ultimate Cooldown Reduction: 10%"
+   ],
+   "description": "Upon casting an ultimate ability gain a Barrier and temporary Spirit Power."
+  },
+  {
+   "name": "Healing Tempo",
+   "slug": "healing-tempo",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1427630806,
+   "active": false,
+   "stats": [
+    "Fire Rate: 35%",
+    "Buff Duration: 7s",
+    "Move Speed: 1.25m",
+    "Spirit Resist: 10%",
+    "Health Regen: 6",
+    "Outgoing Healing: 25%"
+   ],
+   "description": "Applying heal to yourself or an ally grants the target bonus fire rate and bonus move speed. Does not apply on innate Regen or passive Bullet/Spirit Lifesteals."
+  },
+  {
+   "name": "Indomitable",
+   "slug": "indomitable",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 951866250,
+   "active": false,
+   "stats": [
+    "Bullet Resist: 10%",
+    "Spirit Resist: 10%",
+    "Cooldown Reduction: 20s",
+    "Barrier: 325",
+    "Out of Combat Regen: 2.0"
+   ],
+   "description": "The next Stun, Chain, Immobilize, Sleep, Silence or Fear is automatically cleansed. When this happens, you gain a barrier and all your ability cooldowns get reduced by 20%."
+  },
+  {
+   "name": "Infuser",
+   "slug": "infuser",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1797283378,
+   "active": true,
+   "stats": [
+    "Spirit Power: 8",
+    "Bonus Health: 100",
+    "Spirit Power: 30",
+    "Spirit Lifesteal: 75%",
+    "Spirit Resist: 10%",
+    "Spirit Lifesteal: 15%"
+   ],
+   "description": "Gain Spirit Lifesteal and Spirit Power."
+  },
+  {
+   "name": "Inhibitor",
+   "slug": "inhibitor",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2037039379,
+   "active": false,
+   "stats": [
+    "Bonus Health: 150",
+    "Debuff Duration: 5s",
+    "Buildup Per Shot: 0.77%",
+    "Buildup Decay Time: 5s",
+    "Damage Penalty: -30%",
+    "Weapon Damage: 10%"
+   ],
+   "description": "Your bullets build up to reduce the target's outgoing damage and apply healing reduction."
+  },
+  {
+   "name": "Juggernaut",
+   "slug": "juggernaut",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1250307611,
+   "active": false,
+   "stats": [
+    "Melee Resist: 25%",
+    "Slow Resist: 50%",
+    "Fire Rate: 40%",
+    "Health Regen: 15",
+    "Move Speed: 2.5m",
+    "Duration: 4s"
+   ],
+   "description": "Enemies that shoot you have their Fire Rate slowed."
+  },
+  {
+   "name": "Leech",
+   "slug": "leech",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 865846625,
+   "active": false,
+   "stats": [
+    "Spirit Power: 12",
+    "Spirit Lifesteal: 30%",
+    "Bullet Lifesteal: 30%",
+    "Weapon Damage: 12%",
+    "Bonus Health: 180"
+   ],
+   "description": "Reduces the effect of enemy applied healing reduction."
+  },
+  {
+   "name": "Phantom Strike",
+   "slug": "phantom-strike",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1371725689,
+   "active": true,
+   "stats": [
+    "Spirit Power: 8",
+    "Weapon Damage: 15%",
+    "Move Speed: 40%",
+    "Debuff Duration: 3s",
+    "Impact Damage: 75"
+   ],
+   "description": "Teleport to an enemy target and pull them to the ground. Dealing damage, Move speed reduction and Disarm."
+  },
+  {
+   "name": "Plated Armor",
+   "slug": "plated-armor",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3491236900,
+   "active": false,
+   "stats": [
+    "Deflection Percent: 30%",
+    "On-Hit Prevention Percent: 50%",
+    "Bonus Health: 130"
+   ],
+   "description": "Gain a chance to either deflect incoming bullets, preventing all weapon damage or prevent all on-hit effects from bullets."
+  },
+  {
+   "name": "Siphon Bullets",
+   "slug": "siphon-bullets",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1282141666,
+   "active": false,
+   "stats": [
+    "Weapon Damage: 15%",
+    "Bullet Resist: 10%",
+    "Max Stacks: 9999",
+    "Steal Duration: 17s",
+    "Max Frequency: 1.2s",
+    "Max HP Steal: 2.5%"
+   ],
+   "description": "Your bullets temporarily steal Max HP from enemies. Enemies regain their stolen health when the debuff expires."
+  },
+  {
+   "name": "Spellbreaker",
+   "slug": "spellbreaker",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1955841979,
+   "active": false,
+   "stats": [
+    "Spirit Resist: 18%",
+    "Debuff Resist: 25%",
+    "Damage Threshold: 175",
+    "Spirit Damage Reduction: 65%",
+    "Bonus Health: 90"
+   ],
+   "description": "The next instance of high spirit damage you take is significantly reduced."
+  },
+  {
+   "name": "Unstoppable",
+   "slug": "unstoppable",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3357231760,
+   "active": true,
+   "stats": [
+    "Bonus Health: 125",
+    "Debuff Resist: 25%"
+   ],
+   "description": "Temporarily suppress negative status effects and become immune to Stun, Silence, Sleep, Root, and Disarm. Cannot be used while Stunned or Slept."
+  },
+  {
+   "name": "Vampiric Burst",
+   "slug": "vampiric-burst",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1055679805,
+   "active": true,
+   "stats": [
+    "Fire Rate: 34%",
+    "Bullet Lifesteal: 75%",
+    "Bonus Health: 100",
+    "Ammo: 75%",
+    "Bullet Resist: 10%",
+    "Bullet Lifesteal: 15%"
+   ],
+   "description": "Grants Lifesteal, Fire Rate, and Ammo. This added Ammo is not limited by your max magazine size."
+  },
+  {
+   "name": "Witchmail",
+   "slug": "witchmail",
+   "category": "vitality",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3028234315,
+   "active": false,
+   "stats": [
+    "Spirit Power: 14",
+    "Spirit Resist: 22%",
+    "Cooldown Reduction per Hit: 4s",
+    "Ability Cooldown Reduction: 7%",
+    "Damage Threshold: 75"
+   ],
+   "description": "Taking heavy hits of spirit damage from an enemy reduces a random ability cooldown."
+  },
+  {
+   "name": "Close Quarters",
+   "slug": "close-quarters",
+   "category": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "id": 1342610602,
+   "active": false,
+   "stats": [
+    "Weapon Damage: 20%",
+    "Close Range: 15m",
+    "Melee Resist: 20%"
+   ],
+   "description": "Deal additional Weapon Damage when in close range to your target."
+  },
+  {
+   "name": "Extended Magazine",
+   "slug": "extended-magazine",
+   "category": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "id": 1548066885,
+   "active": false,
+   "stats": [
+    "Max Ammo: 30%",
+    "Weapon Damage: 8%"
+   ],
+   "description": "Concede Max Ammo: 30%, Weapon Damage: 8%."
+  },
+  {
+   "name": "Headshot Booster",
+   "slug": "headshot-booster",
+   "category": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "id": 2010028405,
+   "active": false,
+   "stats": [
+    "Head Shot Bonus Damage: 45",
+    "Bonus Health: 30",
+    "Proc Chance: 100%"
+   ],
+   "description": "Your next headshot against an enemy Hero deals bonus weapon damage."
+  },
+  {
+   "name": "High-Velocity Rounds",
+   "slug": "high-velocity-rounds",
+   "category": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "id": 3077079169,
+   "active": false,
+   "stats": [
+    "Bullet Velocity: 45%",
+    "Weapon Damage: 8%"
+   ],
+   "description": "Concede Bullet Velocity: 45%, Weapon Damage: 8%."
+  },
+  {
+   "name": "Monster Rounds",
+   "slug": "monster-rounds",
+   "category": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "id": 1009965641,
+   "active": false,
+   "stats": [
+    "Weapon Damage vs. NPCs: 25%",
+    "Out of Combat Regen: 1",
+    "Bullet Resist vs. NPCs: 25%"
+   ],
+   "description": "Concede Weapon Damage vs. NPCs: 25%, Out of Combat Regen: 1."
+  },
+  {
+   "name": "Rapid Rounds",
+   "slug": "rapid-rounds",
+   "category": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "id": 668299740,
+   "active": false,
+   "stats": [
+    "Fire Rate: 9%"
+   ],
+   "description": "Concede Fire Rate: 9%."
+  },
+  {
+   "name": "Restorative Shot",
+   "slug": "restorative-shot",
+   "category": "weapon",
+   "tier": 1,
+   "cost": 800,
+   "id": 3862866912,
+   "active": false,
+   "stats": [
+    "Radius: 1m",
+    "Proc Chance: 100%",
+    "Healing From Heroes: 50",
+    "Healing From NPCs / Orbs: 20",
+    "Weapon Damage: 6%"
+   ],
+   "description": "Your next bullet will heal you based on what target you hit."
+  },
+  {
+   "name": "Active Reload",
+   "slug": "active-reload",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 381961617,
+   "active": false,
+   "stats": [
+    "Bullet Lifesteal: 16%",
+    "Fire Rate: 25%",
+    "Max Ammo: 20%",
+    "Move Speed: 0.75m"
+   ],
+   "description": "While reloading, pressing Reload during the highlighted portion will instantly finish your reload and grant you Fire Rate, Bullet Lifesteal and Move Speed."
+  },
+  {
+   "name": "Fleetfoot",
+   "slug": "fleetfoot",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 3403085434,
+   "active": true,
+   "stats": [
+    "Move Speed: 3.0m",
+    "Slide Distance: 35%",
+    "Bullet Resist: 6%",
+    "Slow Resist: 40%",
+    "Weapon Damage: 6%"
+   ],
+   "description": "Gain bonus Move Speed and Slow Resistance. Removes the Move Speed penalty while shooting."
+  },
+  {
+   "name": "Intensifying Magazine",
+   "slug": "intensifying-magazine",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2407033488,
+   "active": false,
+   "stats": [
+    "Max Ammo: 20%",
+    "Time for Max Damage: 2.5s",
+    "Max Weapon Damage: 45%"
+   ],
+   "description": "Increases Weapon Damage as you continuously fire your weapon."
+  },
+  {
+   "name": "Kinetic Dash",
+   "slug": "kinetic-dash",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 3977876567,
+   "active": false,
+   "stats": [
+    "Fire Rate: 25%",
+    "Temporary Ammo: 6",
+    "Stamina: 1",
+    "Stamina Recovery: 12%"
+   ],
+   "description": "When you Dash-Jump you gain Fire Rate and bonus Ammo until your next reload. Lasts up to 7s."
+  },
+  {
+   "name": "Long Range",
+   "slug": "long-range",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 3331811235,
+   "active": false,
+   "stats": [
+    "Weapon Damage: 40%",
+    "Min. Distance: 15m",
+    "Sprint Speed: 0.75m",
+    "Weapon Fall-off Range: 8%"
+   ],
+   "description": "Deal additional Weapon Damage when beyond a minimum distance from your target."
+  },
+  {
+   "name": "Melee Charge",
+   "slug": "melee-charge",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 26002154,
+   "active": false,
+   "stats": [
+    "Bullet Resist: 6%",
+    "Melee Damage: 10%",
+    "Heavy Melee Distance: 50%",
+    "Bonus Heavy Damage: 25%"
+   ],
+   "description": "Your next Heavy Melee attack against an enemy deals increased damage."
+  },
+  {
+   "name": "Mystic Shot",
+   "slug": "mystic-shot",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 395867183,
+   "active": false,
+   "stats": [
+    "Radius: 1m",
+    "Proc Chance: 100%",
+    "Max Frequency: 1s",
+    "Spirit Damage: 40",
+    "Spirit Power: 7"
+   ],
+   "description": "Your next bullet deals bonus spirit damage."
+  },
+  {
+   "name": "Opening Rounds",
+   "slug": "opening-rounds",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2064029594,
+   "active": false,
+   "stats": [
+    "Spirit Power: 7",
+    "Bullet Velocity: 60%",
+    "Weapon Damage: 8%",
+    "Weapon Damage: 25%"
+   ],
+   "description": "Your attacks have additional Weapon Damage against enemies above 50% health."
+  },
+  {
+   "name": "Recharging Rush",
+   "slug": "recharging-rush",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1763073141,
+   "active": false,
+   "stats": [
+    "Max Ammo: 20%",
+    "Weapon Damage: 10%",
+    "Damage Threshold: 200",
+    "Time Frame: 3.5s"
+   ],
+   "description": "Dealing significant weapon damage replenishes a charge for each of your charged abilities."
+  },
+  {
+   "name": "Slowing Bullets",
+   "slug": "slowing-bullets",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 393974127,
+   "active": false,
+   "stats": [
+    "Move Speed: 24%",
+    "Dash Distance: -20%",
+    "Slow Duration: 3.5s",
+    "Buildup Decay Time: 5s",
+    "Buildup Per Shot: 0.7%"
+   ],
+   "description": "Your bullets build up a Movement Slow on enemies."
+  },
+  {
+   "name": "Spirit Shredder",
+   "slug": "spirit-shredder-bullets",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1144549437,
+   "active": false,
+   "stats": [
+    "Spirit Resist: -8%",
+    "Debuff Duration: 8s",
+    "Spirit Lifesteal: 10%"
+   ],
+   "description": "Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them."
+  },
+  {
+   "name": "Split Shot",
+   "slug": "split-shot",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 3647584222,
+   "active": true,
+   "stats": [
+    "Buff Duration: 5s",
+    "Weapon Multishot: 5",
+    "Stack Duration: 12s",
+    "Weapon Damage per Stack: 8%",
+    "Max Stacks: 5"
+   ],
+   "description": "Make your weapon fire multishot. Hitting more than one Hero per attack will grant a stacking weapon damage bonus. Targets can only be hit once per multishot."
+  },
+  {
+   "name": "Stalker",
+   "slug": "stalker",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 98582110,
+   "active": false,
+   "stats": [
+    "Bonus Health: 50",
+    "Damage Per Second: 17",
+    "Close Range: 8m",
+    "Bonus Radius: 25m",
+    "Bullet Resist: -6%",
+    "Debuff Duration: 5s"
+   ],
+   "description": "Dealing weapon damage at close range opens a wound and grants you bonus move speed. Wounded enemies take spirit damage over time, have reduced bullet resist, and are revealed through walls."
+  },
+  {
+   "name": "Swift Striker",
+   "slug": "swift-striker",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 4104549924,
+   "active": false,
+   "stats": [
+    "Fire Rate: 20%",
+    "Sprint Speed: 0.75m"
+   ],
+   "description": "Concede Fire Rate: 20%, Sprint Speed: 0.75m."
+  },
+  {
+   "name": "Titanic Magazine",
+   "slug": "titanic-magazine",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 2356412290,
+   "active": false,
+   "stats": [
+    "Max Ammo: 100%",
+    "Weapon Damage: 14%"
+   ],
+   "description": "Concede Max Ammo: 100%, Weapon Damage: 14%."
+  },
+  {
+   "name": "Weakening Headshot",
+   "slug": "weakening-headshot",
+   "category": "weapon",
+   "tier": 2,
+   "cost": 1600,
+   "id": 1770441818,
+   "active": false,
+   "stats": [
+    "Bullet Resist: -12%",
+    "Debuff Duration: 12s",
+    "Bonus Health: 60"
+   ],
+   "description": "Landing a Headshot reduces their Bullet Resist."
+  },
+  {
+   "name": "Alchemical Fire",
+   "slug": "alchemical-fire",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1932939246,
+   "active": true,
+   "stats": [
+    "Damage Per Second: 45",
+    "Max DPS: 95",
+    "Radius: 10m",
+    "Bullet Resist: -7%",
+    "Spirit Power: 10"
+   ],
+   "description": "Throw a flask that explodes on contact, creating an area that does increasing spirit damage per second and reduces enemy Bullet Resist. 50% less effective vs non-heroes."
+  },
+  {
+   "name": "Ballistic Enchantment",
+   "slug": "ballistic-enchantment",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3294954488,
+   "active": false,
+   "stats": [
+    "Ability Range: 22%",
+    "Radius: 22%",
+    "Weapon Damage per Stack: 20%",
+    "Non-Hero Weapon Damage: 5%",
+    "Non-Hero Stack Limit: 8"
+   ],
+   "description": "Imbue an ability with increased range. Dealing damage with that ability grants you increased weapon damage per unique hero hit. Has reduced effect on non-heroes."
+  },
+  {
+   "name": "Berserker",
+   "slug": "berserker",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1414319208,
+   "active": false,
+   "stats": [
+    "Duration: 10s",
+    "Damage taken to Stack: 120",
+    "Weapon Damage per Stack: 7%",
+    "Max Stacks: 10.0",
+    "Bullet Resist: 8%"
+   ],
+   "description": "Your Weapon Damage increases as you take sustained damage."
+  },
+  {
+   "name": "Blood Tribute",
+   "slug": "blood-tribute",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 989206714,
+   "active": true,
+   "stats": [
+    "Spirit Resist: 8%",
+    "Health Drain: 50/s",
+    "Fire Rate: 35%",
+    "Debuff Resist: 35%",
+    "Debuff Resist: 8%",
+    "Move Speed: 2.0m"
+   ],
+   "description": "Toggle: Continually sacrifice Health to improve fire rate, Debuff Resistance and Move Speed."
+  },
+  {
+   "name": "Burst Fire",
+   "slug": "burst-fire",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2739107182,
+   "active": false,
+   "stats": [
+    "Fire Rate: 10%",
+    "Fire Rate: 32%",
+    "Slide Distance: 50%",
+    "Move Speed: 1.25m"
+   ],
+   "description": "Briefly gain Fire Rate and Move Speed when one of your bullets hits a hero."
+  },
+  {
+   "name": "Cultist Sacrifice",
+   "slug": "cultist-sacrifice",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 709540378,
+   "active": true,
+   "stats": [
+    "Weapon Damage vs. NPCs: 30%",
+    "Out of Combat Regen: 2",
+    "Bullet Resist vs. NPCs: 30%",
+    "Bonus Souls: 170%",
+    "Bonus Health: 50",
+    "Weapon Damage: 10%"
+   ],
+   "description": "Target an enemy NPC and consume it for 170% Bonus Souls and grants a powerful long lasting buff."
+  },
+  {
+   "name": "Escalating Resilience",
+   "slug": "escalating-resilience",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2463960640,
+   "active": false,
+   "stats": [
+    "Max Bullet Resist: 30%",
+    "Bullet Resist per Stack: 2%",
+    "Stack Duration: 24s",
+    "Weapon Damage: 18%",
+    "Bonus Health: 75",
+    "Max Ammo: 35%"
+   ],
+   "description": "Grants Bullet Resist when your bullets hit a hero. Each shot can only grant one stack."
+  },
+  {
+   "name": "Express Shot",
+   "slug": "express-shot",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 690458959,
+   "active": false,
+   "stats": [
+    "Bullet Velocity: 60%",
+    "Weapon Damage: 8%",
+    "Extra Ammo Consumed: 2",
+    "Bullet Velocity: 100%",
+    "Weapon Damage: 125%",
+    "Secondary Fire Weapon Damage: 38%"
+   ],
+   "description": "Your next attack will fire twice in quick succession with increased damage and velocity. This attack consumes extra ammo."
+  },
+  {
+   "name": "Headhunter",
+   "slug": "headhunter",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 4053935515,
+   "active": false,
+   "stats": [
+    "Head Shot Bonus Damage: 75",
+    "Weapon Damage: 5%",
+    "Bonus Health: 50",
+    "Heal Per Headshot: 4%",
+    "Move Speed: 1.75m",
+    "Move Speed Duration: 3s"
+   ],
+   "description": "Your next headshot against an enemy Hero deals bonus weapon damage, heal you, and briefly grants bonus move speed."
+  },
+  {
+   "name": "Heroic Aura",
+   "slug": "heroic-aura",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2108215830,
+   "active": true,
+   "stats": [
+    "Fire Rate: 26%",
+    "Radius: 35m",
+    "Active Radius: 35m",
+    "Move Speed: 2.25m",
+    "Bullet Resist: 17%",
+    "Sprint Speed: 1.5m"
+   ],
+   "description": "Provides Bullet Resist to nearby friendly units. Provides move speed and fire rate to you and nearby allies. Minions get double value."
+  },
+  {
+   "name": "Hollow Point",
+   "slug": "hollow-point",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2678489038,
+   "active": false,
+   "stats": [
+    "Weapon Damage: 35%",
+    "Out of Combat Regen: 4.5",
+    "Bonus Health: 125",
+    "Bullet Resist: -10%",
+    "Debuff Duration: 8s"
+   ],
+   "description": "When you are above 65% health, deal additional Weapon Damage and your bullets reduce enemy Bullet Resist."
+  },
+  {
+   "name": "Hunter's Aura",
+   "slug": "hunters-aura",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2481177645,
+   "active": false,
+   "stats": [
+    "Bonus Health: 100",
+    "Radius: 15m",
+    "Bullet Resist: -10%",
+    "Fire Rate: 15%",
+    "Sprint Speed: 0.75m"
+   ],
+   "description": "Reduces nearby enemies' Bullet Resist and Fire Rate. If there is only one enemy hero nearby, this effect is doubled."
+  },
+  {
+   "name": "Point Blank",
+   "slug": "point-blank",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2095565695,
+   "active": false,
+   "stats": [
+    "Weapon Damage: 50%",
+    "Move Speed: 20%",
+    "Slow Duration: 2.5s",
+    "Close Range: 15m",
+    "Melee Resist: 30%",
+    "Bonus Health: 75"
+   ],
+   "description": "When in close range to your target, gain Weapon Damage and your bullets apply a Movement Slow."
+  },
+  {
+   "name": "Shadow Weave",
+   "slug": "shadow-weave",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 1798666702,
+   "active": true,
+   "stats": [
+    "Fade Time: 0.6s",
+    "Invis Sprint Speed: 5m",
+    "Spot Radius: 20m",
+    "Ambush Duration: 5s",
+    "Time to Full Ambush: 6s",
+    "Ambush Weapon Damage: 50%"
+   ],
+   "description": "Become Stealthed. Whenever you take damage while Stealthed you get briefly revealed. Attacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Weapon Damage and Spirit Power."
+  },
+  {
+   "name": "Sharpshooter",
+   "slug": "sharpshooter",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 2152872419,
+   "active": false,
+   "stats": [
+    "Weapon Damage: 10%",
+    "Weapon Damage: 60%",
+    "Min. Distance: 15m",
+    "Weapon Fall-off Range: 20%",
+    "Weapon Zoom: 25%",
+    "Move Speed: -0.7m"
+   ],
+   "description": "Deal additional Weapon Damage when beyond a minimum distance from your target."
+  },
+  {
+   "name": "Spirit Rend",
+   "slug": "spirit-rend",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 4075861416,
+   "active": false,
+   "stats": [
+    "Max Frequency: 2s",
+    "Bonus Health: 75",
+    "Max Stacks: 4",
+    "Spirit Lifesteal: 10%",
+    "Spirit Resist on Headshot: -7%",
+    "Spirit Resist: -8%"
+   ],
+   "description": "Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them. Landing headshots against the target reduces their Spirit Resist further."
+  },
+  {
+   "name": "Tesla Bullets",
+   "slug": "tesla-bullets",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 811521119,
+   "active": false,
+   "stats": [
+    "Max Frequency: 0.2s",
+    "Shock Damage: 33",
+    "Damage on Jump: 33",
+    "Jump Radius: 8m",
+    "Proc Chance: 15%",
+    "Max Jumps: 4"
+   ],
+   "description": "Your bullets have a chance to shock your target. The shock will jump to a nearby enemy."
+  },
+  {
+   "name": "Toxic Bullets",
+   "slug": "toxic-bullets",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3696726732,
+   "active": false,
+   "stats": [
+    "Bleed Damage: 1.9% DPS",
+    "Duration: 4s",
+    "Buildup Per Shot: 1.28%",
+    "Buildup Decay Time: 5s",
+    "Incoming Healing: -40%"
+   ],
+   "description": "Your bullets build up a Bleed on enemies, causing them to lose a percentage of their Max Health over time. Also reduces Incoming Healing on the bleeding target."
+  },
+  {
+   "name": "Weighted Shots",
+   "slug": "weighted-shots",
+   "category": "weapon",
+   "tier": 3,
+   "cost": 3200,
+   "id": 3791587546,
+   "active": false,
+   "stats": [
+    "Weapon Damage: 30%",
+    "Debuff Resist: 22%",
+    "Stamina Recovery: -14%",
+    "Move Speed: 24%",
+    "Dash Distance: -20%",
+    "Slow Duration: 3.5s"
+   ],
+   "description": "Your bullets build up a Movement Slow on enemies."
+  },
+  {
+   "name": "Armor Piercer",
+   "slug": "armor-piercing-rounds",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 673001892,
+   "active": false,
+   "stats": [
+    "Bullet Velocity: 60%",
+    "Proc Chance: 60%",
+    "Weapon Damage: 8%"
+   ],
+   "description": "Your Bullets have a chance to become unavoidable, piercing through enemies and ignoring their Bullet Resistance."
+  },
+  {
+   "name": "Capacitor",
+   "slug": "capacitor",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 710436191,
+   "active": true,
+   "stats": [
+    "Max Frequency: 0.2s",
+    "Shock Damage: 43",
+    "Damage on Jump: 43",
+    "Jump Radius: 10m",
+    "Proc Chance: 20%",
+    "Max Jumps: 6"
+   ],
+   "description": "Launch a projectile that deals damage, applies a strong slow that recovers over time, prevents Stamina usage and Silences their movement-based items and abilities."
+  },
+  {
+   "name": "Crippling Headshot",
+   "slug": "crippling-headshot",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3884003354,
+   "active": false,
+   "stats": [
+    "Bonus Health: 125",
+    "Bullet Resist: -16%",
+    "Spirit Resist: -16%",
+    "Incoming Healing: -40%",
+    "Debuff Duration: 12s"
+   ],
+   "description": "Landing a Headshot will reduce their Bullet, Spirit Resist, and Incoming Healing."
+  },
+  {
+   "name": "Crushing Fists",
+   "slug": "crushing-fists",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 800008313,
+   "active": false,
+   "stats": [
+    "Bullet Resist: 12%",
+    "Melee Damage: 22%",
+    "Heavy Melee Distance: 60%",
+    "Bonus Heavy Damage: 25%",
+    "Max Stacks: 6",
+    "Debuff Duration: 8s"
+   ],
+   "description": "Your melee damage will restore ammo and apply a stacking bullet resist debuff on enemies. Heavy melee applies 2 stacks. If the target reaches max stacks, they will be stunned."
+  },
+  {
+   "name": "Frenzy",
+   "slug": "frenzy",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 339443430,
+   "active": false,
+   "stats": [
+    "Health Threshold: 50%",
+    "Bonus Health: 160",
+    "Fire Rate: 15%",
+    "Bullet Lifesteal: 10%",
+    "Move Speed: 4m",
+    "Fire Rate: 40%"
+   ],
+   "description": "While you are below 50% health, you gain stat bonuses for a duration and existing debuffs on you are reduced."
+  },
+  {
+   "name": "Glass Cannon",
+   "slug": "glass-cannon",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 365620721,
+   "active": false,
+   "stats": [
+    "Weapon Damage: 85%",
+    "Max Health: -13%",
+    "Bonus Ammo Per Kill: 2",
+    "Fire Rate per Kill: 7%",
+    "Max Stacks: 8",
+    "Bullet Slow Proc: 30%"
+   ],
+   "description": "Each hero kill grants permanent Fire Rate (up to a max of 8 times). Death results in the loss of 1 stack."
+  },
+  {
+   "name": "Lucky Shot",
+   "slug": "lucky-shot",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 1396247347,
+   "active": false,
+   "stats": [
+    "Radius: 1m",
+    "Proc Chance: 25%",
+    "Bonus Weapon Damage: 100%",
+    "Max Ammo: 30%"
+   ],
+   "description": "Your bullets have a chance to be empowered, causing them to deal bonus weapon damage on hit. Bonus damage cannot Crit."
+  },
+  {
+   "name": "Ricochet",
+   "slug": "ricochet",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2480592370,
+   "active": false,
+   "stats": [
+    "Ricochet Damage: 65%",
+    "Ricochet Range: 13m",
+    "Ricochet Targets: 2",
+    "Fire Rate: 18%"
+   ],
+   "description": "Your bullets will ricochet on enemies near your target, applying any bullet procs and dealing a percentage of the original damage."
+  },
+  {
+   "name": "Silencer",
+   "slug": "silencer",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 3133167885,
+   "active": true,
+   "stats": [
+    "Debuff Duration: 2s",
+    "Weapon Damage: 20%"
+   ],
+   "description": "For the next 4s, all your bullets immediately apply Silence. Silence prevents targets from using abilities."
+  },
+  {
+   "name": "Spellslinger",
+   "slug": "spellslinger",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2221211450,
+   "active": false,
+   "stats": [
+    "Ability Cooldown Reduction: 5%",
+    "Fire Rate: 11%",
+    "Reload Time: -10%",
+    "Buff Duration: 18s",
+    "Max Stacks: 6"
+   ],
+   "description": "While in-combat whenever you cast an ability or item, gain a stacking buff that improves fire rate and reload speed. Each stack refreshes the duration."
+  },
+  {
+   "name": "Spiritual Overflow",
+   "slug": "spiritual-overflow",
+   "category": "weapon",
+   "tier": 4,
+   "cost": 6400,
+   "id": 2226497419,
+   "active": false,
+   "stats": [
+    "Spirit Power: 8",
+    "Spirit Lifesteal: 15%",
+    "Bonus Health: 90",
+    "Fire Rate: 25%",
+    "Spirit Power: 30",
+    "Spirit Lifesteal: 10%"
+   ],
+   "description": "Gain bonus Fire Rate, Spirit Power and Spirit Lifesteal by charging up when shooting heroes."
+  }
+ ]
+}

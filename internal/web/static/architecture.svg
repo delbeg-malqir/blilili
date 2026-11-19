@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1060" viewBox="0 0 1500 1060" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0d13"/><stop offset="1" stop-color="#06080c"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111722"/><stop offset="1" stop-color="#0b0f16"/></linearGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8d97ab"/></marker>
+<marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f2a94f"/></marker>
+<marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4fd1c5"/></marker>
+<style>
+.box{fill:url(#panel);stroke:#2b3444;stroke-width:1.4}
+.box-amber{fill:url(#panel);stroke:#f2a94f;stroke-width:1.5}
+.box-teal{fill:url(#panel);stroke:#4fd1c5;stroke-width:1.4}
+.title{fill:#e9ecf3;font-size:15px;font-weight:700;letter-spacing:.4px}
+.sub{fill:#8d97ab;font-size:11px}
+.small{fill:#6f7a8e;font-size:10px}
+.mono{fill:#cfd6e4;font-size:10.5px;font-family:ui-monospace,Consolas,monospace}
+.kicker{fill:#f2a94f;font-size:10px;font-weight:700;letter-spacing:1.5px}
+.edge{fill:none;stroke:#4a566c;stroke-width:1.5;marker-end:url(#arrow)}
+.edge-amber{fill:none;stroke:#f2a94f;stroke-width:1.6;marker-end:url(#arrowAmber)}
+.edge-teal{fill:none;stroke:#4fd1c5;stroke-width:1.6;marker-end:url(#arrowTeal);stroke-dasharray:6 4}
+.edge-label{fill:#8d97ab;font-size:10px}
+</style></defs>
+<rect width="1500" height="1060" fill="url(#bg)"/>
+<text x="42" y="46" fill="#f2a94f" font-size="13" font-weight="700" letter-spacing="4">◆ DEADLOCK COACH</text>
+<text x="42" y="72" fill="#e9ecf3" font-size="27" font-weight="700">Arquitetura, fluxo de dados e dependências</text>
+<text x="42" y="94" fill="#8d97ab" font-size="12">Runtime independente · snapshot embutido · sync semanal via API pública</text>
+<rect x="40" y="140" width="230" height="120" rx="7" class="box-amber"/>
+<text x="58" y="168" class="kicker" text-anchor="start">CLIENTE</text>
+<text x="58" y="192" class="title" text-anchor="start">Browser · React SPA</text>
+<text x="58" y="214" class="sub" text-anchor="start">heroes, coach, builds, shop</text><text x="58" y="229" class="sub" text-anchor="start">mobile: bottom nav</text><text x="58" y="244" class="sub" text-anchor="start">cookie de acesso (30d)</text>
+<path d="M270,200 L345,200" class="edge-amber"/>
+<text x="276" y="190" class="edge-label" text-anchor="start">HTTPS</text>
+<rect x="340" y="112" width="520" height="500" rx="7" class="box"/>
+<text x="362" y="140" class="kicker" text-anchor="start">RENDER FREE / DOCKER</text>
+<text x="362" y="163" class="title" text-anchor="start">Contêiner Go (1 processo)</text>
+<text x="362" y="184" class="sub" text-anchor="start">imagem multi-stage: Node builda SPA, Go embute</text><text x="362" y="199" class="sub" text-anchor="start">sem banco · sem API externa em runtime</text>
+<rect x="362" y="208" width="476" height="62" rx="7" class="box-amber"/>
+<text x="380" y="232" class="title" text-anchor="start">Go HTTP server</text>
+<text x="380" y="251" class="sub" text-anchor="start">rotas /api/* · /static/* · /admin · /healthz</text><text x="380" y="266" class="sub" text-anchor="start">gate ACCESS_KEY · noindex · métricas por rota</text>
+<rect x="362" y="290" width="216" height="92" rx="7" class="box"/>
+<text x="378" y="312" class="title" text-anchor="start">API interna</text>
+<text x="378" y="331" class="mono" text-anchor="start">/api/coach?hero&amp;vs</text><text x="378" y="346" class="mono" text-anchor="start">/api/team?you&amp;vs</text><text x="378" y="361" class="mono" text-anchor="start">/api/heroes · /api/builds</text>
+<rect x="610" y="290" width="228" height="92" rx="7" class="box"/>
+<text x="626" y="312" class="title" text-anchor="start">SPA + assets</text>
+<text x="626" y="331" class="sub" text-anchor="start">React bundle</text><text x="626" y="346" class="sub" text-anchor="start">retratos · itens · fontes</text><text x="626" y="361" class="sub" text-anchor="start">service worker / PWA</text>
+<rect x="362" y="402" width="216" height="86" rx="7" class="box-teal"/>
+<text x="378" y="424" class="title" text-anchor="start">Coach engine</text>
+<text x="378" y="443" class="sub" text-anchor="start">regras de lane/tags</text><text x="378" y="458" class="sub" text-anchor="start">matchups empíricos</text><text x="378" y="473" class="sub" text-anchor="start">notas por confronto</text>
+<rect x="610" y="402" width="228" height="86" rx="7" class="box-teal"/>
+<text x="626" y="424" class="title" text-anchor="start">Snapshot embutido</text>
+<text x="626" y="443" class="mono" text-anchor="start">heroes.json · items.json</text><text x="626" y="458" class="mono" text-anchor="start">hero_meta.json · builds.json</text><text x="626" y="473" class="mono" text-anchor="start">matchups.json</text>
+<rect x="362" y="508" width="476" height="72" rx="7" class="box"/>
+<text x="380" y="532" class="title" text-anchor="start">Admin / observabilidade</text>
+<text x="380" y="551" class="sub" text-anchor="start">/admin · /api/admin/stats · /api/admin/dependencies</text><text x="380" y="566" class="sub" text-anchor="start">uptime, memória, rotas, deps, último sync</text>
+<path d="M578,240 L578,286" class="edge"/>
+<path d="M470,382 L470,398" class="edge"/>
+<path d="M610,445 L582,445" class="edge-teal"/>
+<text x="586" y="437" class="edge-label" text-anchor="start">lê</text>
+<path d="M470,300 L470,322" class="edge"/>
+<rect x="910" y="112" width="548" height="500" rx="7" class="box"/>
+<text x="934" y="140" class="kicker" text-anchor="start">FONTES EXTERNAS (SYNC)</text>
+<text x="934" y="163" class="title" text-anchor="start">deadlock-api.com + CDN de assets</text>
+<text x="934" y="184" class="sub" text-anchor="start">nunca chamadas pelo servidor em produção</text><text x="934" y="199" class="sub" text-anchor="start">só pelo sync e pelo botão “testar” do admin</text>
+<rect x="934" y="210" width="500" height="208" rx="7" class="box"/>
+<text x="952" y="234" class="title" text-anchor="start">Deadlock API · REST</text>
+<text x="952" y="258" class="mono" text-anchor="start">/v1/assets/items</text><text x="952" y="282" class="mono" text-anchor="start">/v1/assets/heroes</text><text x="952" y="306" class="mono" text-anchor="start">/v1/analytics/hero-build-stats/{hero}</text><text x="952" y="330" class="mono" text-anchor="start">/v1/builds/{hero}/{build}</text><text x="952" y="354" class="mono" text-anchor="start">/v1/analytics/hero-counter-stats</text>
+<text x="952" y="396" class="small" text-anchor="start">fonte de itens, fichas, top builds e 1.892 pares de winrate</text>
+<rect x="934" y="438" width="500" height="96" rx="7" class="box"/>
+<text x="952" y="462" class="title" text-anchor="start">Assets estáticos</text>
+<text x="952" y="482" class="sub" text-anchor="start">cdn.deadlock.wiki — retratos/renders</text><text x="952" y="497" class="sub" text-anchor="start">steamdb.com — ícones de itens</text><text x="952" y="512" class="sub" text-anchor="start">baixados no setup, commitados no repo</text>
+<rect x="934" y="552" width="500" height="40" rx="7" class="box-teal"/>
+<text x="952" y="577" class="small" text-anchor="start">RUNTIME: 0 DEPENDÊNCIAS EXTERNAS — o site abre offline</text>
+<path d="M820,650 L880,650 L880,500 L934,500" class="edge-teal"/>
+<text x="888" y="642" class="edge-label" text-anchor="start">busca dados</text>
+
+<text x="846" y="465" class="edge-label" text-anchor="start">JSON + ícones</text>
+<rect x="340" y="650" width="520" height="150" rx="7" class="box-amber"/>
+<text x="362" y="678" class="kicker" text-anchor="start">GITHUB ACTIONS / SCRIPT</text>
+<text x="362" y="701" class="title" text-anchor="start">sync-game-data.py</text>
+<text x="362" y="722" class="sub" text-anchor="start">1. baixa assets, hero-build-stats, builds e counters</text><text x="362" y="739" class="sub" text-anchor="start">2. enriquece items/heroes/hero_meta/builds/matchups</text><text x="362" y="756" class="sub" text-anchor="start">3. commita snapshots + ícones</text><text x="362" y="773" class="sub" text-anchor="start">4. push no main → Render rebuilda a imagem</text>
+<path d="M730,650 L730,492" class="edge-amber"/>
+<text x="738" y="560" class="edge-label" text-anchor="start">commita JSON</text>
+<rect x="560" y="840" width="300" height="62" rx="7" class="box"/>
+<text x="578" y="864" class="title" text-anchor="start">GitHub Actions</text>
+<text x="578" y="883" class="sub" text-anchor="start">cron semanal · workflow_dispatch</text>
+<path d="M710,838 L600,802" class="edge"/>
+<text x="640" y="828" class="edge-label" text-anchor="start">dispara</text>
+<rect x="910" y="650" width="330" height="90" rx="7" class="box"/>
+<text x="928" y="674" class="title" text-anchor="start">Volume /data (opcional)</text>
+<text x="928" y="694" class="sub" text-anchor="start">DATA_DIR com JSON atualizado</text><text x="928" y="709" class="sub" text-anchor="start">fallback: snapshot embutido</text>
+<path d="M910,695 L880,695 L880,560 L860,560" class="edge"/>
+<text x="884" y="628" class="edge-label" text-anchor="start">fallback</text>
+<rect x="40" y="300" width="230" height="300" rx="7" class="box"/>
+<text x="58" y="328" class="kicker" text-anchor="start">DEPLOY</text>
+<text x="58" y="352" class="title" text-anchor="start">Render free</text>
+<text x="58" y="374" class="sub" text-anchor="start">Docker multi-stage</text><text x="58" y="396" class="sub" text-anchor="start">Node builda React</text><text x="58" y="418" class="sub" text-anchor="start">Go embute static</text><text x="58" y="440" class="sub" text-anchor="start">healthcheck /healthz</text><text x="58" y="462" class="sub" text-anchor="start">ACCESS_KEY no link</text><text x="58" y="484" class="sub" text-anchor="start">ADMIN_TOKEN no painel</text>
+<text x="58" y="540" class="small" text-anchor="start">a imagem final ~33 MB</text>
+<line x1="42" y1="950" x2="1458" y2="950" stroke="#232a37"/>
+<text x="42" y="978" class="kicker" text-anchor="start">LEGENDA</text>
+<line x1="42" y1="1002" x2="92" y2="1002" stroke="#8d97ab" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="102" y="1006" class="small" text-anchor="start">runtime (request)</text>
+<line x1="262" y1="1002" x2="312" y2="1002" stroke="#4fd1c5" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+<text x="322" y="1006" class="small" text-anchor="start">sync / build</text>
+<text x="470" y="1006" class="small" text-anchor="start">O app é um binário Go com snapshot embutido: nenhuma chamada de API no caminho da requisição.</text>
+<text x="1458" y="1006" class="small" text-anchor="end">docs/ARCHITECTURE.md · v2026.11</text>
+</svg>

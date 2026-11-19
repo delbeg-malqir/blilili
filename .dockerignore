@@ -1,0 +1,13 @@
+.git
+.github
+bin
+data
+web/dist
+**/node_modules
+docs
+*.xlsx
+*.png
+!internal/web/static/**/*.png
+web/.npmcache
+web/tsconfig.tsbuildinfo
+.pw

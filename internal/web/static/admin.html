@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infra · Deadlock Coach</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0c10'/%3E%3Cpath d='M16 4l9 12-9 12-9-12z' fill='%23f2a94f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+<style>
+  .admin-main { max-width: 1260px; margin: 0 auto; padding: 24px 24px 70px; }
+  .admin-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+  .admin-head h2 { margin: 0; font-family: var(--serif); font-size: 24px; letter-spacing: .12em; text-transform: uppercase; }
+  .admin-head p { margin: 2px 0 0; color: var(--muted); font-size: 12px; }
+  .status-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .stat-card { border: 1px solid var(--line); border-radius: 6px; background: linear-gradient(180deg, var(--panel-2), var(--panel)); padding: 13px 15px; }
+  .stat-label { color: var(--dim); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; }
+  .stat-value { font-family: var(--serif); font-size: 23px; line-height: 1.15; min-height: 27px; margin-top: 4px; color: #eef1f7 !important; }
+  .stat-sub { color: var(--muted); font-size: 10.5px; margin-top: 2px; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px; box-shadow: 0 0 10px currentColor; }
+  .dot.on { background: var(--good); color: var(--good); }
+  .dot.off { background: var(--bad); color: var(--bad); }
+  .admin-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; }
+  .panel { border: 1px solid var(--line); border-radius: 6px; background: var(--panel); padding: 15px 17px; min-width: 0; }
+  .panel h3 { margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px solid var(--line); font-family: var(--serif); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--amber); }
+  .panel h3::before { content: "◆"; font-size: 6px; vertical-align: 2px; margin-right: 7px; opacity: .75; }
+  .panel-head-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .panel-head-row h3 { flex: 1; margin-bottom: 0; }
+  .panel-head-row .ghost { padding: 5px 10px; font-size: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  th { text-align: left; color: var(--dim); font-weight: 600; font-size: 8.5px; letter-spacing: .1em; text-transform: uppercase; padding: 5px 7px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  td { padding: 6px 7px; border-bottom: 1px dashed rgba(255,255,255,.05); color: #d4dae6; vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  td.num { font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
+  td code, .kv code, code { background: #0a0d12; border: 1px solid var(--line); border-radius: 3px; padding: 1px 5px; font-size: 10.5px; color: #cfd6e4; }
+  .dep-url { display: block; max-width: 360px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--dim); font-size: 9.5px; margin-top: 2px; }
+  .dep-used { color: var(--muted); font-size: 10px; }
+  .badge { display: inline-block; border: 1px solid var(--line-2); border-radius: 999px; padding: 1px 8px; font-size: 9px; color: var(--muted); white-space: nowrap; }
+  .badge.ok { border-color: rgba(99,214,143,.45); color: var(--good); }
+  .badge.warn { border-color: rgba(242,169,79,.45); color: var(--amber); }
+  .badge.bad { border-color: rgba(239,107,107,.45); color: var(--bad); }
+  .kv { display: grid; grid-template-columns: 150px 1fr; gap: 6px 10px; font-size: 11.5px; }
+  .kv span { color: var(--dim); }
+  .cmds { display: grid; gap: 6px; margin-top: 10px; }
+  .cmds code { display: block; padding: 6px 9px; color: #cfd6e4; }
+  .auth { max-width: 420px; margin: 60px auto; border: 1px solid var(--line-2); border-radius: 8px; padding: 24px; background: var(--panel); }
+  .auth h2 { font-family: var(--serif); margin: 0 0 6px; font-size: 20px; }
+  .auth p { color: var(--muted); font-size: 12.5px; margin: 0 0 14px; }
+  .auth input { width: 100%; padding: 10px 12px; background: #0a0d12; border: 1px solid var(--line); border-radius: 4px; color: var(--text); margin-bottom: 10px; }
+  .auth .primary { width: 100%; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
+  .links a, .links button { font-size: 10.5px; }
+  .muted { color: var(--muted); font-size: 11.5px; }
+  .refresh { color: var(--dim); font-size: 10px; }
+  .flow { display: flex; align-items: stretch; gap: 7px; flex-wrap: wrap; margin: 4px 0 2px; }
+  .flow-node { flex: 1 1 150px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel-2); padding: 8px 10px; }
+  .flow-node b { display: block; font-size: 10.5px; color: var(--text); }
+  .flow-node span { display: block; font-size: 9px; color: var(--dim); margin-top: 2px; line-height: 1.35; }
+  .flow-arrow { align-self: center; color: var(--amber); font-size: 14px; }
+  .flow-sync { margin-top: 8px; display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 9.5px; color: var(--dim); }
+  .flow-sync b { color: var(--muted); font-weight: 500; }
+  .runtime-note { margin: 8px 0 0; padding: 8px 10px; border-left: 2px solid var(--good); background: rgba(99,214,143,.04); font-size: 10.5px; color: var(--muted); }
+  .wide-panel { margin-top: 14px; }
+  @media (max-width: 900px) {
+    .status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .admin-grid { grid-template-columns: 1fr; }
+    .admin-head { flex-direction: column; align-items: flex-start; }
+    .dep-url { max-width: 220px; }
+    .admin-main { padding: 18px 14px 60px; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">◆</span>
+    <div>
+      <h1>DEADLOCK <em>INFRA</em></h1>
+      <p>dependências, endpoints e saúde · deadlock-coach</p>
+    </div>
+  </div>
+  <div class="top-right">
+    <a class="ghost" href="/" style="text-decoration:none">abrir o app</a>
+  </div>
+</header>
+
+<main class="admin-main">
+  <div id="auth" class="auth" hidden>
+    <h2>Acesso restrito</h2>
+    <p>Este painel exige o token configurado no deploy (<code>ADMIN_TOKEN</code>).</p>
+    <form id="auth-form">
+      <input id="token" type="password" placeholder="ADMIN_TOKEN" autocomplete="current-password">
+      <button class="primary" type="submit">entrar</button>
+    </form>
+    <p id="auth-error" class="muted" style="margin-top:10px;color:var(--bad)" hidden>token inválido</p>
+  </div>
+
+  <div id="dash" hidden>
+    <div class="admin-head">
+      <div>
+        <h2>Status da instância</h2>
+        <p>runtime, sync e superfície de API · <span class="refresh" id="updated">—</span></p>
+      </div>
+      <button class="ghost" id="refresh" type="button">atualizar agora</button>
+    </div>
+
+    <div class="status-grid">
+      <div class="stat-card"><div class="stat-label">Saúde</div><div class="stat-value" id="health">—</div><div class="stat-sub" id="uptime">—</div></div>
+      <div class="stat-card"><div class="stat-label">Versão do app</div><div class="stat-value" id="app-version">—</div><div class="stat-sub" id="build">—</div></div>
+      <div class="stat-card"><div class="stat-label">Dados</div><div class="stat-value" id="data-version">—</div><div class="stat-sub" id="patch">—</div></div>
+      <div class="stat-card"><div class="stat-label">Requisições</div><div class="stat-value" id="requests">—</div><div class="stat-sub">desde o start</div></div>
+      <div class="stat-card"><div class="stat-label">Memória</div><div class="stat-value" id="memory">—</div><div class="stat-sub"><span id="goroutines">—</span> goroutines</div></div>
+      <div class="stat-card"><div class="stat-label">Deps em runtime</div><div class="stat-value" id="runtime-deps">0</div><div class="stat-sub">snapshot embutido</div></div>
+      <div class="stat-card"><div class="stat-label">Fontes de sync</div><div class="stat-value" id="sync-deps">—</div><div class="stat-sub">build / assets</div></div>
+      <div class="stat-card"><div class="stat-label">Arte</div><div class="stat-value" id="art">—</div><div class="stat-sub" id="art-note">—</div></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head-row">
+        <h3>Dependências externas</h3>
+        <span class="badge" id="dep-summary">—</span>
+        <button class="ghost" id="probe" type="button">testar agora</button>
+      </div>
+      <p class="muted" style="margin:0 0 8px">O app em produção <strong>não chama API externa</strong>: lê o snapshot embutido. O sync é quem conversa com estas fontes.</p>
+      <table>
+        <thead><tr><th>Fonte</th><th>Tipo</th><th>Usado por</th><th>Status</th><th>Latência</th></tr></thead>
+        <tbody id="deps"></tbody>
+      </table>
+      <p class="refresh" id="dep-updated" style="margin:8px 0 0">clique em “testar agora” para medir as fontes de rede.</p>
+      <div class="runtime-note">Runtime: <strong>0 dependências externas</strong>. Coach, matchups, builds e loja saem de JSON embutido; o site funciona offline.</div>
+    </div>
+
+    <div class="admin-grid" style="margin-top:14px">
+      <div class="panel">
+        <h3>Arquivos de dados</h3>
+        <table>
+          <thead><tr><th>Arquivo</th><th>Fonte</th><th>Tamanho</th><th>Atualizado</th></tr></thead>
+          <tbody id="files"></tbody>
+        </table>
+        <div class="kv" style="margin-top:12px">
+          <span>Heróis / itens</span><strong id="counts-heroes">—</strong>
+          <span>Builds / fichas</span><strong id="counts-builds">—</strong>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Última sincronização</h3>
+        <div id="sync"><p class="muted">Nenhum <code>sync-status.json</code> no volume. O build usa o snapshot embutido.</p></div>
+        <div class="cmds">
+          <code>python3 scripts/sync-game-data.py</code>
+          <code>docker compose run --rm sync</code>
+          <code>gh workflow run sync-data.yml</code>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel wide-panel">
+      <h3>Endpoints internos</h3>
+      <table>
+        <thead><tr><th>Rota</th><th>Requisições</th><th>Erros</th><th>Média</th></tr></thead>
+        <tbody id="endpoints"><tr><td colspan="4" class="muted">sem tráfego desde o start</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel wide-panel">
+      <h3>Fluxo de dados</h3>
+      <div class="flow">
+        <div class="flow-node"><b>Browser / React</b><span>SPA, busca heróis, loja e coach</span></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node"><b>Go HTTP</b><span>/api/* · /static · gate · admin</span></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node"><b>Snapshot embutido</b><span>heroes, items, meta, builds, matchups</span></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node"><b>Coach engine</b><span>regras de lane, time e counters</span></div>
+      </div>
+      <div class="flow-sync">
+        <b>sync:</b> <span>GitHub Actions / script</span> → <span>deadlock-api.com + CDN de assets</span> → <span>JSON + ícones no repo</span> → <span>novo build Docker</span>
+      </div>
+      <div class="links">
+        <a class="ghost" href="/static/architecture.svg" target="_blank" rel="noreferrer">abrir diagrama SVG</a>
+        <a class="ghost" href="/static/architecture.drawio" download>baixar .drawio</a>
+        <a class="ghost" href="/api/heroes">/api/heroes</a>
+        <a class="ghost" href="/api/builds">/api/builds</a>
+        <a class="ghost" href="/api/matchups">/api/matchups</a>
+        <a class="ghost" href="/healthz">/healthz</a>
+      </div>
+    </div>
+
+    <div class="panel wide-panel">
+      <h3>Deploy e configuração</h3>
+      <div class="kv">
+        <span>Endereço</span><span><code>ADDR</code> · <code>:8080</code> em container</span>
+        <span>Dados externos</span><span><code>DATA_DIR</code> (fallback: snapshot embutido)</span>
+        <span>Admin</span><span><code>ADMIN_TOKEN</code> · <span id="token-state" class="badge">—</span></span>
+        <span>Acesso</span><span><code>ACCESS_KEY</code> · link com <code>?k=…</code></span>
+        <span>Arte</span><span><code>ART_MODE=full</code> para unlisted; <code>placeholder</code> para público</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  let token = sessionStorage.getItem("dca_admin_token") || "";
+  const fmt = (n) => new Intl.NumberFormat("pt-BR").format(n || 0);
+  const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const authHeaders = () => token ? { "X-Admin-Token": token } : {};
+
+  function humantime(sec) {
+    sec = Math.floor(sec || 0);
+    const d = Math.floor(sec / 86400), h = Math.floor((sec % 86400) / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    if (d) return `${d}d ${h}h ${m}m`;
+    if (h) return `${h}h ${m}m`;
+    if (m) return `${m}m ${s}s`;
+    return `${s}s`;
+  }
+  function bytes(n) {
+    if (!n) return "—";
+    if (n < 1024) return n + " B";
+    if (n < 1024 * 1024) return (n / 1024).toFixed(1) + " KB";
+    return (n / 1024 / 1024).toFixed(1) + " MB";
+  }
+  function depBadge(status) {
+    if (status === "ok") return '<span class="badge ok">ok</span>';
+    if (status === "offline") return '<span class="badge bad">offline</span>';
+    if (status === "http") return '<span class="badge warn">http</span>';
+    if (status === "template") return '<span class="badge">template</span>';
+    return '<span class="badge">não testado</span>';
+  }
+  function renderDeps(list) {
+    $("#deps").innerHTML = (list || []).map((d) => `
+      <tr>
+        <td><strong>${esc(d.name)}</strong><span class="dep-url">${esc(d.url)}</span></td>
+        <td><span class="badge">${esc(d.kind)}</span></td>
+        <td class="dep-used">${esc(d.used_by)}${d.note ? `<br><span class="refresh">${esc(d.note)}</span>` : ""}</td>
+        <td>${depBadge(d.status)}</td>
+        <td class="num">${d.latency_ms != null ? d.latency_ms + " ms" : "—"}</td>
+      </tr>`).join("");
+  }
+
+  async function probe() {
+    const btn = $("#probe");
+    btn.disabled = true;
+    btn.textContent = "testando…";
+    try {
+      const res = await fetch("/api/admin/dependencies", { headers: authHeaders() });
+      if (res.status === 401) return showAuth();
+      const data = await res.json();
+      renderDeps(data.upstreams);
+      $("#dep-updated").textContent = "testado agora · " + new Date().toLocaleTimeString("pt-BR");
+    } catch (e) {
+      $("#dep-updated").textContent = "falha ao testar dependências";
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "testar agora";
+    }
+  }
+
+  function showAuth() {
+    $("#dash").hidden = true;
+    $("#auth").hidden = false;
+    $("#token").focus();
+  }
+
+  async function load() {
+    let res;
+    try {
+      res = await fetch("/api/admin/stats", { headers: authHeaders() });
+    } catch (e) {
+      $("#dash").hidden = false;
+      $("#health").innerHTML = '<span class="dot off"></span>offline';
+      return;
+    }
+    if (res.status === 401) return showAuth();
+    const s = await res.json();
+    $("#auth").hidden = true;
+    $("#dash").hidden = false;
+    $("#health").innerHTML = '<span class="dot on"></span>online';
+    $("#uptime").textContent = "no ar há " + humantime(s.uptime_seconds);
+    $("#app-version").textContent = s.app_version || "dev";
+    $("#build").textContent = s.build || "—";
+    $("#data-version").textContent = s.data_version || "—";
+    $("#patch").textContent = "patch " + (s.patch || "—");
+    $("#requests").textContent = fmt(s.requests);
+    $("#memory").textContent = (s.memory_mb || 0).toFixed(1) + " MB";
+    $("#goroutines").textContent = s.goroutines;
+    $("#runtime-deps").textContent = s.runtime_deps ?? 0;
+    const syncDeps = (s.dependencies || []).length;
+    $("#sync-deps").textContent = syncDeps;
+    $("#dep-summary").textContent = `runtime 0 · ${syncDeps} fontes de sync`;
+    $("#art").textContent = s.art_mode === "placeholder" ? "placeholder" : "completa";
+    $("#art-note").textContent = s.art_mode === "placeholder" ? "sem arte original" : "arte embutida";
+    $("#counts-heroes").textContent = `${s.counts.heroes} heróis · ${s.counts.items} itens`;
+    $("#counts-builds").textContent = `${s.counts.builds} builds · ${s.counts.meta} fichas`;
+    $("#token-state").textContent = s.admin_token_set ? "configurado" : "só localhost";
+    $("#token-state").className = "badge " + (s.admin_token_set ? "ok" : "warn");
+    $("#files").innerHTML = (s.files || []).map((f) => `
+      <tr><td><code>${esc(f.name)}</code></td><td><span class="badge ${f.source === "volume" ? "ok" : ""}">${esc(f.source)}</span></td><td class="num">${bytes(f.size)}</td><td class="num">${f.modified ? esc(f.modified) : "—"}</td></tr>`).join("");
+    if (s.sync) {
+      $("#sync").innerHTML = `<div class="kv">
+        <span>Status</span><span><span class="badge ${s.sync.ok ? "ok" : "bad"}">${s.sync.ok ? "ok" : "falhou"}</span></span>
+        <span>Quando</span><span>${esc(s.sync.updated_at || "—")}</span>
+        <span>Duração</span><span>${s.sync.duration_s ? s.sync.duration_s + "s" : "—"}</span>
+        <span>Itens / heróis</span><span>${s.sync.counts ? s.sync.counts.items + " / " + s.sync.counts.heroes : "—"}</span>
+        <span>Builds</span><span>${s.sync.counts ? s.sync.counts.builds : "—"}</span>
+      </div>`;
+    } else {
+      $("#sync").innerHTML = '<p class="muted">Nenhum <code>sync-status.json</code> no volume. O build usa o snapshot embutido.</p>';
+    }
+    const eps = s.endpoints || [];
+    $("#endpoints").innerHTML = eps.length ? eps.map((e) => `
+      <tr><td><code>${esc(e.path)}</code></td><td class="num">${fmt(e.requests)}</td><td class="num">${e.errors ? '<span style="color:var(--bad)">' + fmt(e.errors) + "</span>" : "0"}</td><td class="num">${Number(e.avg_ms || 0).toFixed(1)} ms</td></tr>`).join("") : '<tr><td colspan="4" class="muted">sem tráfego desde o start</td></tr>';
+    const deps = (s.dependencies || []).map((d) => ({ ...d, status: "unknown" }));
+    if (!$("#deps").innerHTML.trim()) renderDeps(deps);
+    $("#updated").textContent = "atualizado " + new Date().toLocaleTimeString("pt-BR");
+  }
+
+  $("#auth-form").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    token = $("#token").value.trim();
+    sessionStorage.setItem("dca_admin_token", token);
+    load();
+  });
+  $("#refresh").addEventListener("click", load);
+  $("#probe").addEventListener("click", probe);
+  load();
+  setInterval(load, 10000);
+})();
+</script>
+</body>
+</html>

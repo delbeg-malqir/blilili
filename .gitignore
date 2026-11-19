@@ -1,0 +1,22 @@
+# artefatos de desenvolvimento local
+.gocache/
+.gotmp/
+.npmcache/
+node_modules/
+.ffprofile/
+.tmp-dom/
+shots/
+/deadlock-coach
+.bin/
+.assets-tmp/
+.sync/
+bin/
+/data/
+.env
+.docker/
+web/node_modules/
+web/.npmcache/
+web/dist/
+.pw/
+web/.npmcache/
+web/tsconfig.tsbuildinfo
