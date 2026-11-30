@@ -2267,7 +2267,7 @@
     "Weapon Damage: 10%",
     "Weapon Damage: 60%",
     "Min. Distance: 15m",
-    "Weapon Fall-off Range: 20%",
+    "Weapon Fall-off Range: 18%",
     "Weapon Zoom: 25%",
     "Move Speed: -0.7m"
    ],
@@ -2369,8 +2369,8 @@
    "active": true,
    "stats": [
     "Max Frequency: 0.2s",
-    "Shock Damage: 43",
-    "Damage on Jump: 43",
+    "Shock Damage: 37",
+    "Damage on Jump: 37",
     "Jump Radius: 10m",
     "Proc Chance: 20%",
     "Max Jumps: 6"

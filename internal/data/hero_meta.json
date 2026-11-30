@@ -1,6 +1,6 @@
 {
  "version": "2026.11",
- "updated": "2026-11-16T23:43:18+00:00",
+ "updated": "2026-11-30T18:16:55+00:00",
  "heroes": {
   "abrams": {
    "id": 6,
@@ -16,7 +16,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "800"
+     "value": "760"
     },
     {
      "label": "Velocidade",
@@ -65,97 +65,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 26.3,
-      "win": 53.0
-     },
-     {
-      "name": "Arcane Surge",
-      "pick": 6.9,
-      "win": 54.9
-     },
-     {
-      "name": "Bullet Resist Shredder",
-      "pick": 5.5,
-      "win": 54.6
+      "pick": 22.4,
+      "win": 52.3
      },
      {
       "name": "Close Quarters",
-      "pick": 68.4,
-      "win": 52.5
+      "pick": 71.7,
+      "win": 52.0
      },
      {
       "name": "Extra Regen",
-      "pick": 60.4,
+      "pick": 27.1,
+      "win": 50.6
+     },
+     {
+      "name": "Extra Health",
+      "pick": 8.4,
       "win": 52.1
      },
      {
-      "name": "Healing Booster",
-      "pick": 7.7,
-      "win": 52.8
+      "name": "Melee Lifesteal",
+      "pick": 67.9,
+      "win": 52.3
+     },
+     {
+      "name": "Restorative Shot",
+      "pick": 54.5,
+      "win": 52.0
      }
     ],
     "mid_game": [
      {
       "name": "Spirit Strike",
-      "pick": 15.5,
-      "win": 53.1
+      "pick": 12.8,
+      "win": 52.4
      },
      {
       "name": "Duration Extender",
-      "pick": 22.9,
-      "win": 55.9
+      "pick": 10.3,
+      "win": 54.8
      },
      {
-      "name": "Arcane Surge",
-      "pick": 5.2,
-      "win": 52.8
+      "name": "Berserker",
+      "pick": 6.8,
+      "win": 56.3
      },
      {
       "name": "Lifestrike",
-      "pick": 28.3,
-      "win": 55.5
+      "pick": 36.9,
+      "win": 54.3
      },
      {
       "name": "Hunter's Aura",
-      "pick": 28.2,
-      "win": 57.1
+      "pick": 35.3,
+      "win": 55.8
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 38.1,
-      "win": 53.5
+      "pick": 48.8,
+      "win": 52.7
      }
     ],
     "late_game": [
      {
       "name": "Witchmail",
-      "pick": 14.7,
-      "win": 60.2
+      "pick": 13.1,
+      "win": 58.8
      },
      {
       "name": "Duration Extender",
-      "pick": 20.6,
-      "win": 54.4
+      "pick": 12.6,
+      "win": 54.5
      },
      {
       "name": "Indomitable",
-      "pick": 8.2,
-      "win": 59.0
+      "pick": 7.1,
+      "win": 57.5
      },
      {
       "name": "Berserker",
-      "pick": 19.6,
-      "win": 56.7
-     },
-     {
-      "name": "Boundless Spirit",
-      "pick": 5.1,
-      "win": 59.2
+      "pick": 31.6,
+      "win": 54.2
      },
      {
       "name": "Lifestrike",
-      "pick": 24.4,
-      "win": 51.9
+      "pick": 26.2,
+      "win": 51.2
+     },
+     {
+      "name": "Hunter's Aura",
+      "pick": 25.2,
+      "win": 50.2
      }
     ]
    }
@@ -174,7 +174,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "770"
+     "value": "730"
     },
     {
      "label": "Velocidade",
@@ -203,7 +203,7 @@
     {
      "key": "2",
      "name": "Riposte",
-     "desc": "Prepare to deflect the next incoming attack. On a successful deflection, briefly become invulnerable and target an enemy hero to dash towards them, immobilizing and disarming them, preventing them from parrying, and reducing their Melee Resist. Press Ability 2 to select a target. Does not trigger against trooper or neutral damage.",
+     "desc": "Prepare to deflect all incoming ability and melee damage. On a successful deflection, briefly become invulnerable and gain the ability to dash to an enemy hero whose attack you deflected. Hitting them deals spirit damage, knocks them back, applies slow and prevents stamina usage. While deflecting, bullets are reflected back at the attacker. Press Ability 2 to counter attack. Reflected bullets do not trigger the counter attack.",
      "icon": "/static/assets/abilities/apollo-2.webp"
     },
     {
@@ -223,97 +223,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 11.6,
-      "win": 48.9
+      "pick": 44.0,
+      "win": 50.7
      },
      {
       "name": "Close Quarters",
-      "pick": 6.1,
-      "win": 48.7
-     },
-     {
-      "name": "Cold Front",
-      "pick": 8.2,
-      "win": 54.3
+      "pick": 32.9,
+      "win": 50.7
      },
      {
       "name": "Extra Regen",
-      "pick": 49.1,
-      "win": 49.7
-     },
-     {
-      "name": "Healing Booster",
-      "pick": 6.8,
-      "win": 51.3
+      "pick": 24.2,
+      "win": 49.2
      },
      {
       "name": "Extra Spirit",
-      "pick": 58.4,
-      "win": 49.9
+      "pick": 41.6,
+      "win": 49.0
+     },
+     {
+      "name": "Extra Stamina",
+      "pick": 7.5,
+      "win": 47.7
+     },
+     {
+      "name": "Melee Lifesteal",
+      "pick": 48.1,
+      "win": 50.7
      }
     ],
     "mid_game": [
      {
       "name": "Spirit Strike",
-      "pick": 17.3,
-      "win": 47.7
+      "pick": 19.3,
+      "win": 48.3
+     },
+     {
+      "name": "Duration Extender",
+      "pick": 14.5,
+      "win": 51.7
      },
      {
       "name": "Boundless Spirit",
-      "pick": 14.7,
-      "win": 57.0
+      "pick": 6.3,
+      "win": 56.7
      },
      {
-      "name": "Cold Front",
-      "pick": 15.9,
-      "win": 49.1
+      "name": "Lifestrike",
+      "pick": 36.4,
+      "win": 51.9
      },
      {
-      "name": "Slowing Hex",
-      "pick": 5.2,
-      "win": 45.6
+      "name": "Hunter's Aura",
+      "pick": 8.6,
+      "win": 57.7
      },
      {
-      "name": "Superior Cooldown",
-      "pick": 12.1,
-      "win": 54.0
-     },
-     {
-      "name": "Extra Regen",
-      "pick": 6.6,
-      "win": 49.1
+      "name": "Point Blank",
+      "pick": 17.5,
+      "win": 53.4
      }
     ],
     "late_game": [
      {
       "name": "Witchmail",
-      "pick": 10.5,
-      "win": 56.7
+      "pick": 10.7,
+      "win": 56.9
      },
      {
-      "name": "Arctic Blast",
-      "pick": 6.1,
-      "win": 55.0
+      "name": "Duration Extender",
+      "pick": 6.2,
+      "win": 48.9
      },
      {
       "name": "Indomitable",
-      "pick": 8.2,
-      "win": 54.6
+      "pick": 8.4,
+      "win": 55.0
+     },
+     {
+      "name": "Berserker",
+      "pick": 6.4,
+      "win": 53.9
      },
      {
       "name": "Boundless Spirit",
-      "pick": 54.8,
-      "win": 51.5
+      "pick": 44.4,
+      "win": 51.6
      },
      {
-      "name": "Point Blank",
-      "pick": 5.6,
-      "win": 47.7
-     },
-     {
-      "name": "Superior Cooldown",
-      "pick": 50.7,
-      "win": 51.8
+      "name": "Lifestrike",
+      "pick": 14.9,
+      "win": 47.5
      }
     ]
    }
@@ -332,11 +332,11 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
-     "value": "6.5"
+     "value": "6.4"
     },
     {
      "label": "Sprint",
@@ -361,7 +361,7 @@
     {
      "key": "2",
      "name": "Granny Long Legs",
-     "desc": "Your bench's legs extend, granting bonus move speed, higher jumps, Debuff Resistance and Melee Resistance. Light Melee: Perform a kick that knocks enemies back. Heavy Melee: Perform a ground pound that applies knockup, slow, and deals spirit damage. Hold Crouch / slide to charge a high jump, release to jump.",
+     "desc": "Your bench's legs extend, granting bonus move speed, higher jumps, Debuff Resistance and Melee Resistance. Light Melee: Perform a kick that knocks enemies back and deals spirit damage. Heavy Melee: Perform a ground pound that applies knockup, slow, and deals spirit damage. Hold Crouch / slide to charge a high jump, release to jump.",
      "icon": "/static/assets/abilities/baba-2.webp"
     },
     {
@@ -381,97 +381,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 16.7,
-      "win": 28.6
-     },
-     {
-      "name": "Duration Extender",
-      "pick": 11.9,
-      "win": 60.0
-     },
-     {
-      "name": "Arcane Surge",
-      "pick": 9.5,
-      "win": 50.0
+      "pick": 61.1,
+      "win": 58.2
      },
      {
       "name": "Extra Regen",
-      "pick": 28.6,
-      "win": 41.7
+      "pick": 31.4,
+      "win": 53.2
      },
      {
       "name": "Extra Charge",
-      "pick": 83.3,
-      "win": 57.1
+      "pick": 80.9,
+      "win": 56.8
      },
      {
-      "name": "High-Velocity Rounds",
-      "pick": 26.2,
-      "win": 81.8
+      "name": "Grit",
+      "pick": 12.5,
+      "win": 55.9
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 9.7,
+      "win": 50.7
+     },
+     {
+      "name": "Melee Lifesteal",
+      "pick": 11.6,
+      "win": 53.6
      }
     ],
     "mid_game": [
      {
       "name": "Spirit Strike",
-      "pick": 14.3,
-      "win": 66.7
+      "pick": 19.6,
+      "win": 53.3
      },
      {
       "name": "Duration Extender",
-      "pick": 9.5,
-      "win": 75.0
-     },
-     {
-      "name": "Arcane Surge",
-      "pick": 14.3,
-      "win": 33.3
-     },
-     {
-      "name": "Swift Striker",
-      "pick": 23.8,
-      "win": 60.0
-     },
-     {
-      "name": "Boundless Spirit",
-      "pick": 7.1,
-      "win": 66.7
+      "pick": 35.2,
+      "win": 62.1
      },
      {
       "name": "Lifestrike",
-      "pick": 9.5,
-      "win": 25.0
+      "pick": 7.3,
+      "win": 56.0
+     },
+     {
+      "name": "Enduring Speed",
+      "pick": 8.5,
+      "win": 56.8
+     },
+     {
+      "name": "Superior Cooldown",
+      "pick": 14.3,
+      "win": 61.3
+     },
+     {
+      "name": "Extra Charge",
+      "pick": 5.0,
+      "win": 48.0
      }
     ],
     "late_game": [
      {
-      "name": "Duration Extender",
-      "pick": 9.5,
-      "win": 50.0
+      "name": "Witchmail",
+      "pick": 7.8,
+      "win": 63.0
      },
      {
-      "name": "Arcane Surge",
-      "pick": 7.1,
-      "win": 66.7
+      "name": "Duration Extender",
+      "pick": 25.2,
+      "win": 55.2
+     },
+     {
+      "name": "Indomitable",
+      "pick": 22.6,
+      "win": 60.0
      },
      {
       "name": "Boundless Spirit",
-      "pick": 54.8,
-      "win": 65.2
+      "pick": 32.1,
+      "win": 60.3
      },
      {
       "name": "Lifestrike",
-      "pick": 9.5,
-      "win": 50.0
+      "pick": 5.7,
+      "win": 51.7
      },
      {
-      "name": "Enduring Speed",
-      "pick": 7.1,
-      "win": 0.0
-     },
-     {
-      "name": "Fortitude",
-      "pick": 7.1,
-      "win": 66.7
+      "name": "Superior Cooldown",
+      "pick": 51.9,
+      "win": 57.9
      }
     ]
    }
@@ -490,7 +490,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "880"
+     "value": "830"
     },
     {
      "label": "Velocidade",
@@ -539,97 +539,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 47.4,
-      "win": 48.4
-     },
-     {
-      "name": "Slowing Hex",
-      "pick": 6.4,
+      "pick": 54.5,
       "win": 48.6
      },
      {
+      "name": "Enduring Speed",
+      "pick": 5.2,
+      "win": 51.2
+     },
+     {
       "name": "Extra Regen",
-      "pick": 41.2,
-      "win": 48.0
+      "pick": 34.3,
+      "win": 48.5
      },
      {
       "name": "Headshot Booster",
-      "pick": 16.5,
-      "win": 46.5
+      "pick": 17.0,
+      "win": 48.8
      },
      {
       "name": "Extra Spirit",
-      "pick": 28.0,
-      "win": 48.0
+      "pick": 38.3,
+      "win": 48.5
      },
      {
       "name": "Extra Stamina",
-      "pick": 5.4,
-      "win": 47.2
+      "pick": 5.5,
+      "win": 48.6
      }
     ],
     "mid_game": [
      {
       "name": "Echo Shard",
-      "pick": 11.0,
-      "win": 53.4
+      "pick": 8.8,
+      "win": 53.8
      },
      {
       "name": "Spirit Strike",
-      "pick": 15.3,
-      "win": 46.8
+      "pick": 11.9,
+      "win": 48.6
      },
      {
       "name": "Arcane Surge",
-      "pick": 10.2,
-      "win": 46.4
+      "pick": 12.6,
+      "win": 46.3
      },
      {
       "name": "Boundless Spirit",
-      "pick": 5.2,
-      "win": 54.4
+      "pick": 6.6,
+      "win": 55.5
      },
      {
-      "name": "Lifestrike",
-      "pick": 7.0,
-      "win": 49.4
+      "name": "Bullet Resist Shredder",
+      "pick": 8.9,
+      "win": 50.2
      },
      {
       "name": "Enduring Speed",
-      "pick": 40.2,
-      "win": 48.6
+      "pick": 39.1,
+      "win": 49.8
      }
     ],
     "late_game": [
      {
       "name": "Echo Shard",
-      "pick": 24.8,
-      "win": 49.8
+      "pick": 21.7,
+      "win": 50.9
      },
      {
       "name": "Witchmail",
-      "pick": 21.7,
-      "win": 55.5
+      "pick": 17.1,
+      "win": 54.7
      },
      {
       "name": "Indomitable",
-      "pick": 7.0,
-      "win": 51.8
+      "pick": 5.1,
+      "win": 51.9
      },
      {
       "name": "Crippling Headshot",
-      "pick": 5.2,
-      "win": 53.7
+      "pick": 6.2,
+      "win": 53.3
+     },
+     {
+      "name": "Swift Striker",
+      "pick": 5.3,
+      "win": 46.9
      },
      {
       "name": "Boundless Spirit",
-      "pick": 40.9,
-      "win": 51.4
-     },
-     {
-      "name": "Lifestrike",
-      "pick": 7.9,
-      "win": 49.8
+      "pick": 43.8,
+      "win": 50.6
      }
     ]
    }
@@ -648,7 +648,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "820"
+     "value": "775"
     },
     {
      "label": "Velocidade",
@@ -697,97 +697,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 16.6,
-      "win": 48.3
+      "pick": 18.4,
+      "win": 49.2
      },
      {
       "name": "Close Quarters",
-      "pick": 77.6,
-      "win": 49.0
+      "pick": 77.5,
+      "win": 49.5
      },
      {
       "name": "Extra Regen",
-      "pick": 23.0,
+      "pick": 17.6,
       "win": 47.4
      },
      {
       "name": "Extra Charge",
-      "pick": 8.5,
-      "win": 48.0
+      "pick": 10.1,
+      "win": 48.9
      },
      {
       "name": "Grit",
-      "pick": 39.2,
-      "win": 49.2
+      "pick": 12.7,
+      "win": 48.4
      },
      {
       "name": "Extra Health",
-      "pick": 5.8,
-      "win": 47.8
+      "pick": 6.5,
+      "win": 48.7
      }
     ],
     "mid_game": [
      {
       "name": "Spirit Strike",
-      "pick": 42.0,
+      "pick": 32.2,
       "win": 49.9
      },
      {
       "name": "Lifestrike",
-      "pick": 44.1,
-      "win": 50.1
+      "pick": 65.5,
+      "win": 50.5
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 37.1,
-      "win": 50.6
+      "pick": 26.0,
+      "win": 51.4
      },
      {
       "name": "Enduring Speed",
-      "pick": 17.4,
-      "win": 49.5
-     },
-     {
-      "name": "Point Blank",
-      "pick": 28.6,
+      "pick": 14.9,
       "win": 50.9
      },
      {
+      "name": "Point Blank",
+      "pick": 28.5,
+      "win": 51.1
+     },
+     {
       "name": "Close Quarters",
-      "pick": 6.1,
-      "win": 45.0
+      "pick": 6.4,
+      "win": 46.2
      }
     ],
     "late_game": [
      {
       "name": "Witchmail",
-      "pick": 5.4,
-      "win": 54.7
+      "pick": 8.7,
+      "win": 55.2
      },
      {
       "name": "Indomitable",
-      "pick": 12.4,
-      "win": 54.8
+      "pick": 12.1,
+      "win": 55.2
      },
      {
       "name": "Crippling Headshot",
-      "pick": 8.8,
-      "win": 54.6
+      "pick": 6.7,
+      "win": 54.3
      },
      {
       "name": "Berserker",
-      "pick": 27.5,
+      "pick": 25.7,
       "win": 52.4
      },
      {
       "name": "Lifestrike",
-      "pick": 22.5,
-      "win": 47.8
+      "pick": 14.5,
+      "win": 46.2
      },
      {
-      "name": "Hunter's Aura",
-      "pick": 9.1,
-      "win": 52.7
+      "name": "Bullet Resist Shredder",
+      "pick": 10.6,
+      "win": 48.3
      }
     ]
    }
@@ -806,7 +806,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -855,97 +855,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 75.6,
-      "win": 52.0
+      "pick": 74.9,
+      "win": 47.6
      },
      {
       "name": "Close Quarters",
-      "pick": 7.4,
-      "win": 50.5
+      "pick": 14.3,
+      "win": 48.5
      },
      {
       "name": "Cold Front",
-      "pick": 16.6,
-      "win": 56.0
+      "pick": 19.5,
+      "win": 50.8
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 8.5,
+      "win": 44.1
      },
      {
       "name": "Melee Lifesteal",
-      "pick": 92.7,
-      "win": 51.7
+      "pick": 87.8,
+      "win": 47.5
      },
      {
       "name": "Sprint Boots",
-      "pick": 45.4,
-      "win": 52.8
-     },
-     {
-      "name": "Trophy Collector",
-      "pick": 29.3,
-      "win": 54.8
+      "pick": 35.0,
+      "win": 48.1
      }
     ],
     "mid_game": [
      {
       "name": "Spirit Strike",
-      "pick": 13.6,
-      "win": 49.3
+      "pick": 10.2,
+      "win": 46.0
      },
      {
       "name": "Arctic Blast",
-      "pick": 22.4,
-      "win": 60.6
+      "pick": 16.7,
+      "win": 55.0
      },
      {
       "name": "Lifestrike",
-      "pick": 14.9,
-      "win": 53.5
+      "pick": 21.9,
+      "win": 50.0
      },
      {
       "name": "Hunter's Aura",
-      "pick": 29.3,
-      "win": 55.5
+      "pick": 33.5,
+      "win": 50.1
      },
      {
       "name": "Enduring Speed",
-      "pick": 24.2,
-      "win": 52.0
+      "pick": 32.8,
+      "win": 48.1
      },
      {
-      "name": "Cold Front",
-      "pick": 67.8,
-      "win": 51.0
+      "name": "Point Blank",
+      "pick": 8.9,
+      "win": 51.7
      }
     ],
     "late_game": [
      {
       "name": "Arctic Blast",
-      "pick": 55.7,
-      "win": 50.9
+      "pick": 50.2,
+      "win": 48.4
      },
      {
       "name": "Indomitable",
-      "pick": 9.9,
-      "win": 57.2
-     },
-     {
-      "name": "Boundless Spirit",
-      "pick": 55.8,
+      "pick": 9.6,
       "win": 55.8
      },
      {
+      "name": "Boundless Spirit",
+      "pick": 49.9,
+      "win": 51.5
+     },
+     {
       "name": "Lifestrike",
-      "pick": 16.6,
-      "win": 50.0
+      "pick": 22.7,
+      "win": 47.3
      },
      {
       "name": "Hunter's Aura",
-      "pick": 17.2,
-      "win": 49.6
+      "pick": 16.2,
+      "win": 46.6
      },
      {
       "name": "Enduring Speed",
-      "pick": 5.7,
-      "win": 49.6
+      "pick": 7.6,
+      "win": 47.7
      }
     ]
    }
@@ -964,7 +964,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "690"
+     "value": "655"
     },
     {
      "label": "Velocidade",
@@ -1013,97 +1013,97 @@
     "early_game": [
      {
       "name": "Extra Regen",
-      "pick": 66.3,
-      "win": 49.9
+      "pick": 63.2,
+      "win": 48.0
      },
      {
       "name": "Extra Charge",
-      "pick": 11.0,
-      "win": 48.6
+      "pick": 15.6,
+      "win": 46.4
      },
      {
       "name": "Grit",
-      "pick": 8.1,
-      "win": 52.1
-     },
-     {
-      "name": "Healing Booster",
-      "pick": 8.3,
-      "win": 51.0
+      "pick": 19.1,
+      "win": 49.2
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 80.9,
-      "win": 49.7
+      "pick": 74.1,
+      "win": 48.0
      },
      {
       "name": "Extra Spirit",
-      "pick": 12.1,
-      "win": 48.6
+      "pick": 15.6,
+      "win": 45.6
+     },
+     {
+      "name": "Extra Stamina",
+      "pick": 9.6,
+      "win": 45.6
      }
     ],
     "mid_game": [
      {
       "name": "Swift Striker",
-      "pick": 11.1,
-      "win": 46.3
+      "pick": 10.1,
+      "win": 47.7
      },
      {
       "name": "Superior Cooldown",
-      "pick": 6.6,
-      "win": 51.1
+      "pick": 8.7,
+      "win": 47.4
      },
      {
       "name": "Extra Charge",
-      "pick": 5.7,
-      "win": 46.1
+      "pick": 8.7,
+      "win": 45.2
      },
      {
       "name": "Grit",
-      "pick": 13.5,
-      "win": 52.0
+      "pick": 12.9,
+      "win": 48.6
      },
      {
       "name": "Healbane",
-      "pick": 15.8,
-      "win": 50.2
+      "pick": 44.6,
+      "win": 49.1
      },
      {
       "name": "Healing Booster",
-      "pick": 50.6,
-      "win": 50.8
+      "pick": 11.0,
+      "win": 46.1
      }
     ],
     "late_game": [
      {
       "name": "Refresher",
-      "pick": 12.9,
-      "win": 53.4
+      "pick": 14.6,
+      "win": 52.2
      },
      {
       "name": "Witchmail",
-      "pick": 32.9,
-      "win": 54.9
+      "pick": 30.7,
+      "win": 51.4
      },
      {
       "name": "Indomitable",
-      "pick": 6.1,
-      "win": 52.8
-     },
-     {
-      "name": "Boundless Spirit",
-      "pick": 27.6,
-      "win": 53.5
-     },
-     {
-      "name": "Superior Cooldown",
-      "pick": 29.3,
+      "pick": 8.1,
       "win": 50.8
      },
      {
-      "name": "Leech",
-      "pick": 7.3,
+      "name": "Boundless Spirit",
+      "pick": 29.3,
       "win": 51.2
+     },
+     {
+      "name": "Superior Cooldown",
+      "pick": 30.6,
+      "win": 47.8
+     },
+     {
+      "name": "Leech",
+      "pick": 10.6,
+      "win": 51.0
      }
     ]
    }
@@ -1122,7 +1122,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -1170,98 +1170,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Cold Front",
-      "pick": 34.1,
-      "win": 20.0
-     },
-     {
       "name": "Extra Regen",
-      "pick": 40.9,
-      "win": 38.9
-     },
-     {
-      "name": "Express Shot",
-      "pick": 9.1,
-      "win": 75.0
+      "pick": 15.8,
+      "win": 54.1
      },
      {
       "name": "Grit",
-      "pick": 6.8,
-      "win": 0.0
+      "pick": 40.9,
+      "win": 54.4
+     },
+     {
+      "name": "Extra Health",
+      "pick": 8.6,
+      "win": 52.6
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 86.4,
-      "win": 34.2
+      "pick": 83.8,
+      "win": 53.9
      },
      {
       "name": "Extra Spirit",
-      "pick": 20.5,
-      "win": 11.1
+      "pick": 54.9,
+      "win": 53.5
+     },
+     {
+      "name": "Long Range",
+      "pick": 7.4,
+      "win": 57.3
      }
     ],
     "mid_game": [
      {
+      "name": "Boundless Spirit",
+      "pick": 5.2,
+      "win": 60.2
+     },
+     {
       "name": "Bullet Resist Shredder",
-      "pick": 34.1,
-      "win": 26.7
+      "pick": 5.1,
+      "win": 51.3
      },
      {
       "name": "Fortitude",
-      "pick": 11.4,
-      "win": 20.0
-     },
-     {
-      "name": "Cold Front",
-      "pick": 6.8,
-      "win": 0.0
+      "pick": 14.5,
+      "win": 54.0
      },
      {
       "name": "Superior Cooldown",
-      "pick": 6.8,
-      "win": 0.0
-     },
-     {
-      "name": "Extra Regen",
-      "pick": 6.8,
-      "win": 33.3
+      "pick": 21.6,
+      "win": 55.9
      },
      {
       "name": "Express Shot",
-      "pick": 47.7,
-      "win": 38.1
+      "pick": 21.2,
+      "win": 54.2
+     },
+     {
+      "name": "Grit",
+      "pick": 11.1,
+      "win": 53.3
      }
     ],
     "late_game": [
      {
-      "name": "Arctic Blast",
-      "pick": 6.8,
-      "win": 33.3
-     },
-     {
       "name": "Indomitable",
-      "pick": 6.8,
-      "win": 66.7
+      "pick": 32.2,
+      "win": 54.8
      },
      {
       "name": "Boundless Spirit",
-      "pick": 36.4,
-      "win": 56.2
+      "pick": 60.2,
+      "win": 55.1
      },
      {
       "name": "Fortitude",
-      "pick": 25.0,
-      "win": 9.1
+      "pick": 8.7,
+      "win": 50.7
      },
      {
       "name": "Superior Cooldown",
-      "pick": 50.0,
-      "win": 31.8
+      "pick": 47.6,
+      "win": 53.8
      },
      {
-      "name": "Lucky Shot",
-      "pick": 20.5,
-      "win": 66.7
+      "name": "Diviner's Kevlar",
+      "pick": 11.0,
+      "win": 58.9
+     },
+     {
+      "name": "Escalating Exposure",
+      "pick": 5.5,
+      "win": 56.9
      }
     ]
    }
@@ -1280,7 +1280,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "755"
+     "value": "715"
     },
     {
      "label": "Velocidade",
@@ -1329,97 +1329,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 35.2,
-      "win": 51.9
+      "pick": 46.8,
+      "win": 50.6
      },
      {
       "name": "Close Quarters",
-      "pick": 39.4,
-      "win": 52.8
-     },
-     {
-      "name": "Cold Front",
-      "pick": 5.3,
-      "win": 50.7
+      "pick": 38.5,
+      "win": 50.5
      },
      {
       "name": "Extra Regen",
-      "pick": 12.9,
-      "win": 51.2
+      "pick": 7.8,
+      "win": 48.3
      },
      {
       "name": "Extra Health",
-      "pick": 7.0,
-      "win": 52.1
+      "pick": 10.8,
+      "win": 51.0
      },
      {
-      "name": "Extra Spirit",
-      "pick": 16.2,
-      "win": 49.3
+      "name": "Extra Stamina",
+      "pick": 13.1,
+      "win": 50.9
+     },
+     {
+      "name": "Kinetic Dash",
+      "pick": 9.4,
+      "win": 52.1
      }
     ],
     "mid_game": [
      {
       "name": "Spirit Strike",
-      "pick": 16.5,
-      "win": 48.9
+      "pick": 15.8,
+      "win": 48.6
      },
      {
       "name": "Swift Striker",
-      "pick": 18.1,
-      "win": 53.4
+      "pick": 19.3,
+      "win": 50.1
      },
      {
       "name": "Lifestrike",
-      "pick": 13.9,
-      "win": 53.6
+      "pick": 21.2,
+      "win": 52.7
      },
      {
       "name": "Hunter's Aura",
-      "pick": 18.4,
-      "win": 58.3
+      "pick": 19.0,
+      "win": 56.1
+     },
+     {
+      "name": "Bullet Resist Shredder",
+      "pick": 17.6,
+      "win": 51.1
      },
      {
       "name": "Burst Fire",
-      "pick": 11.3,
-      "win": 55.7
-     },
-     {
-      "name": "Enduring Speed",
-      "pick": 21.3,
-      "win": 53.4
+      "pick": 8.5,
+      "win": 54.3
      }
     ],
     "late_game": [
      {
       "name": "Duration Extender",
-      "pick": 9.8,
-      "win": 53.9
+      "pick": 10.4,
+      "win": 53.6
      },
      {
       "name": "Arctic Blast",
-      "pick": 12.6,
-      "win": 55.4
+      "pick": 7.1,
+      "win": 52.6
      },
      {
       "name": "Indomitable",
       "pick": 5.6,
-      "win": 56.3
-     },
-     {
-      "name": "Crippling Headshot",
-      "pick": 10.7,
-      "win": 59.0
-     },
-     {
-      "name": "Boundless Spirit",
-      "pick": 14.5,
       "win": 55.4
      },
      {
+      "name": "Crippling Headshot",
+      "pick": 5.8,
+      "win": 58.4
+     },
+     {
+      "name": "Boundless Spirit",
+      "pick": 11.1,
+      "win": 54.1
+     },
+     {
       "name": "Lifestrike",
-      "pick": 13.8,
-      "win": 49.1
+      "pick": 19.5,
+      "win": 48.9
      }
     ]
    }
@@ -1438,7 +1438,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "880"
+     "value": "830"
     },
     {
      "label": "Velocidade",
@@ -1487,97 +1487,97 @@
     "early_game": [
      {
       "name": "Arcane Surge",
-      "pick": 11.0,
-      "win": 54.2
+      "pick": 17.0,
+      "win": 51.5
      },
      {
       "name": "Extra Regen",
-      "pick": 49.4,
-      "win": 52.0
+      "pick": 29.2,
+      "win": 50.6
      },
      {
       "name": "Extra Charge",
-      "pick": 72.3,
-      "win": 52.3
-     },
-     {
-      "name": "Grit",
-      "pick": 5.4,
-      "win": 53.6
-     },
-     {
-      "name": "Headhunter",
-      "pick": 6.5,
-      "win": 56.1
+      "pick": 65.2,
+      "win": 51.6
      },
      {
       "name": "Headshot Booster",
-      "pick": 43.3,
-      "win": 52.0
+      "pick": 38.1,
+      "win": 51.6
+     },
+     {
+      "name": "Healing Rite",
+      "pick": 11.0,
+      "win": 50.0
+     },
+     {
+      "name": "High-Velocity Rounds",
+      "pick": 7.1,
+      "win": 52.3
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 26.3,
-      "win": 53.7
+      "pick": 30.0,
+      "win": 51.7
      },
      {
       "name": "Arcane Surge",
-      "pick": 16.5,
-      "win": 52.5
+      "pick": 16.0,
+      "win": 50.4
      },
      {
       "name": "Enduring Speed",
-      "pick": 18.7,
-      "win": 52.8
+      "pick": 15.5,
+      "win": 52.5
      },
      {
       "name": "Superior Cooldown",
-      "pick": 18.7,
-      "win": 54.6
+      "pick": 24.1,
+      "win": 52.2
      },
      {
-      "name": "Heroic Aura",
-      "pick": 5.1,
-      "win": 55.6
+      "name": "Extra Charge",
+      "pick": 8.8,
+      "win": 49.6
      },
      {
-      "name": "Extra Regen",
-      "pick": 9.4,
+      "name": "Headhunter",
+      "pick": 21.6,
       "win": 52.0
      }
     ],
     "late_game": [
      {
       "name": "Refresher",
-      "pick": 41.5,
-      "win": 55.3
+      "pick": 46.2,
+      "win": 53.4
      },
      {
       "name": "Witchmail",
-      "pick": 6.5,
-      "win": 59.2
+      "pick": 6.0,
+      "win": 57.1
      },
      {
       "name": "Duration Extender",
-      "pick": 21.0,
-      "win": 52.5
+      "pick": 20.5,
+      "win": 51.1
      },
      {
       "name": "Indomitable",
-      "pick": 11.2,
-      "win": 56.9
+      "pick": 10.9,
+      "win": 55.3
      },
      {
       "name": "Boundless Spirit",
-      "pick": 20.2,
-      "win": 54.3
+      "pick": 22.5,
+      "win": 53.0
      },
      {
       "name": "Enduring Speed",
-      "pick": 9.1,
-      "win": 50.9
+      "pick": 6.6,
+      "win": 50.2
      }
     ]
    }
@@ -1596,11 +1596,11 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
-     "value": "6.7"
+     "value": "6.5"
     },
     {
      "label": "Sprint",
@@ -1644,98 +1644,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Active Reload",
-      "pick": 5.3,
-      "win": 55.8
+      "name": "Arcane Surge",
+      "pick": 5.7,
+      "win": 58.8
      },
      {
-      "name": "Arcane Surge",
-      "pick": 25.4,
-      "win": 60.3
+      "name": "Extended Magazine",
+      "pick": 8.2,
+      "win": 56.2
      },
      {
       "name": "Mystic Shot",
-      "pick": 28.8,
-      "win": 60.3
-     },
-     {
-      "name": "Extra Regen",
-      "pick": 5.3,
-      "win": 55.7
+      "pick": 23.7,
+      "win": 60.0
      },
      {
       "name": "Extra Charge",
-      "pick": 10.9,
-      "win": 56.9
+      "pick": 8.9,
+      "win": 54.5
      },
      {
-      "name": "Golden Goose Egg",
-      "pick": 5.0,
-      "win": 56.4
+      "name": "Grit",
+      "pick": 40.8,
+      "win": 59.6
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 61.4,
+      "win": 58.2
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 37.3,
-      "win": 59.2
+      "pick": 14.7,
+      "win": 56.8
      },
      {
       "name": "Arcane Surge",
-      "pick": 22.0,
+      "pick": 11.3,
       "win": 57.3
      },
      {
       "name": "Tesla Bullets",
-      "pick": 9.8,
-      "win": 55.9
+      "pick": 34.1,
+      "win": 59.2
+     },
+     {
+      "name": "Extended Magazine",
+      "pick": 5.7,
+      "win": 56.6
      },
      {
       "name": "Superior Cooldown",
-      "pick": 13.2,
-      "win": 60.5
+      "pick": 9.5,
+      "win": 59.2
      },
      {
       "name": "Mystic Shot",
-      "pick": 15.1,
-      "win": 56.7
-     },
-     {
-      "name": "Heroic Aura",
-      "pick": 25.4,
-      "win": 62.0
+      "pick": 29.6,
+      "win": 58.4
      }
     ],
     "late_game": [
      {
       "name": "Echo Shard",
-      "pick": 27.5,
-      "win": 60.3
+      "pick": 6.5,
+      "win": 58.5
      },
      {
       "name": "Refresher",
-      "pick": 18.8,
-      "win": 61.6
+      "pick": 8.1,
+      "win": 60.1
      },
      {
       "name": "Duration Extender",
-      "pick": 8.2,
+      "pick": 6.0,
       "win": 55.6
      },
      {
       "name": "Indomitable",
-      "pick": 5.6,
-      "win": 58.7
+      "pick": 6.6,
+      "win": 58.4
      },
      {
       "name": "Boundless Spirit",
-      "pick": 44.7,
-      "win": 59.7
+      "pick": 41.7,
+      "win": 58.9
      },
      {
       "name": "Capacitor",
-      "pick": 5.4,
-      "win": 55.3
+      "pick": 26.9,
+      "win": 59.4
      }
     ]
    }
@@ -1754,7 +1754,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
@@ -1803,97 +1803,97 @@
     "early_game": [
      {
       "name": "Swift Striker",
-      "pick": 8.9,
-      "win": 50.0
+      "pick": 7.5,
+      "win": 50.5
+     },
+     {
+      "name": "Mystic Shot",
+      "pick": 7.0,
+      "win": 50.4
      },
      {
       "name": "Extra Regen",
-      "pick": 6.7,
-      "win": 47.8
+      "pick": 12.9,
+      "win": 49.1
      },
      {
       "name": "Extra Charge",
-      "pick": 66.8,
-      "win": 48.5
+      "pick": 79.7,
+      "win": 48.7
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 54.4,
-      "win": 48.8
+      "pick": 34.6,
+      "win": 48.9
      },
      {
       "name": "Extra Spirit",
-      "pick": 38.8,
-      "win": 48.8
-     },
-     {
-      "name": "Long Range",
-      "pick": 15.8,
-      "win": 51.1
+      "pick": 50.2,
+      "win": 49.2
      }
     ],
     "mid_game": [
      {
       "name": "Swift Striker",
-      "pick": 9.5,
+      "pick": 10.5,
       "win": 47.4
      },
      {
       "name": "Boundless Spirit",
-      "pick": 5.3,
-      "win": 54.5
+      "pick": 6.9,
+      "win": 54.3
      },
      {
       "name": "Superior Cooldown",
-      "pick": 18.1,
-      "win": 50.0
+      "pick": 18.8,
+      "win": 49.9
      },
      {
       "name": "Mystic Shot",
-      "pick": 24.3,
-      "win": 49.5
+      "pick": 30.5,
+      "win": 49.4
      },
      {
       "name": "Extra Charge",
-      "pick": 17.2,
-      "win": 47.5
+      "pick": 7.7,
+      "win": 48.0
      },
      {
-      "name": "Extra Spirit",
-      "pick": 30.3,
-      "win": 47.8
+      "name": "Grit",
+      "pick": 5.2,
+      "win": 49.2
      }
     ],
     "late_game": [
      {
       "name": "Indomitable",
-      "pick": 9.6,
-      "win": 55.4
+      "pick": 11.7,
+      "win": 53.3
      },
      {
       "name": "Boundless Spirit",
-      "pick": 64.0,
-      "win": 50.3
-     },
-     {
-      "name": "Burst Fire",
-      "pick": 5.2,
-      "win": 48.3
+      "pick": 66.2,
+      "win": 50.0
      },
      {
       "name": "Superior Cooldown",
-      "pick": 45.2,
-      "win": 48.4
+      "pick": 48.5,
+      "win": 49.2
      },
      {
       "name": "Counterspell",
-      "pick": 8.8,
-      "win": 48.5
+      "pick": 7.7,
+      "win": 49.3
      },
      {
-      "name": "Diviner's Kevlar",
+      "name": "Mystic Shot",
+      "pick": 6.5,
+      "win": 48.9
+     },
+     {
+      "name": "Escalating Exposure",
       "pick": 5.4,
-      "win": 56.0
+      "win": 54.4
      }
     ]
    }
@@ -1912,7 +1912,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -1961,97 +1961,97 @@
     "early_game": [
      {
       "name": "Active Reload",
-      "pick": 36.6,
-      "win": 56.5
+      "pick": 36.1,
+      "win": 56.2
      },
      {
       "name": "Swift Striker",
-      "pick": 61.6,
-      "win": 55.2
+      "pick": 59.2,
+      "win": 55.1
      },
      {
       "name": "Extended Magazine",
-      "pick": 23.7,
-      "win": 53.8
+      "pick": 26.1,
+      "win": 54.7
      },
      {
       "name": "Extra Regen",
-      "pick": 23.7,
-      "win": 52.6
+      "pick": 12.1,
+      "win": 53.5
      },
      {
-      "name": "Golden Goose Egg",
-      "pick": 5.7,
-      "win": 53.8
+      "name": "Extra Health",
+      "pick": 37.5,
+      "win": 55.2
      },
      {
-      "name": "Headshot Booster",
-      "pick": 7.7,
-      "win": 52.6
+      "name": "Extra Spirit",
+      "pick": 62.1,
+      "win": 54.7
      }
     ],
     "mid_game": [
      {
       "name": "Active Reload",
-      "pick": 30.1,
-      "win": 51.0
+      "pick": 24.8,
+      "win": 51.4
      },
      {
       "name": "Swift Striker",
-      "pick": 22.9,
-      "win": 51.3
+      "pick": 27.2,
+      "win": 53.2
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 31.0,
-      "win": 56.9
+      "pick": 34.5,
+      "win": 57.3
      },
      {
       "name": "Burst Fire",
-      "pick": 35.1,
-      "win": 58.9
+      "pick": 39.3,
+      "win": 58.1
+     },
+     {
+      "name": "Capacitor",
+      "pick": 5.8,
+      "win": 64.3
      },
      {
       "name": "Enduring Speed",
-      "pick": 20.3,
-      "win": 54.8
-     },
-     {
-      "name": "Tesla Bullets",
-      "pick": 14.5,
-      "win": 55.2
+      "pick": 20.0,
+      "win": 55.6
      }
     ],
     "late_game": [
      {
       "name": "Armor Piercer",
-      "pick": 7.7,
-      "win": 59.7
+      "pick": 12.0,
+      "win": 60.8
+     },
+     {
+      "name": "Duration Extender",
+      "pick": 5.0,
+      "win": 51.6
      },
      {
       "name": "Crippling Headshot",
-      "pick": 19.6,
-      "win": 61.0
+      "pick": 17.8,
+      "win": 61.6
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 6.9,
-      "win": 50.2
+      "pick": 14.0,
+      "win": 52.7
      },
      {
       "name": "Burst Fire",
-      "pick": 40.0,
-      "win": 52.1
+      "pick": 35.2,
+      "win": 52.7
      },
      {
       "name": "Capacitor",
-      "pick": 22.2,
-      "win": 56.4
-     },
-     {
-      "name": "Enduring Speed",
-      "pick": 8.7,
-      "win": 52.4
+      "pick": 37.8,
+      "win": 56.1
      }
     ]
    }
@@ -2070,7 +2070,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
@@ -2119,97 +2119,97 @@
     "early_game": [
      {
       "name": "Extended Magazine",
-      "pick": 6.3,
-      "win": 48.1
-     },
-     {
-      "name": "Extra Regen",
-      "pick": 6.9,
-      "win": 46.9
+      "pick": 7.6,
+      "win": 48.7
      },
      {
       "name": "Extra Charge",
-      "pick": 84.5,
-      "win": 47.0
-     },
-     {
-      "name": "Headhunter",
-      "pick": 9.3,
-      "win": 51.8
+      "pick": 78.1,
+      "win": 49.2
      },
      {
       "name": "Headshot Booster",
-      "pick": 59.4,
-      "win": 47.0
+      "pick": 56.2,
+      "win": 48.7
      },
      {
       "name": "Extra Health",
-      "pick": 25.7,
-      "win": 48.0
+      "pick": 15.6,
+      "win": 49.8
+     },
+     {
+      "name": "High-Velocity Rounds",
+      "pick": 17.2,
+      "win": 49.6
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 21.3,
+      "win": 47.7
      }
     ],
     "mid_game": [
      {
-      "name": "Duration Extender",
-      "pick": 8.5,
-      "win": 49.5
-     },
-     {
       "name": "Swift Striker",
-      "pick": 27.0,
-      "win": 47.5
+      "pick": 37.0,
+      "win": 51.4
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 26.2,
-      "win": 48.2
+      "pick": 35.7,
+      "win": 50.4
      },
      {
       "name": "Fortitude",
-      "pick": 11.5,
-      "win": 53.5
+      "pick": 15.0,
+      "win": 52.6
      },
      {
       "name": "Extended Magazine",
-      "pick": 22.1,
-      "win": 48.0
+      "pick": 22.6,
+      "win": 50.9
      },
      {
       "name": "Mystic Shot",
-      "pick": 14.3,
-      "win": 46.6
+      "pick": 5.7,
+      "win": 47.6
+     },
+     {
+      "name": "Extra Charge",
+      "pick": 9.2,
+      "win": 47.7
      }
     ],
     "late_game": [
      {
+      "name": "Armor Piercer",
+      "pick": 5.8,
+      "win": 54.9
+     },
+     {
       "name": "Duration Extender",
-      "pick": 14.2,
-      "win": 47.9
+      "pick": 9.6,
+      "win": 48.5
      },
      {
       "name": "Indomitable",
-      "pick": 6.5,
-      "win": 51.8
+      "pick": 6.4,
+      "win": 52.6
      },
      {
       "name": "Crippling Headshot",
-      "pick": 13.5,
-      "win": 53.3
+      "pick": 24.7,
+      "win": 53.2
+     },
+     {
+      "name": "Swift Striker",
+      "pick": 14.6,
+      "win": 46.2
      },
      {
       "name": "Boundless Spirit",
-      "pick": 37.1,
-      "win": 49.6
-     },
-     {
-      "name": "Burst Fire",
-      "pick": 5.2,
-      "win": 48.7
-     },
-     {
-      "name": "Fortitude",
-      "pick": 22.0,
-      "win": 46.6
+      "pick": 21.8,
+      "win": 50.2
      }
     ]
    }
@@ -2228,7 +2228,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "830"
+     "value": "785"
     },
     {
      "label": "Velocidade",
@@ -2277,97 +2277,97 @@
     "early_game": [
      {
       "name": "Duration Extender",
-      "pick": 7.2,
-      "win": 52.4
+      "pick": 11.2,
+      "win": 50.7
      },
      {
       "name": "Swift Striker",
-      "pick": 31.7,
-      "win": 51.0
+      "pick": 25.9,
+      "win": 50.3
      },
      {
       "name": "Extended Magazine",
-      "pick": 60.3,
-      "win": 50.5
+      "pick": 58.2,
+      "win": 48.8
      },
      {
       "name": "Extra Regen",
-      "pick": 20.0,
-      "win": 50.2
+      "pick": 14.4,
+      "win": 48.7
      },
      {
       "name": "Extra Charge",
-      "pick": 8.4,
-      "win": 54.1
+      "pick": 8.5,
+      "win": 50.2
      },
      {
       "name": "Grit",
-      "pick": 7.6,
-      "win": 52.5
+      "pick": 5.2,
+      "win": 50.3
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 53.3,
-      "win": 50.5
+      "pick": 52.0,
+      "win": 49.3
      },
      {
       "name": "Swift Striker",
-      "pick": 30.4,
-      "win": 49.1
+      "pick": 25.9,
+      "win": 48.2
      },
      {
       "name": "Burst Fire",
       "pick": 9.9,
-      "win": 50.6
+      "win": 49.2
      },
      {
       "name": "Enduring Speed",
-      "pick": 14.6,
-      "win": 53.1
+      "pick": 15.0,
+      "win": 50.8
      },
      {
       "name": "Extended Magazine",
-      "pick": 12.4,
-      "win": 48.3
+      "pick": 10.9,
+      "win": 48.0
      },
      {
       "name": "Extra Charge",
-      "pick": 18.4,
-      "win": 51.6
+      "pick": 17.6,
+      "win": 49.4
      }
     ],
     "late_game": [
      {
       "name": "Duration Extender",
-      "pick": 11.3,
-      "win": 51.3
+      "pick": 9.0,
+      "win": 47.6
      },
      {
       "name": "Indomitable",
-      "pick": 7.8,
-      "win": 55.2
+      "pick": 6.5,
+      "win": 54.5
      },
      {
       "name": "Boundless Spirit",
-      "pick": 46.9,
-      "win": 54.3
+      "pick": 48.7,
+      "win": 52.2
      },
      {
       "name": "Burst Fire",
-      "pick": 13.1,
-      "win": 51.1
+      "pick": 12.5,
+      "win": 49.3
      },
      {
       "name": "Enduring Speed",
-      "pick": 12.0,
-      "win": 50.5
+      "pick": 9.7,
+      "win": 49.4
      },
      {
       "name": "Leech",
-      "pick": 20.7,
-      "win": 53.8
+      "pick": 23.8,
+      "win": 52.7
      }
     ]
    }
@@ -2386,7 +2386,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "755"
+     "value": "715"
     },
     {
      "label": "Velocidade",
@@ -2435,97 +2435,97 @@
     "early_game": [
      {
       "name": "Tesla Bullets",
-      "pick": 10.2,
-      "win": 58.9
+      "pick": 16.0,
+      "win": 56.7
      },
      {
       "name": "Extended Magazine",
-      "pick": 63.1,
-      "win": 52.3
+      "pick": 67.8,
+      "win": 51.9
      },
      {
       "name": "Extra Regen",
-      "pick": 20.1,
-      "win": 52.7
+      "pick": 12.5,
+      "win": 50.6
      },
      {
       "name": "Extra Charge",
-      "pick": 33.1,
-      "win": 52.3
+      "pick": 23.1,
+      "win": 52.4
      },
      {
       "name": "Golden Goose Egg",
-      "pick": 6.6,
-      "win": 51.1
+      "pick": 7.4,
+      "win": 51.5
      },
      {
       "name": "Headshot Booster",
-      "pick": 7.8,
-      "win": 50.6
+      "pick": 5.3,
+      "win": 50.1
      }
     ],
     "mid_game": [
      {
       "name": "Active Reload",
-      "pick": 17.7,
-      "win": 53.4
+      "pick": 30.8,
+      "win": 52.7
      },
      {
       "name": "Duration Extender",
-      "pick": 9.4,
-      "win": 55.7
+      "pick": 10.0,
+      "win": 54.5
      },
      {
       "name": "Swift Striker",
-      "pick": 9.7,
-      "win": 53.6
+      "pick": 15.6,
+      "win": 53.7
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 12.1,
-      "win": 55.5
+      "pick": 13.5,
+      "win": 54.4
      },
      {
       "name": "Capacitor",
-      "pick": 22.7,
-      "win": 55.4
+      "pick": 32.2,
+      "win": 54.1
      },
      {
       "name": "Enduring Speed",
-      "pick": 8.5,
-      "win": 55.0
+      "pick": 5.9,
+      "win": 52.3
      }
     ],
     "late_game": [
      {
       "name": "Echo Shard",
-      "pick": 10.6,
-      "win": 58.7
+      "pick": 5.1,
+      "win": 57.0
      },
      {
       "name": "Vortex Web",
-      "pick": 14.5,
-      "win": 56.4
+      "pick": 7.9,
+      "win": 55.0
      },
      {
       "name": "Duration Extender",
-      "pick": 13.8,
-      "win": 55.7
+      "pick": 10.0,
+      "win": 53.8
      },
      {
       "name": "Crippling Headshot",
-      "pick": 9.4,
-      "win": 57.8
+      "pick": 5.6,
+      "win": 56.8
+     },
+     {
+      "name": "Swift Striker",
+      "pick": 7.1,
+      "win": 48.7
      },
      {
       "name": "Boundless Spirit",
-      "pick": 19.8,
-      "win": 57.6
-     },
-     {
-      "name": "Bullet Resist Shredder",
-      "pick": 7.4,
-      "win": 48.6
+      "pick": 21.5,
+      "win": 55.5
      }
     ]
    }
@@ -2544,11 +2544,11 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "880"
+     "value": "830"
     },
     {
      "label": "Velocidade",
-     "value": "6.7"
+     "value": "6.5"
     },
     {
      "label": "Sprint",
@@ -2579,7 +2579,7 @@
     {
      "key": "3",
      "name": "Arctic Beam",
-     "desc": "Shoot freezing cold energy out in front of you, damaging targets and progressively reducing their movement and fire rate the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
+     "desc": "Shoot freezing cold energy out in front of you, damaging targets and progressively increasing your damage and reducing their movement and fire rate the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
      "icon": "/static/assets/abilities/kelvin-3.webp"
     },
     {
@@ -2593,97 +2593,97 @@
     "early_game": [
      {
       "name": "Arcane Surge",
-      "pick": 13.2,
-      "win": 56.4
+      "pick": 7.7,
+      "win": 57.6
      },
      {
       "name": "Extra Regen",
-      "pick": 57.6,
-      "win": 54.7
+      "pick": 36.0,
+      "win": 54.8
      },
      {
       "name": "Extra Charge",
-      "pick": 66.0,
-      "win": 54.9
-     },
-     {
-      "name": "Healing Booster",
-      "pick": 20.1,
-      "win": 55.4
+      "pick": 69.6,
+      "win": 56.8
      },
      {
       "name": "Healing Rite",
-      "pick": 7.0,
-      "win": 53.2
+      "pick": 7.8,
+      "win": 54.6
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 28.0,
-      "win": 52.1
+      "pick": 12.3,
+      "win": 54.0
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 71.8,
+      "win": 56.7
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 15.1,
-      "win": 57.8
+      "pick": 31.1,
+      "win": 57.6
      },
      {
       "name": "Arcane Surge",
-      "pick": 23.1,
-      "win": 53.1
+      "pick": 11.6,
+      "win": 54.7
      },
      {
       "name": "Enduring Speed",
-      "pick": 19.1,
-      "win": 56.2
+      "pick": 19.4,
+      "win": 57.9
+     },
+     {
+      "name": "Fortitude",
+      "pick": 6.4,
+      "win": 57.4
+     },
+     {
+      "name": "Slowing Hex",
+      "pick": 5.5,
+      "win": 54.3
      },
      {
       "name": "Superior Cooldown",
-      "pick": 10.2,
-      "win": 58.3
-     },
-     {
-      "name": "Extra Regen",
-      "pick": 5.7,
-      "win": 52.7
-     },
-     {
-      "name": "Escalating Exposure",
-      "pick": 6.6,
-      "win": 62.6
+      "pick": 20.6,
+      "win": 57.2
      }
     ],
     "late_game": [
      {
       "name": "Duration Extender",
-      "pick": 18.9,
-      "win": 59.5
-     },
-     {
-      "name": "Boundless Spirit",
-      "pick": 60.7,
+      "pick": 23.4,
       "win": 58.4
      },
      {
+      "name": "Indomitable",
+      "pick": 6.6,
+      "win": 62.0
+     },
+     {
+      "name": "Boundless Spirit",
+      "pick": 59.2,
+      "win": 59.4
+     },
+     {
       "name": "Enduring Speed",
-      "pick": 9.5,
-      "win": 54.6
+      "pick": 8.5,
+      "win": 55.6
      },
      {
       "name": "Superior Cooldown",
-      "pick": 45.3,
-      "win": 57.9
+      "pick": 45.5,
+      "win": 58.5
      },
      {
       "name": "Escalating Exposure",
-      "pick": 53.2,
-      "win": 57.7
-     },
-     {
-      "name": "Healbane",
-      "pick": 10.9,
-      "win": 48.6
+      "pick": 55.2,
+      "win": 59.5
      }
     ]
    }
@@ -2702,7 +2702,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "880"
+     "value": "830"
     },
     {
      "label": "Velocidade",
@@ -2750,98 +2750,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Extra Regen",
-      "pick": 45.9,
-      "win": 52.3
+      "name": "Arcane Surge",
+      "pick": 7.3,
+      "win": 62.7
      },
      {
-      "name": "Healing Booster",
-      "pick": 5.9,
-      "win": 52.4
+      "name": "Extra Regen",
+      "pick": 51.4,
+      "win": 57.9
      },
      {
       "name": "Spirit Lifesteal",
-      "pick": 7.6,
-      "win": 60.6
+      "pick": 8.6,
+      "win": 59.8
      },
      {
       "name": "Extra Spirit",
-      "pick": 49.2,
-      "win": 56.4
+      "pick": 44.1,
+      "win": 56.5
      },
      {
       "name": "Extra Stamina",
-      "pick": 5.2,
-      "win": 52.6
+      "pick": 10.2,
+      "win": 58.7
      },
      {
       "name": "Mystic Burst",
-      "pick": 74.8,
-      "win": 55.1
+      "pick": 84.1,
+      "win": 57.4
      }
     ],
     "mid_game": [
      {
       "name": "Arcane Surge",
-      "pick": 7.9,
-      "win": 51.0
-     },
-     {
-      "name": "Berserker",
-      "pick": 14.5,
-      "win": 54.0
-     },
-     {
-      "name": "Bullet Resist Shredder",
-      "pick": 6.6,
-      "win": 50.0
+      "pick": 14.9,
+      "win": 56.6
      },
      {
       "name": "Enduring Speed",
-      "pick": 40.5,
-      "win": 57.2
+      "pick": 26.0,
+      "win": 57.3
      },
      {
       "name": "Superior Cooldown",
-      "pick": 18.3,
-      "win": 59.0
+      "pick": 24.4,
+      "win": 58.5
      },
      {
-      "name": "Extra Charge",
-      "pick": 7.3,
-      "win": 55.1
+      "name": "Healbane",
+      "pick": 37.2,
+      "win": 59.8
+     },
+     {
+      "name": "Healing Booster",
+      "pick": 5.9,
+      "win": 53.3
+     },
+     {
+      "name": "Spirit Lifesteal",
+      "pick": 68.8,
+      "win": 57.6
      }
     ],
     "late_game": [
      {
+      "name": "Refresher",
+      "pick": 5.7,
+      "win": 58.5
+     },
+     {
       "name": "Berserker",
-      "pick": 16.0,
-      "win": 48.7
+      "pick": 5.1,
+      "win": 49.1
      },
      {
       "name": "Boundless Spirit",
-      "pick": 33.9,
-      "win": 58.2
+      "pick": 41.9,
+      "win": 59.1
      },
      {
       "name": "Ballistic Enchantment",
-      "pick": 9.6,
-      "win": 51.3
+      "pick": 5.1,
+      "win": 50.7
      },
      {
       "name": "Enduring Speed",
-      "pick": 8.2,
-      "win": 52.4
+      "pick": 7.5,
+      "win": 53.7
      },
      {
-      "name": "Superior Cooldown",
-      "pick": 34.6,
-      "win": 55.0
-     },
-     {
-      "name": "Leech",
-      "pick": 31.7,
-      "win": 55.0
+      "name": "Cheat Death",
+      "pick": 9.3,
+      "win": 60.8
      }
     ]
    }
@@ -2860,7 +2860,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
@@ -2909,97 +2909,97 @@
     "early_game": [
      {
       "name": "Extra Regen",
-      "pick": 9.0,
+      "pick": 6.1,
       "win": 50.3
      },
      {
       "name": "Extra Charge",
-      "pick": 44.8,
-      "win": 52.0
+      "pick": 52.1,
+      "win": 52.4
      },
      {
       "name": "Headshot Booster",
-      "pick": 69.8,
-      "win": 50.5
-     },
-     {
-      "name": "Healing Rite",
-      "pick": 6.5,
-      "win": 50.3
+      "pick": 56.5,
+      "win": 51.2
      },
      {
       "name": "Extra Spirit",
-      "pick": 69.5,
-      "win": 50.9
+      "pick": 73.2,
+      "win": 51.2
      },
      {
       "name": "Extra Stamina",
-      "pick": 12.9,
-      "win": 51.3
+      "pick": 16.4,
+      "win": 51.6
+     },
+     {
+      "name": "Mystic Burst",
+      "pick": 86.3,
+      "win": 51.5
      }
     ],
     "mid_game": [
      {
+      "name": "Boundless Spirit",
+      "pick": 7.0,
+      "win": 57.5
+     },
+     {
       "name": "Cold Front",
-      "pick": 19.1,
-      "win": 50.6
-     },
-     {
-      "name": "Superior Cooldown",
-      "pick": 11.8,
-      "win": 54.4
-     },
-     {
-      "name": "Mystic Shot",
-      "pick": 43.1,
-      "win": 51.9
-     },
-     {
-      "name": "Extra Charge",
-      "pick": 44.7,
+      "pick": 10.3,
       "win": 50.1
      },
      {
-      "name": "Grit",
-      "pick": 5.0,
-      "win": 52.5
+      "name": "Superior Cooldown",
+      "pick": 18.4,
+      "win": 53.3
+     },
+     {
+      "name": "Mystic Shot",
+      "pick": 33.8,
+      "win": 51.0
+     },
+     {
+      "name": "Extra Charge",
+      "pick": 37.0,
+      "win": 50.2
      },
      {
       "name": "Headhunter",
-      "pick": 47.5,
-      "win": 52.1
+      "pick": 29.9,
+      "win": 51.7
      }
     ],
     "late_game": [
      {
       "name": "Refresher",
-      "pick": 27.9,
-      "win": 49.3
+      "pick": 30.4,
+      "win": 51.5
      },
      {
       "name": "Arctic Blast",
-      "pick": 6.9,
-      "win": 55.7
+      "pick": 5.1,
+      "win": 55.8
      },
      {
       "name": "Indomitable",
-      "pick": 7.9,
-      "win": 55.1
+      "pick": 8.7,
+      "win": 56.0
      },
      {
       "name": "Boundless Spirit",
-      "pick": 57.1,
-      "win": 53.0
+      "pick": 60.1,
+      "win": 52.8
      },
      {
       "name": "Superior Cooldown",
-      "pick": 49.8,
-      "win": 52.0
+      "pick": 44.7,
+      "win": 51.6
      },
      {
       "name": "Mystic Shot",
-      "pick": 6.5,
-      "win": 47.9
+      "pick": 5.8,
+      "win": 49.0
      }
     ]
    }
@@ -3018,7 +3018,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
@@ -3067,96 +3067,96 @@
     "early_game": [
      {
       "name": "Arcane Surge",
-      "pick": 5.6,
-      "win": 53.5
+      "pick": 8.1,
+      "win": 54.8
      },
      {
       "name": "Extended Magazine",
-      "pick": 16.6,
-      "win": 46.5
+      "pick": 13.7,
+      "win": 45.5
      },
      {
       "name": "Extra Regen",
-      "pick": 16.2,
-      "win": 48.3
+      "pick": 9.2,
+      "win": 47.4
      },
      {
       "name": "Extra Charge",
-      "pick": 56.4,
-      "win": 50.0
+      "pick": 69.7,
+      "win": 51.3
      },
      {
       "name": "Extra Spirit",
-      "pick": 9.9,
-      "win": 49.5
+      "pick": 23.7,
+      "win": 50.9
      },
      {
       "name": "Extra Stamina",
-      "pick": 17.3,
-      "win": 49.8
+      "pick": 22.3,
+      "win": 52.6
      }
     ],
     "mid_game": [
      {
-      "name": "Arcane Surge",
-      "pick": 10.5,
-      "win": 49.8
+      "name": "Duration Extender",
+      "pick": 5.5,
+      "win": 51.9
      },
      {
-      "name": "Swift Striker",
-      "pick": 7.9,
-      "win": 47.8
+      "name": "Arcane Surge",
+      "pick": 12.3,
+      "win": 52.3
      },
      {
       "name": "Enduring Speed",
-      "pick": 21.5,
-      "win": 49.5
+      "pick": 19.3,
+      "win": 51.1
      },
      {
       "name": "Tesla Bullets",
-      "pick": 10.2,
-      "win": 44.9
-     },
-     {
-      "name": "Extended Magazine",
-      "pick": 5.8,
-      "win": 45.9
+      "pick": 5.9,
+      "win": 45.5
      },
      {
       "name": "Superior Cooldown",
-      "pick": 10.8,
-      "win": 51.0
+      "pick": 22.4,
+      "win": 51.4
+     },
+     {
+      "name": "Heroic Aura",
+      "pick": 18.1,
+      "win": 53.9
      }
     ],
     "late_game": [
      {
       "name": "Duration Extender",
-      "pick": 8.0,
-      "win": 53.8
+      "pick": 13.0,
+      "win": 53.5
      },
      {
       "name": "Indomitable",
-      "pick": 5.6,
-      "win": 54.3
+      "pick": 5.3,
+      "win": 55.6
      },
      {
       "name": "Boundless Spirit",
-      "pick": 27.3,
-      "win": 54.2
-     },
-     {
-      "name": "Capacitor",
-      "pick": 6.5,
-      "win": 45.9
+      "pick": 36.2,
+      "win": 53.2
      },
      {
       "name": "Enduring Speed",
-      "pick": 7.3,
-      "win": 49.4
+      "pick": 8.3,
+      "win": 50.9
      },
      {
       "name": "Superior Cooldown",
-      "pick": 39.5,
+      "pick": 37.2,
+      "win": 51.5
+     },
+     {
+      "name": "Leech",
+      "pick": 5.1,
       "win": 50.5
      }
     ]
@@ -3176,7 +3176,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "660"
+     "value": "630"
     },
     {
      "label": "Velocidade",
@@ -3225,97 +3225,97 @@
     "early_game": [
      {
       "name": "Grit",
-      "pick": 5.7,
-      "win": 46.4
+      "pick": 15.1,
+      "win": 46.0
      },
      {
       "name": "Extra Health",
-      "pick": 17.2,
-      "win": 46.6
+      "pick": 16.3,
+      "win": 45.0
      },
      {
       "name": "Extra Spirit",
-      "pick": 90.8,
-      "win": 45.3
+      "pick": 87.6,
+      "win": 45.1
      },
      {
       "name": "Extra Stamina",
-      "pick": 25.9,
-      "win": 45.3
+      "pick": 25.0,
+      "win": 46.2
      },
      {
       "name": "Mystic Burst",
-      "pick": 86.7,
-      "win": 45.5
+      "pick": 82.4,
+      "win": 45.3
      },
      {
       "name": "Mystic Expansion",
-      "pick": 22.7,
-      "win": 47.4
+      "pick": 41.2,
+      "win": 46.6
      }
     ],
     "mid_game": [
      {
       "name": "Swift Striker",
-      "pick": 26.7,
-      "win": 45.2
+      "pick": 23.0,
+      "win": 44.7
      },
      {
       "name": "Boundless Spirit",
-      "pick": 13.1,
-      "win": 52.3
+      "pick": 12.5,
+      "win": 51.9
      },
      {
       "name": "Superior Cooldown",
-      "pick": 6.3,
-      "win": 47.6
+      "pick": 14.9,
+      "win": 47.4
      },
      {
       "name": "Mystic Shot",
-      "pick": 10.2,
-      "win": 45.5
+      "pick": 9.4,
+      "win": 45.4
      },
      {
       "name": "Grit",
-      "pick": 16.7,
-      "win": 46.4
+      "pick": 18.4,
+      "win": 45.5
      },
      {
       "name": "Extra Health",
-      "pick": 32.8,
-      "win": 45.0
+      "pick": 17.4,
+      "win": 44.1
      }
     ],
     "late_game": [
      {
       "name": "Indomitable",
-      "pick": 14.0,
-      "win": 52.0
+      "pick": 14.2,
+      "win": 52.1
      },
      {
       "name": "Swift Striker",
-      "pick": 6.9,
-      "win": 43.3
+      "pick": 10.1,
+      "win": 44.5
      },
      {
       "name": "Boundless Spirit",
-      "pick": 66.7,
-      "win": 46.3
+      "pick": 61.0,
+      "win": 46.4
+     },
+     {
+      "name": "Cheat Death",
+      "pick": 7.8,
+      "win": 56.2
      },
      {
       "name": "Superior Cooldown",
-      "pick": 46.4,
-      "win": 47.8
+      "pick": 47.3,
+      "win": 46.0
      },
      {
-      "name": "Escalating Exposure",
-      "pick": 5.4,
-      "win": 53.8
-     },
-     {
-      "name": "Mercurial Magnum",
-      "pick": 20.0,
-      "win": 50.6
+      "name": "Diviner's Kevlar",
+      "pick": 8.7,
+      "win": 55.6
      }
     ]
    }
@@ -3334,7 +3334,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -3375,7 +3375,7 @@
     {
      "key": "4",
      "name": "Traveler",
-     "desc": "Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted. After teleporting, gain a Barrier.",
+     "desc": "Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted. After teleporting, gain a Barrier. to target your base's healing area.",
      "icon": "/static/assets/abilities/mirage-4.webp"
     }
    ],
@@ -3383,97 +3383,97 @@
     "early_game": [
      {
       "name": "Extended Magazine",
-      "pick": 7.4,
-      "win": 44.1
+      "pick": 13.1,
+      "win": 42.4
      },
      {
       "name": "Mystic Shot",
-      "pick": 6.4,
-      "win": 47.4
+      "pick": 5.5,
+      "win": 44.5
      },
      {
       "name": "Headshot Booster",
-      "pick": 23.0,
-      "win": 45.3
+      "pick": 14.5,
+      "win": 42.7
      },
      {
       "name": "Healbane",
-      "pick": 23.2,
-      "win": 48.1
+      "pick": 15.2,
+      "win": 45.6
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 12.6,
-      "win": 46.0
+      "pick": 15.0,
+      "win": 42.8
      },
      {
       "name": "Extra Spirit",
-      "pick": 25.1,
-      "win": 43.5
+      "pick": 31.0,
+      "win": 41.8
      }
     ],
     "mid_game": [
      {
       "name": "Extended Magazine",
-      "pick": 23.0,
-      "win": 45.9
+      "pick": 20.2,
+      "win": 44.4
      },
      {
       "name": "Superior Cooldown",
-      "pick": 11.7,
-      "win": 45.8
+      "pick": 16.1,
+      "win": 44.0
      },
      {
       "name": "Mystic Shot",
-      "pick": 5.8,
-      "win": 41.8
+      "pick": 13.2,
+      "win": 43.6
      },
      {
       "name": "Headhunter",
-      "pick": 16.1,
-      "win": 46.2
+      "pick": 9.6,
+      "win": 43.4
      },
      {
       "name": "Healbane",
-      "pick": 43.6,
-      "win": 45.0
+      "pick": 41.9,
+      "win": 43.3
      },
      {
-      "name": "Extra Spirit",
-      "pick": 5.5,
-      "win": 41.8
+      "name": "Spirit Lifesteal",
+      "pick": 7.1,
+      "win": 43.4
      }
     ],
     "late_game": [
      {
       "name": "Boundless Spirit",
-      "pick": 27.1,
-      "win": 51.9
+      "pick": 28.3,
+      "win": 48.0
      },
      {
       "name": "Superior Cooldown",
-      "pick": 46.3,
-      "win": 46.9
+      "pick": 47.7,
+      "win": 44.3
+     },
+     {
+      "name": "Leech",
+      "pick": 5.2,
+      "win": 48.2
+     },
+     {
+      "name": "Diviner's Kevlar",
+      "pick": 7.7,
+      "win": 53.4
      },
      {
       "name": "Escalating Exposure",
-      "pick": 64.3,
-      "win": 48.4
+      "pick": 58.8,
+      "win": 46.0
      },
      {
       "name": "Mercurial Magnum",
-      "pick": 17.0,
-      "win": 51.0
-     },
-     {
-      "name": "Spirit Lifesteal",
-      "pick": 24.0,
-      "win": 49.9
-     },
-     {
-      "name": "Extra Spirit",
-      "pick": 6.3,
-      "win": 53.4
+      "pick": 14.5,
+      "win": 48.9
      }
     ]
    }
@@ -3492,7 +3492,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "930"
+     "value": "880"
     },
     {
      "label": "Velocidade",
@@ -3541,97 +3541,97 @@
     "early_game": [
      {
       "name": "Cold Front",
-      "pick": 18.4,
-      "win": 59.9
+      "pick": 15.6,
+      "win": 53.1
      },
      {
       "name": "Extra Regen",
-      "pick": 13.9,
-      "win": 51.3
+      "pick": 14.2,
+      "win": 45.2
+     },
+     {
+      "name": "Extra Health",
+      "pick": 7.2,
+      "win": 45.4
      },
      {
       "name": "Extra Spirit",
-      "pick": 22.1,
-      "win": 54.5
+      "pick": 19.2,
+      "win": 48.4
      },
      {
       "name": "Mystic Burst",
-      "pick": 89.5,
-      "win": 54.5
+      "pick": 81.9,
+      "win": 48.6
      },
      {
       "name": "Mystic Expansion",
-      "pick": 32.2,
-      "win": 55.4
-     },
-     {
-      "name": "Mystic Regeneration",
-      "pick": 7.7,
-      "win": 54.2
+      "pick": 30.9,
+      "win": 49.5
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 18.5,
-      "win": 55.8
+      "pick": 21.8,
+      "win": 49.7
      },
      {
       "name": "Enduring Speed",
-      "pick": 18.5,
-      "win": 53.1
+      "pick": 18.6,
+      "win": 47.8
      },
      {
       "name": "Fortitude",
-      "pick": 16.7,
-      "win": 57.7
+      "pick": 12.6,
+      "win": 52.0
      },
      {
       "name": "Cold Front",
-      "pick": 49.8,
-      "win": 53.6
+      "pick": 41.1,
+      "win": 48.4
      },
      {
       "name": "Superior Cooldown",
-      "pick": 16.2,
-      "win": 58.1
+      "pick": 22.3,
+      "win": 52.0
      },
      {
       "name": "Healbane",
-      "pick": 43.1,
-      "win": 56.4
+      "pick": 42.8,
+      "win": 50.0
      }
     ],
     "late_game": [
      {
       "name": "Witchmail",
-      "pick": 22.9,
-      "win": 59.8
+      "pick": 16.9,
+      "win": 55.6
      },
      {
       "name": "Duration Extender",
-      "pick": 19.7,
-      "win": 55.4
+      "pick": 19.0,
+      "win": 48.7
      },
      {
       "name": "Arctic Blast",
-      "pick": 34.5,
-      "win": 58.8
+      "pick": 31.9,
+      "win": 53.7
      },
      {
       "name": "Indomitable",
-      "pick": 5.8,
-      "win": 56.7
+      "pick": 5.0,
+      "win": 53.1
      },
      {
       "name": "Boundless Spirit",
-      "pick": 21.1,
-      "win": 57.8
+      "pick": 24.5,
+      "win": 54.2
      },
      {
       "name": "Enduring Speed",
-      "pick": 6.7,
-      "win": 51.9
+      "pick": 8.9,
+      "win": 48.5
      }
     ]
    }
@@ -3650,7 +3650,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -3699,97 +3699,97 @@
     "early_game": [
      {
       "name": "Arcane Surge",
-      "pick": 20.0,
-      "win": 11.1
-     },
-     {
-      "name": "Swift Striker",
-      "pick": 28.9,
-      "win": 38.5
+      "pick": 12.4,
+      "win": 56.0
      },
      {
       "name": "Extended Magazine",
-      "pick": 24.4,
-      "win": 36.4
+      "pick": 60.7,
+      "win": 51.4
      },
      {
       "name": "Extra Regen",
-      "pick": 80.0,
-      "win": 30.6
+      "pick": 28.1,
+      "win": 50.7
+     },
+     {
+      "name": "Extra Charge",
+      "pick": 15.1,
+      "win": 50.9
      },
      {
       "name": "Grit",
-      "pick": 6.7,
-      "win": 33.3
+      "pick": 5.4,
+      "win": 51.9
      },
      {
-      "name": "Headshot Booster",
-      "pick": 11.1,
-      "win": 0.0
+      "name": "Healing Booster",
+      "pick": 8.5,
+      "win": 53.4
      }
     ],
     "mid_game": [
      {
-      "name": "Active Reload",
-      "pick": 6.7,
-      "win": 33.3
+      "name": "Duration Extender",
+      "pick": 24.7,
+      "win": 54.4
      },
      {
       "name": "Arcane Surge",
-      "pick": 24.4,
-      "win": 27.3
+      "pick": 34.7,
+      "win": 52.2
      },
      {
       "name": "Swift Striker",
-      "pick": 24.4,
-      "win": 45.5
-     },
-     {
-      "name": "Bullet Resist Shredder",
-      "pick": 11.1,
-      "win": 20.0
+      "pick": 18.6,
+      "win": 50.7
      },
      {
       "name": "Enduring Speed",
-      "pick": 26.7,
-      "win": 8.3
+      "pick": 6.5,
+      "win": 52.7
      },
      {
       "name": "Extended Magazine",
-      "pick": 20.0,
-      "win": 55.6
+      "pick": 8.0,
+      "win": 51.0
+     },
+     {
+      "name": "Superior Cooldown",
+      "pick": 9.3,
+      "win": 53.5
      }
     ],
     "late_game": [
      {
       "name": "Refresher",
-      "pick": 6.7,
-      "win": 0.0
+      "pick": 7.0,
+      "win": 53.1
      },
      {
       "name": "Duration Extender",
-      "pick": 17.8,
-      "win": 37.5
+      "pick": 21.0,
+      "win": 52.4
      },
      {
-      "name": "Swift Striker",
-      "pick": 11.1,
-      "win": 20.0
+      "name": "Indomitable",
+      "pick": 12.1,
+      "win": 54.2
      },
      {
       "name": "Boundless Spirit",
-      "pick": 15.6,
-      "win": 42.9
+      "pick": 35.2,
+      "win": 53.6
      },
      {
-      "name": "Burst Fire",
-      "pick": 8.9,
-      "win": 25.0
+      "name": "Cheat Death",
+      "pick": 8.2,
+      "win": 56.7
      },
      {
       "name": "Fortitude",
-      "pick": 8.9,
-      "win": 25.0
+      "pick": 6.4,
+      "win": 48.5
      }
     ]
    }
@@ -3808,7 +3808,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "680"
+     "value": "650"
     },
     {
      "label": "Velocidade",
@@ -3856,98 +3856,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Extra Regen",
-      "pick": 5.2,
-      "win": 54.9
-     },
-     {
       "name": "Extra Charge",
-      "pick": 42.2,
-      "win": 58.1
+      "pick": 44.2,
+      "win": 58.3
      },
      {
       "name": "Grit",
-      "pick": 40.1,
-      "win": 57.0
+      "pick": 42.8,
+      "win": 57.1
      },
      {
       "name": "Guardian Ward",
-      "pick": 32.0,
-      "win": 57.8
-     },
-     {
-      "name": "Extra Health",
-      "pick": 5.3,
-      "win": 56.0
+      "pick": 34.9,
+      "win": 57.6
      },
      {
       "name": "Healing Rite",
-      "pick": 29.3,
-      "win": 56.4
+      "pick": 23.7,
+      "win": 56.5
+     },
+     {
+      "name": "High-Velocity Rounds",
+      "pick": 63.8,
+      "win": 56.8
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 29.9,
+      "win": 58.0
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 21.8,
-      "win": 59.0
-     },
-     {
-      "name": "Arcane Surge",
-      "pick": 18.3,
+      "pick": 30.0,
       "win": 58.5
      },
      {
-      "name": "Enduring Speed",
-      "pick": 6.1,
-      "win": 55.6
+      "name": "Arcane Surge",
+      "pick": 16.8,
+      "win": 57.3
      },
      {
       "name": "Slowing Hex",
-      "pick": 17.7,
-      "win": 57.4
+      "pick": 15.4,
+      "win": 56.7
      },
      {
       "name": "Superior Cooldown",
-      "pick": 24.7,
-      "win": 59.7
+      "pick": 30.5,
+      "win": 59.0
      },
      {
       "name": "Express Shot",
-      "pick": 7.8,
+      "pick": 6.9,
+      "win": 55.8
+     },
+     {
+      "name": "Extra Charge",
+      "pick": 29.5,
       "win": 56.1
      }
     ],
     "late_game": [
      {
       "name": "Refresher",
-      "pick": 12.4,
-      "win": 59.4
+      "pick": 17.0,
+      "win": 59.9
      },
      {
       "name": "Vortex Web",
-      "pick": 13.7,
-      "win": 57.5
+      "pick": 12.2,
+      "win": 56.6
      },
      {
       "name": "Duration Extender",
-      "pick": 19.9,
-      "win": 57.2
+      "pick": 18.3,
+      "win": 56.8
      },
      {
       "name": "Arcane Surge",
-      "pick": 8.3,
-      "win": 53.4
+      "pick": 6.7,
+      "win": 53.6
      },
      {
       "name": "Indomitable",
-      "pick": 9.2,
-      "win": 58.7
+      "pick": 7.8,
+      "win": 57.7
      },
      {
       "name": "Boundless Spirit",
-      "pick": 39.5,
-      "win": 58.8
+      "pick": 44.7,
+      "win": 58.4
      }
     ]
    }
@@ -3966,7 +3966,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -4014,98 +4014,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Arcane Surge",
-      "pick": 9.1,
-      "win": 48.6
-     },
-     {
-      "name": "Close Quarters",
-      "pick": 6.0,
-      "win": 47.8
-     },
-     {
       "name": "Mystic Shot",
-      "pick": 33.3,
-      "win": 47.0
+      "pick": 21.2,
+      "win": 48.0
      },
      {
       "name": "Extra Regen",
-      "pick": 12.3,
-      "win": 46.1
-     },
-     {
-      "name": "Headhunter",
-      "pick": 6.5,
-      "win": 48.7
+      "pick": 5.4,
+      "win": 45.8
      },
      {
       "name": "Headshot Booster",
-      "pick": 48.1,
-      "win": 45.6
+      "pick": 32.5,
+      "win": 46.9
+     },
+     {
+      "name": "High-Velocity Rounds",
+      "pick": 67.8,
+      "win": 47.6
+     },
+     {
+      "name": "Extra Stamina",
+      "pick": 7.5,
+      "win": 46.9
+     },
+     {
+      "name": "Long Range",
+      "pick": 34.7,
+      "win": 48.6
      }
     ],
     "mid_game": [
      {
-      "name": "Duration Extender",
-      "pick": 13.6,
-      "win": 47.5
-     },
-     {
-      "name": "Enduring Speed",
-      "pick": 5.1,
-      "win": 46.3
-     },
-     {
       "name": "Fortitude",
-      "pick": 18.0,
-      "win": 49.9
+      "pick": 26.2,
+      "win": 49.7
+     },
+     {
+      "name": "Shadow Weave",
+      "pick": 5.1,
+      "win": 49.6
      },
      {
       "name": "Slowing Hex",
-      "pick": 10.0,
-      "win": 46.2
+      "pick": 7.4,
+      "win": 46.1
      },
      {
       "name": "Superior Cooldown",
-      "pick": 5.8,
-      "win": 48.8
+      "pick": 8.1,
+      "win": 48.4
      },
      {
       "name": "Mystic Shot",
-      "pick": 22.8,
-      "win": 44.8
+      "pick": 9.3,
+      "win": 46.2
+     },
+     {
+      "name": "Express Shot",
+      "pick": 41.1,
+      "win": 49.7
      }
     ],
     "late_game": [
      {
-      "name": "Echo Shard",
-      "pick": 13.6,
-      "win": 49.9
-     },
-     {
-      "name": "Vortex Web",
-      "pick": 6.2,
-      "win": 52.2
-     },
-     {
-      "name": "Indomitable",
-      "pick": 5.5,
-      "win": 51.8
-     },
-     {
       "name": "Crippling Headshot",
-      "pick": 15.9,
-      "win": 54.5
-     },
-     {
-      "name": "Boundless Spirit",
-      "pick": 8.5,
-      "win": 51.6
+      "pick": 14.6,
+      "win": 53.8
      },
      {
       "name": "Fortitude",
-      "pick": 8.9,
-      "win": 44.2
+      "pick": 8.7,
+      "win": 45.8
+     },
+     {
+      "name": "Shadow Weave",
+      "pick": 9.3,
+      "win": 47.5
+     },
+     {
+      "name": "Superior Cooldown",
+      "pick": 48.9,
+      "win": 48.3
+     },
+     {
+      "name": "Express Shot",
+      "pick": 34.3,
+      "win": 45.9
+     },
+     {
+      "name": "Glass Cannon",
+      "pick": 24.9,
+      "win": 54.0
      }
     ]
    }
@@ -4124,7 +4124,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
@@ -4173,97 +4173,97 @@
     "early_game": [
      {
       "name": "Swift Striker",
-      "pick": 9.7,
-      "win": 46.6
+      "pick": 10.0,
+      "win": 43.8
+     },
+     {
+      "name": "Close Quarters",
+      "pick": 15.8,
+      "win": 43.1
      },
      {
       "name": "Cold Front",
-      "pick": 34.1,
-      "win": 46.8
+      "pick": 29.1,
+      "win": 45.7
      },
      {
       "name": "Extra Regen",
-      "pick": 51.0,
-      "win": 45.9
-     },
-     {
-      "name": "Healing Rite",
-      "pick": 6.6,
-      "win": 45.6
+      "pick": 38.4,
+      "win": 43.7
      },
      {
       "name": "Extra Spirit",
-      "pick": 18.7,
-      "win": 47.1
+      "pick": 22.4,
+      "win": 46.6
      },
      {
       "name": "Extra Stamina",
-      "pick": 7.3,
-      "win": 44.3
+      "pick": 6.8,
+      "win": 44.4
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 22.0,
-      "win": 47.8
+      "pick": 23.7,
+      "win": 45.1
      },
      {
       "name": "Swift Striker",
-      "pick": 57.6,
-      "win": 45.2
+      "pick": 45.9,
+      "win": 43.1
      },
      {
       "name": "Cold Front",
-      "pick": 16.9,
-      "win": 44.5
+      "pick": 14.9,
+      "win": 42.8
      },
      {
       "name": "Superior Cooldown",
-      "pick": 30.2,
-      "win": 49.4
+      "pick": 32.6,
+      "win": 47.3
      },
      {
       "name": "Mystic Shot",
-      "pick": 8.2,
-      "win": 47.1
+      "pick": 10.5,
+      "win": 45.1
      },
      {
       "name": "Superior Duration",
-      "pick": 11.9,
-      "win": 49.8
+      "pick": 15.1,
+      "win": 47.5
      }
     ],
     "late_game": [
      {
-      "name": "Refresher",
-      "pick": 5.6,
-      "win": 47.0
-     },
-     {
       "name": "Duration Extender",
-      "pick": 29.3,
-      "win": 47.8
+      "pick": 30.0,
+      "win": 44.8
      },
      {
       "name": "Arctic Blast",
-      "pick": 20.8,
-      "win": 52.0
+      "pick": 19.5,
+      "win": 50.8
      },
      {
       "name": "Indomitable",
-      "pick": 12.1,
-      "win": 53.4
+      "pick": 10.1,
+      "win": 52.6
      },
      {
       "name": "Boundless Spirit",
-      "pick": 30.3,
-      "win": 52.4
+      "pick": 33.1,
+      "win": 50.6
      },
      {
       "name": "Cheat Death",
-      "pick": 10.8,
-      "win": 57.1
+      "pick": 12.9,
+      "win": 55.9
+     },
+     {
+      "name": "Superior Cooldown",
+      "pick": 47.0,
+      "win": 43.5
      }
     ]
    }
@@ -4282,7 +4282,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "800"
+     "value": "760"
     },
     {
      "label": "Velocidade",
@@ -4330,98 +4330,98 @@
    "popularItems": {
     "early_game": [
      {
+      "name": "Swift Striker",
+      "pick": 8.8,
+      "win": 56.9
+     },
+     {
       "name": "Enduring Speed",
-      "pick": 5.4,
-      "win": 64.7
+      "pick": 5.6,
+      "win": 57.0
      },
      {
       "name": "Extended Magazine",
-      "pick": 28.4,
-      "win": 61.2
+      "pick": 22.9,
+      "win": 54.7
      },
      {
       "name": "Close Quarters",
-      "pick": 13.2,
-      "win": 61.3
+      "pick": 14.5,
+      "win": 54.4
      },
      {
       "name": "Extra Regen",
-      "pick": 34.7,
-      "win": 61.3
-     },
-     {
-      "name": "Extra Charge",
-      "pick": 6.3,
-      "win": 59.6
+      "pick": 17.4,
+      "win": 54.6
      },
      {
       "name": "Extra Health",
-      "pick": 42.1,
-      "win": 61.7
+      "pick": 59.0,
+      "win": 55.1
      }
     ],
     "mid_game": [
      {
-      "name": "Arcane Surge",
-      "pick": 5.7,
-      "win": 65.5
-     },
-     {
       "name": "Berserker",
-      "pick": 15.4,
-      "win": 65.7
+      "pick": 19.7,
+      "win": 58.1
      },
      {
       "name": "Swift Striker",
-      "pick": 15.6,
-      "win": 60.4
-     },
-     {
-      "name": "Bullet Resist Shredder",
-      "pick": 6.5,
-      "win": 61.9
+      "pick": 26.7,
+      "win": 54.1
      },
      {
       "name": "Ballistic Enchantment",
-      "pick": 16.7,
-      "win": 65.5
+      "pick": 28.3,
+      "win": 58.4
      },
      {
       "name": "Enduring Speed",
-      "pick": 60.3,
-      "win": 62.0
+      "pick": 49.2,
+      "win": 55.2
+     },
+     {
+      "name": "Fortitude",
+      "pick": 64.5,
+      "win": 55.6
+     },
+     {
+      "name": "Extended Magazine",
+      "pick": 20.2,
+      "win": 54.0
      }
     ],
     "late_game": [
      {
       "name": "Witchmail",
-      "pick": 19.4,
-      "win": 62.0
-     },
-     {
-      "name": "Duration Extender",
-      "pick": 6.5,
-      "win": 64.8
+      "pick": 15.8,
+      "win": 56.7
      },
      {
       "name": "Berserker",
-      "pick": 38.7,
-      "win": 60.5
-     },
-     {
-      "name": "Hunter's Aura",
-      "pick": 6.1,
-      "win": 65.1
+      "pick": 44.6,
+      "win": 53.7
      },
      {
       "name": "Ballistic Enchantment",
-      "pick": 24.5,
-      "win": 59.1
+      "pick": 31.2,
+      "win": 53.0
      },
      {
       "name": "Enduring Speed",
-      "pick": 8.0,
-      "win": 58.1
+      "pick": 11.1,
+      "win": 52.6
+     },
+     {
+      "name": "Fortitude",
+      "pick": 11.7,
+      "win": 50.3
+     },
+     {
+      "name": "Colossus",
+      "pick": 12.5,
+      "win": 56.7
      }
     ]
    }
@@ -4440,7 +4440,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "680"
+     "value": "650"
     },
     {
      "label": "Velocidade",
@@ -4488,98 +4488,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Extended Magazine",
-      "pick": 5.9,
-      "win": 43.0
+      "name": "Arcane Surge",
+      "pick": 5.1,
+      "win": 43.6
      },
      {
       "name": "Close Quarters",
-      "pick": 13.2,
-      "win": 49.6
+      "pick": 7.5,
+      "win": 45.6
      },
      {
       "name": "Extra Regen",
-      "pick": 19.6,
-      "win": 48.7
+      "pick": 7.4,
+      "win": 45.2
      },
      {
       "name": "Extra Charge",
-      "pick": 67.6,
-      "win": 48.2
+      "pick": 66.0,
+      "win": 46.0
      },
      {
       "name": "Golden Goose Egg",
-      "pick": 15.5,
-      "win": 44.7
+      "pick": 14.6,
+      "win": 43.8
      },
      {
       "name": "Grit",
-      "pick": 23.1,
-      "win": 48.0
+      "pick": 38.7,
+      "win": 45.8
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 10.8,
-      "win": 48.9
+      "pick": 6.4,
+      "win": 46.4
      },
      {
       "name": "Arcane Surge",
-      "pick": 12.5,
-      "win": 45.9
+      "pick": 14.3,
+      "win": 43.8
      },
      {
-      "name": "Enduring Speed",
-      "pick": 6.9,
-      "win": 45.0
+      "name": "Slowing Hex",
+      "pick": 6.3,
+      "win": 43.5
      },
      {
       "name": "Superior Cooldown",
-      "pick": 14.8,
-      "win": 51.2
+      "pick": 16.0,
+      "win": 48.3
      },
      {
-      "name": "Heroic Aura",
-      "pick": 8.6,
-      "win": 51.1
+      "name": "Extra Charge",
+      "pick": 11.1,
+      "win": 44.7
      },
      {
-      "name": "Extra Regen",
-      "pick": 14.5,
-      "win": 47.7
+      "name": "Grit",
+      "pick": 8.4,
+      "win": 44.9
      }
     ],
     "late_game": [
      {
       "name": "Echo Shard",
-      "pick": 14.9,
-      "win": 53.4
+      "pick": 13.6,
+      "win": 50.5
      },
      {
       "name": "Duration Extender",
-      "pick": 17.4,
-      "win": 47.9
+      "pick": 11.2,
+      "win": 47.2
      },
      {
       "name": "Boundless Spirit",
-      "pick": 39.7,
-      "win": 52.1
-     },
-     {
-      "name": "Ballistic Enchantment",
-      "pick": 8.7,
-      "win": 47.3
+      "pick": 40.2,
+      "win": 50.2
      },
      {
       "name": "Superior Cooldown",
-      "pick": 37.6,
-      "win": 48.1
+      "pick": 36.4,
+      "win": 46.2
      },
      {
-      "name": "Scourge",
-      "pick": 7.8,
-      "win": 55.5
+      "name": "Divine Barrier",
+      "pick": 22.6,
+      "win": 48.9
+     },
+     {
+      "name": "Escalating Exposure",
+      "pick": 9.1,
+      "win": 55.0
      }
     ]
    }
@@ -4598,7 +4598,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -4647,97 +4647,97 @@
     "early_game": [
      {
       "name": "Arcane Surge",
-      "pick": 19.3,
-      "win": 57.4
-     },
-     {
-      "name": "Extended Magazine",
-      "pick": 5.9,
-      "win": 53.0
+      "pick": 13.6,
+      "win": 57.6
      },
      {
       "name": "Extra Regen",
-      "pick": 33.0,
-      "win": 56.1
+      "pick": 30.3,
+      "win": 55.9
      },
      {
       "name": "Extra Charge",
-      "pick": 29.2,
-      "win": 55.7
+      "pick": 34.0,
+      "win": 56.8
      },
      {
       "name": "Grit",
-      "pick": 12.4,
-      "win": 56.4
+      "pick": 12.2,
+      "win": 56.8
      },
      {
-      "name": "Spirit Lifesteal",
-      "pick": 5.0,
-      "win": 58.9
+      "name": "High-Velocity Rounds",
+      "pick": 9.7,
+      "win": 56.6
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 43.2,
+      "win": 56.0
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 41.9,
-      "win": 57.3
+      "pick": 38.9,
+      "win": 57.7
      },
      {
       "name": "Arcane Surge",
-      "pick": 14.3,
-      "win": 55.2
+      "pick": 18.3,
+      "win": 54.9
      },
      {
       "name": "Ballistic Enchantment",
-      "pick": 11.6,
-      "win": 56.7
+      "pick": 7.0,
+      "win": 57.5
      },
      {
       "name": "Enduring Speed",
-      "pick": 9.5,
-      "win": 56.2
+      "pick": 9.4,
+      "win": 56.6
      },
      {
       "name": "Superior Cooldown",
-      "pick": 7.7,
-      "win": 59.8
+      "pick": 9.9,
+      "win": 60.1
      },
      {
       "name": "Escalating Exposure",
-      "pick": 9.6,
-      "win": 64.9
+      "pick": 11.2,
+      "win": 64.6
      }
     ],
     "late_game": [
      {
       "name": "Refresher",
-      "pick": 14.6,
-      "win": 57.2
+      "pick": 14.9,
+      "win": 58.7
      },
      {
       "name": "Duration Extender",
-      "pick": 14.9,
-      "win": 54.3
+      "pick": 13.7,
+      "win": 54.0
      },
      {
       "name": "Indomitable",
-      "pick": 17.0,
-      "win": 59.9
+      "pick": 15.7,
+      "win": 60.6
      },
      {
       "name": "Boundless Spirit",
-      "pick": 44.4,
-      "win": 58.5
+      "pick": 45.9,
+      "win": 58.3
      },
      {
       "name": "Ballistic Enchantment",
-      "pick": 6.8,
-      "win": 51.9
+      "pick": 6.1,
+      "win": 52.7
      },
      {
       "name": "Enduring Speed",
-      "pick": 5.3,
-      "win": 53.4
+      "pick": 5.1,
+      "win": 53.2
      }
     ]
    }
@@ -4756,7 +4756,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "830"
+     "value": "785"
     },
     {
      "label": "Velocidade",
@@ -4805,97 +4805,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 7.5,
-      "win": 48.6
+      "pick": 12.8,
+      "win": 47.0
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 20.3,
-      "win": 44.7
+      "pick": 10.9,
+      "win": 47.0
      },
      {
       "name": "Close Quarters",
-      "pick": 53.2,
-      "win": 43.5
-     },
-     {
-      "name": "Cold Front",
-      "pick": 11.7,
-      "win": 45.9
+      "pick": 42.4,
+      "win": 44.4
      },
      {
       "name": "Extra Regen",
-      "pick": 30.2,
-      "win": 46.4
+      "pick": 18.1,
+      "win": 44.6
      },
      {
       "name": "Extra Charge",
-      "pick": 32.5,
-      "win": 46.8
+      "pick": 50.4,
+      "win": 45.4
+     },
+     {
+      "name": "Healbane",
+      "pick": 10.1,
+      "win": 48.2
      }
     ],
     "mid_game": [
      {
       "name": "Hunter's Aura",
-      "pick": 42.3,
-      "win": 44.9
+      "pick": 23.7,
+      "win": 46.7
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 26.8,
+      "pick": 20.3,
+      "win": 43.3
+     },
+     {
+      "name": "Enduring Speed",
+      "pick": 5.3,
+      "win": 46.4
+     },
+     {
+      "name": "Point Blank",
+      "pick": 5.2,
       "win": 43.2
      },
      {
       "name": "Cold Front",
-      "pick": 19.9,
-      "win": 45.5
+      "pick": 8.5,
+      "win": 43.8
      },
      {
-      "name": "Express Shot",
-      "pick": 23.4,
-      "win": 47.0
-     },
-     {
-      "name": "Fleetfoot",
-      "pick": 7.8,
-      "win": 46.9
-     },
-     {
-      "name": "Healbane",
-      "pick": 34.9,
-      "win": 46.9
+      "name": "Superior Cooldown",
+      "pick": 8.4,
+      "win": 47.1
      }
     ],
     "late_game": [
      {
       "name": "Witchmail",
-      "pick": 8.2,
-      "win": 55.6
+      "pick": 14.0,
+      "win": 53.2
      },
      {
       "name": "Arctic Blast",
-      "pick": 30.5,
-      "win": 47.5
+      "pick": 6.4,
+      "win": 50.5
+     },
+     {
+      "name": "Indomitable",
+      "pick": 5.5,
+      "win": 51.6
      },
      {
       "name": "Berserker",
-      "pick": 29.1,
-      "win": 46.4
+      "pick": 24.7,
+      "win": 45.6
      },
      {
       "name": "Boundless Spirit",
-      "pick": 6.9,
-      "win": 53.1
+      "pick": 10.2,
+      "win": 50.6
      },
      {
       "name": "Hunter's Aura",
-      "pick": 9.7,
-      "win": 41.6
-     },
-     {
-      "name": "Bullet Resist Shredder",
-      "pick": 5.6,
-      "win": 42.8
+      "pick": 11.3,
+      "win": 42.5
      }
     ]
    }
@@ -4914,7 +4914,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "830"
+     "value": "785"
     },
     {
      "label": "Velocidade",
@@ -4963,97 +4963,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 5.5,
-      "win": 46.1
+      "pick": 6.2,
+      "win": 46.3
      },
      {
       "name": "Close Quarters",
-      "pick": 58.9,
-      "win": 48.1
+      "pick": 65.2,
+      "win": 46.6
      },
      {
       "name": "Extra Regen",
-      "pick": 31.8,
-      "win": 48.1
+      "pick": 7.6,
+      "win": 44.7
      },
      {
       "name": "Grit",
-      "pick": 13.4,
-      "win": 47.8
+      "pick": 11.8,
+      "win": 46.8
      },
      {
       "name": "Extra Health",
-      "pick": 7.5,
-      "win": 47.4
+      "pick": 8.9,
+      "win": 46.1
      },
      {
       "name": "Extra Stamina",
-      "pick": 11.3,
-      "win": 45.5
+      "pick": 14.2,
+      "win": 44.0
      }
     ],
     "mid_game": [
      {
+      "name": "Spirit Strike",
+      "pick": 5.9,
+      "win": 45.2
+     },
+     {
       "name": "Duration Extender",
-      "pick": 8.1,
-      "win": 54.6
+      "pick": 9.2,
+      "win": 50.1
      },
      {
       "name": "Berserker",
-      "pick": 8.6,
-      "win": 52.6
-     },
-     {
-      "name": "Swift Striker",
-      "pick": 5.4,
-      "win": 44.0
+      "pick": 13.8,
+      "win": 51.9
      },
      {
       "name": "Lifestrike",
-      "pick": 47.5,
-      "win": 48.5
+      "pick": 41.6,
+      "win": 47.3
      },
      {
       "name": "Hunter's Aura",
-      "pick": 41.8,
-      "win": 51.6
+      "pick": 37.2,
+      "win": 49.9
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 12.1,
-      "win": 48.6
+      "pick": 9.1,
+      "win": 47.8
      }
     ],
     "late_game": [
      {
       "name": "Duration Extender",
-      "pick": 19.1,
-      "win": 48.4
+      "pick": 11.5,
+      "win": 46.1
      },
      {
       "name": "Indomitable",
-      "pick": 5.8,
-      "win": 52.7
+      "pick": 5.9,
+      "win": 51.8
      },
      {
       "name": "Berserker",
-      "pick": 46.8,
-      "win": 50.5
+      "pick": 51.4,
+      "win": 47.4
      },
      {
       "name": "Lifestrike",
-      "pick": 13.9,
-      "win": 45.1
+      "pick": 16.5,
+      "win": 44.5
      },
      {
       "name": "Hunter's Aura",
-      "pick": 21.8,
-      "win": 44.3
+      "pick": 24.4,
+      "win": 44.7
      },
      {
-      "name": "Fortitude",
-      "pick": 8.4,
-      "win": 45.9
+      "name": "Enduring Speed",
+      "pick": 7.1,
+      "win": 46.1
      }
     ]
    }
@@ -5072,7 +5072,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -5120,98 +5120,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Arcane Surge",
-      "pick": 5.0,
-      "win": 45.5
-     },
-     {
       "name": "Extra Regen",
-      "pick": 7.8,
-      "win": 42.4
+      "pick": 10.9,
+      "win": 45.0
      },
      {
       "name": "Extra Charge",
-      "pick": 68.1,
-      "win": 43.0
-     },
-     {
-      "name": "Grit",
-      "pick": 9.0,
-      "win": 44.2
-     },
-     {
-      "name": "Extra Health",
-      "pick": 5.4,
-      "win": 44.1
+      "pick": 77.4,
+      "win": 45.3
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 50.4,
-      "win": 42.4
+      "pick": 27.3,
+      "win": 44.6
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 70.5,
+      "win": 45.2
+     },
+     {
+      "name": "Extra Stamina",
+      "pick": 5.1,
+      "win": 46.2
+     },
+     {
+      "name": "Mystic Burst",
+      "pick": 17.4,
+      "win": 45.8
      }
     ],
     "mid_game": [
      {
       "name": "Duration Extender",
-      "pick": 28.8,
-      "win": 44.5
+      "pick": 21.1,
+      "win": 44.8
      },
      {
       "name": "Arcane Surge",
-      "pick": 5.7,
-      "win": 43.4
+      "pick": 5.2,
+      "win": 44.8
      },
      {
       "name": "Boundless Spirit",
-      "pick": 9.5,
-      "win": 50.2
+      "pick": 23.3,
+      "win": 49.7
+     },
+     {
+      "name": "Enduring Speed",
+      "pick": 5.6,
+      "win": 45.0
      },
      {
       "name": "Fortitude",
-      "pick": 8.1,
-      "win": 47.3
-     },
-     {
-      "name": "Slowing Hex",
-      "pick": 7.0,
-      "win": 42.3
+      "pick": 18.5,
+      "win": 47.5
      },
      {
       "name": "Superior Cooldown",
-      "pick": 7.6,
-      "win": 45.1
+      "pick": 12.8,
+      "win": 46.3
      }
     ],
     "late_game": [
      {
-      "name": "Echo Shard",
-      "pick": 9.7,
-      "win": 50.7
-     },
-     {
-      "name": "Vortex Web",
-      "pick": 13.7,
-      "win": 47.0
-     },
-     {
       "name": "Duration Extender",
-      "pick": 27.6,
-      "win": 42.8
+      "pick": 24.9,
+      "win": 46.1
      },
      {
       "name": "Indomitable",
-      "pick": 7.3,
-      "win": 52.0
+      "pick": 7.0,
+      "win": 51.2
      },
      {
       "name": "Boundless Spirit",
-      "pick": 50.4,
-      "win": 45.8
+      "pick": 47.8,
+      "win": 46.0
      },
      {
       "name": "Fortitude",
-      "pick": 5.5,
-      "win": 47.0
+      "pick": 7.1,
+      "win": 44.4
+     },
+     {
+      "name": "Slowing Hex",
+      "pick": 5.8,
+      "win": 43.8
+     },
+     {
+      "name": "Superior Cooldown",
+      "pick": 47.9,
+      "win": 46.3
      }
     ]
    }
@@ -5230,7 +5230,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
@@ -5279,97 +5279,97 @@
     "early_game": [
      {
       "name": "Extra Regen",
-      "pick": 38.3,
-      "win": 66.7
+      "pick": 13.4,
+      "win": 46.9
      },
      {
       "name": "Grit",
-      "pick": 8.5,
-      "win": 75.0
-     },
-     {
-      "name": "Guardian Ward",
-      "pick": 6.4,
-      "win": 66.7
-     },
-     {
-      "name": "Healbane",
-      "pick": 6.4,
-      "win": 66.7
+      "pick": 9.4,
+      "win": 46.3
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 40.4,
-      "win": 57.9
+      "pick": 33.1,
+      "win": 46.0
      },
      {
       "name": "Extra Spirit",
-      "pick": 53.2,
-      "win": 60.0
+      "pick": 75.5,
+      "win": 48.1
+     },
+     {
+      "name": "Extra Stamina",
+      "pick": 26.6,
+      "win": 48.3
+     },
+     {
+      "name": "Mystic Burst",
+      "pick": 46.9,
+      "win": 48.9
      }
     ],
     "mid_game": [
      {
       "name": "Arcane Surge",
-      "pick": 10.6,
-      "win": 80.0
-     },
-     {
-      "name": "Swift Striker",
-      "pick": 10.6,
-      "win": 20.0
+      "pick": 12.6,
+      "win": 47.4
      },
      {
       "name": "Boundless Spirit",
-      "pick": 6.4,
-      "win": 100.0
+      "pick": 7.9,
+      "win": 54.9
      },
      {
-      "name": "Enduring Speed",
-      "pick": 6.4,
-      "win": 100.0
-     },
-     {
-      "name": "Extended Magazine",
-      "pick": 6.4,
-      "win": 66.7
+      "name": "Slowing Hex",
+      "pick": 5.6,
+      "win": 45.9
      },
      {
       "name": "Superior Cooldown",
-      "pick": 40.4,
-      "win": 63.2
+      "pick": 47.5,
+      "win": 49.6
+     },
+     {
+      "name": "Grit",
+      "pick": 12.6,
+      "win": 45.7
+     },
+     {
+      "name": "Guardian Ward",
+      "pick": 18.4,
+      "win": 46.1
      }
     ],
     "late_game": [
      {
       "name": "Vortex Web",
-      "pick": 10.6,
-      "win": 100.0
+      "pick": 10.1,
+      "win": 48.5
      },
      {
-      "name": "Swift Striker",
-      "pick": 6.4,
-      "win": 33.3
+      "name": "Duration Extender",
+      "pick": 5.5,
+      "win": 44.8
+     },
+     {
+      "name": "Indomitable",
+      "pick": 6.6,
+      "win": 49.1
      },
      {
       "name": "Boundless Spirit",
-      "pick": 61.7,
-      "win": 51.7
+      "pick": 59.9,
+      "win": 48.8
+     },
+     {
+      "name": "Slowing Hex",
+      "pick": 7.9,
+      "win": 46.1
      },
      {
       "name": "Superior Cooldown",
-      "pick": 38.3,
-      "win": 50.0
-     },
-     {
-      "name": "Divine Barrier",
-      "pick": 17.0,
-      "win": 62.5
-     },
-     {
-      "name": "Escalating Exposure",
-      "pick": 6.4,
-      "win": 100.0
+      "pick": 34.7,
+      "win": 45.7
      }
     ]
    }
@@ -5388,7 +5388,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "755"
+     "value": "715"
     },
     {
      "label": "Velocidade",
@@ -5437,97 +5437,97 @@
     "early_game": [
      {
       "name": "Extra Regen",
-      "pick": 9.8,
-      "win": 45.4
+      "pick": 6.9,
+      "win": 45.7
      },
      {
       "name": "Extra Charge",
-      "pick": 52.2,
-      "win": 45.9
+      "pick": 67.5,
+      "win": 46.1
+     },
+     {
+      "name": "Golden Goose Egg",
+      "pick": 6.1,
+      "win": 43.2
      },
      {
       "name": "Grit",
-      "pick": 23.7,
-      "win": 45.1
+      "pick": 13.5,
+      "win": 47.1
      },
      {
       "name": "Headshot Booster",
-      "pick": 8.0,
-      "win": 43.5
+      "pick": 5.6,
+      "win": 43.9
      },
      {
-      "name": "Healing Rite",
-      "pick": 5.8,
-      "win": 45.3
-     },
-     {
-      "name": "High-Velocity Rounds",
-      "pick": 43.6,
-      "win": 44.6
+      "name": "Extra Health",
+      "pick": 11.4,
+      "win": 47.2
      }
     ],
     "mid_game": [
      {
       "name": "Vortex Web",
-      "pick": 14.6,
-      "win": 47.5
+      "pick": 13.5,
+      "win": 46.0
+     },
+     {
+      "name": "Boundless Spirit",
+      "pick": 5.6,
+      "win": 50.5
      },
      {
       "name": "Enduring Speed",
-      "pick": 12.4,
-      "win": 47.1
+      "pick": 6.7,
+      "win": 46.0
      },
      {
       "name": "Fortitude",
-      "pick": 15.6,
+      "pick": 22.3,
       "win": 48.5
      },
      {
       "name": "Slowing Hex",
-      "pick": 30.9,
+      "pick": 25.4,
       "win": 45.0
      },
      {
       "name": "Superior Cooldown",
-      "pick": 9.5,
-      "win": 46.0
-     },
-     {
-      "name": "Mystic Shot",
-      "pick": 5.2,
-      "win": 42.7
+      "pick": 14.7,
+      "win": 46.9
      }
     ],
     "late_game": [
      {
       "name": "Vortex Web",
-      "pick": 26.3,
-      "win": 43.8
+      "pick": 22.8,
+      "win": 45.3
      },
      {
       "name": "Indomitable",
-      "pick": 8.6,
-      "win": 51.1
+      "pick": 8.9,
+      "win": 51.2
      },
      {
       "name": "Boundless Spirit",
-      "pick": 49.8,
-      "win": 49.9
+      "pick": 50.9,
+      "win": 49.3
      },
      {
       "name": "Ballistic Enchantment",
-      "pick": 9.6,
-      "win": 47.7
+      "pick": 6.3,
+      "win": 47.9
      },
      {
       "name": "Cheat Death",
-      "pick": 35.0,
-      "win": 49.8
+      "pick": 33.3,
+      "win": 49.9
      },
      {
       "name": "Fortitude",
-      "pick": 10.9,
-      "win": 44.7
+      "pick": 15.3,
+      "win": 45.3
      }
     ]
    }
@@ -5546,7 +5546,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "820"
+     "value": "775"
     },
     {
      "label": "Velocidade",
@@ -5595,97 +5595,97 @@
     "early_game": [
      {
       "name": "Swift Striker",
-      "pick": 9.2,
-      "win": 47.1
+      "pick": 8.7,
+      "win": 46.6
      },
      {
       "name": "Extended Magazine",
-      "pick": 17.3,
-      "win": 45.6
+      "pick": 30.3,
+      "win": 45.4
      },
      {
       "name": "Close Quarters",
-      "pick": 60.7,
-      "win": 47.2
+      "pick": 54.2,
+      "win": 46.2
      },
      {
       "name": "Extra Regen",
-      "pick": 11.0,
-      "win": 44.3
+      "pick": 7.5,
+      "win": 44.1
      },
      {
       "name": "Weakening Headshot",
-      "pick": 20.3,
-      "win": 49.5
+      "pick": 5.3,
+      "win": 48.8
      },
      {
       "name": "Extra Health",
-      "pick": 17.1,
-      "win": 46.6
+      "pick": 21.8,
+      "win": 46.4
      }
     ],
     "mid_game": [
      {
       "name": "Berserker",
-      "pick": 7.8,
-      "win": 51.1
+      "pick": 14.7,
+      "win": 49.0
      },
      {
       "name": "Swift Striker",
-      "pick": 16.1,
-      "win": 44.4
-     },
-     {
-      "name": "Ballistic Enchantment",
-      "pick": 7.9,
-      "win": 50.8
+      "pick": 37.2,
+      "win": 46.1
      },
      {
       "name": "Enduring Speed",
-      "pick": 52.0,
-      "win": 47.6
+      "pick": 49.1,
+      "win": 46.6
      },
      {
       "name": "Fortitude",
-      "pick": 20.9,
-      "win": 48.6
+      "pick": 37.2,
+      "win": 46.9
      },
      {
       "name": "Extended Magazine",
-      "pick": 10.6,
-      "win": 45.2
+      "pick": 15.7,
+      "win": 45.6
+     },
+     {
+      "name": "Point Blank",
+      "pick": 13.4,
+      "win": 47.3
      }
     ],
     "late_game": [
      {
-      "name": "Indomitable",
-      "pick": 5.8,
-      "win": 49.7
+      "name": "Armor Piercer",
+      "pick": 6.1,
+      "win": 50.1
      },
      {
       "name": "Crippling Headshot",
-      "pick": 18.2,
-      "win": 48.6
+      "pick": 17.2,
+      "win": 49.0
      },
      {
       "name": "Berserker",
-      "pick": 21.4,
-      "win": 47.6
+      "pick": 22.5,
+      "win": 45.0
+     },
+     {
+      "name": "Swift Striker",
+      "pick": 5.4,
+      "win": 43.0
      },
      {
       "name": "Ballistic Enchantment",
-      "pick": 27.0,
-      "win": 47.1
+      "pick": 17.7,
+      "win": 45.4
      },
      {
       "name": "Enduring Speed",
-      "pick": 6.2,
-      "win": 44.0
-     },
-     {
-      "name": "Fortitude",
-      "pick": 8.6,
-      "win": 43.3
+      "pick": 8.1,
+      "win": 43.7
      }
     ]
    }
@@ -5704,7 +5704,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "800"
+     "value": "760"
     },
     {
      "label": "Velocidade",
@@ -5752,98 +5752,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Extended Magazine",
-      "pick": 5.3,
-      "win": 55.9
-     },
-     {
       "name": "Extra Regen",
-      "pick": 82.0,
-      "win": 57.7
+      "pick": 44.9,
+      "win": 53.0
      },
      {
       "name": "Extra Charge",
-      "pick": 23.7,
-      "win": 55.9
-     },
-     {
-      "name": "Golden Goose Egg",
-      "pick": 7.5,
-      "win": 56.6
+      "pick": 24.8,
+      "win": 52.3
      },
      {
       "name": "Healing Booster",
-      "pick": 26.2,
-      "win": 57.1
+      "pick": 18.6,
+      "win": 54.1
+     },
+     {
+      "name": "Extra Health",
+      "pick": 5.0,
+      "win": 48.7
      },
      {
       "name": "Spirit Lifesteal",
-      "pick": 7.5,
-      "win": 60.1
+      "pick": 15.4,
+      "win": 56.5
+     },
+     {
+      "name": "High-Velocity Rounds",
+      "pick": 7.7,
+      "win": 51.6
      }
     ],
     "mid_game": [
      {
-      "name": "Swift Striker",
-      "pick": 6.1,
-      "win": 55.5
-     },
-     {
       "name": "Enduring Speed",
-      "pick": 63.4,
-      "win": 59.1
+      "pick": 65.3,
+      "win": 54.9
      },
      {
       "name": "Superior Cooldown",
-      "pick": 7.7,
-      "win": 54.2
+      "pick": 10.4,
+      "win": 55.6
      },
      {
       "name": "Escalating Exposure",
-      "pick": 5.5,
-      "win": 70.4
+      "pick": 11.8,
+      "win": 61.4
      },
      {
       "name": "Extra Charge",
-      "pick": 10.4,
-      "win": 53.4
+      "pick": 12.5,
+      "win": 51.4
      },
      {
       "name": "Fleetfoot",
-      "pick": 9.3,
-      "win": 59.0
+      "pick": 9.5,
+      "win": 56.6
+     },
+     {
+      "name": "Healbane",
+      "pick": 6.0,
+      "win": 54.0
      }
     ],
     "late_game": [
      {
       "name": "Refresher",
-      "pick": 27.6,
-      "win": 66.3
+      "pick": 33.1,
+      "win": 63.5
      },
      {
       "name": "Witchmail",
-      "pick": 7.8,
-      "win": 66.3
+      "pick": 5.8,
+      "win": 64.0
      },
      {
       "name": "Boundless Spirit",
-      "pick": 31.0,
-      "win": 64.1
+      "pick": 37.0,
+      "win": 60.7
      },
      {
       "name": "Enduring Speed",
-      "pick": 9.0,
-      "win": 53.0
+      "pick": 8.1,
+      "win": 51.4
      },
      {
       "name": "Superior Cooldown",
-      "pick": 35.1,
-      "win": 61.5
+      "pick": 47.0,
+      "win": 56.3
      },
      {
       "name": "Leech",
-      "pick": 7.5,
-      "win": 59.0
+      "pick": 6.5,
+      "win": 57.4
      }
     ]
    }
@@ -5862,7 +5862,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "755"
+     "value": "715"
     },
     {
      "label": "Velocidade",
@@ -5910,98 +5910,98 @@
    "popularItems": {
     "early_game": [
      {
-      "name": "Extra Charge",
-      "pick": 54.1,
-      "win": 51.7
-     },
-     {
-      "name": "Extra Health",
-      "pick": 9.6,
-      "win": 50.3
-     },
-     {
-      "name": "Healing Rite",
-      "pick": 5.6,
-      "win": 48.2
-     },
-     {
-      "name": "High-Velocity Rounds",
-      "pick": 76.9,
-      "win": 49.9
-     },
-     {
-      "name": "Extra Spirit",
-      "pick": 34.1,
-      "win": 49.4
-     },
-     {
-      "name": "Long Range",
-      "pick": 26.2,
-      "win": 50.6
-     }
-    ],
-    "mid_game": [
-     {
       "name": "Swift Striker",
-      "pick": 58.2,
-      "win": 51.3
-     },
-     {
-      "name": "Burst Fire",
-      "pick": 16.9,
-      "win": 56.5
-     },
-     {
-      "name": "Enduring Speed",
-      "pick": 33.5,
-      "win": 52.1
+      "pick": 6.4,
+      "win": 50.2
      },
      {
       "name": "Extended Magazine",
       "pick": 5.9,
-      "win": 54.0
-     },
-     {
-      "name": "Counterspell",
-      "pick": 21.6,
-      "win": 55.2
+      "win": 48.5
      },
      {
       "name": "Extra Charge",
-      "pick": 34.0,
-      "win": 47.2
+      "pick": 53.4,
+      "win": 50.8
+     },
+     {
+      "name": "High-Velocity Rounds",
+      "pick": 72.2,
+      "win": 49.5
+     },
+     {
+      "name": "Extra Spirit",
+      "pick": 49.9,
+      "win": 49.8
+     },
+     {
+      "name": "Long Range",
+      "pick": 9.3,
+      "win": 50.2
+     }
+    ],
+    "mid_game": [
+     {
+      "name": "Active Reload",
+      "pick": 5.5,
+      "win": 47.3
+     },
+     {
+      "name": "Swift Striker",
+      "pick": 48.1,
+      "win": 50.7
+     },
+     {
+      "name": "Bullet Resist Shredder",
+      "pick": 5.9,
+      "win": 47.8
+     },
+     {
+      "name": "Burst Fire",
+      "pick": 18.4,
+      "win": 53.9
+     },
+     {
+      "name": "Enduring Speed",
+      "pick": 33.7,
+      "win": 51.2
+     },
+     {
+      "name": "Extended Magazine",
+      "pick": 6.0,
+      "win": 51.5
      }
     ],
     "late_game": [
      {
-      "name": "Duration Extender",
-      "pick": 7.0,
-      "win": 50.0
+      "name": "Armor Piercer",
+      "pick": 5.8,
+      "win": 53.2
      },
      {
       "name": "Indomitable",
-      "pick": 10.0,
-      "win": 55.1
+      "pick": 10.6,
+      "win": 54.5
      },
      {
       "name": "Crippling Headshot",
-      "pick": 15.0,
-      "win": 58.1
+      "pick": 13.2,
+      "win": 55.0
      },
      {
       "name": "Swift Striker",
       "pick": 10.7,
-      "win": 44.7
+      "win": 45.2
      },
      {
       "name": "Blood Tribute",
-      "pick": 8.5,
-      "win": 54.4
+      "pick": 11.2,
+      "win": 52.8
      },
      {
       "name": "Boundless Spirit",
-      "pick": 25.4,
-      "win": 51.9
+      "pick": 22.3,
+      "win": 50.5
      }
     ]
    }
@@ -6020,7 +6020,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "710"
+     "value": "675"
     },
     {
      "label": "Velocidade",
@@ -6068,98 +6068,98 @@
    "popularItems": {
     "early_game": [
      {
+      "name": "Cold Front",
+      "pick": 6.1,
+      "win": 49.4
+     },
+     {
+      "name": "Mystic Shot",
+      "pick": 6.1,
+      "win": 51.4
+     },
+     {
       "name": "Extra Regen",
-      "pick": 35.6,
-      "win": 43.8
+      "pick": 24.8,
+      "win": 47.2
      },
      {
       "name": "Extra Charge",
-      "pick": 86.7,
-      "win": 46.2
+      "pick": 73.3,
+      "win": 47.9
      },
      {
-      "name": "Healbane",
-      "pick": 6.7,
-      "win": 100.0
-     },
-     {
-      "name": "Extra Health",
-      "pick": 20.0,
-      "win": 66.7
+      "name": "Grit",
+      "pick": 34.3,
+      "win": 47.3
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 40.0,
-      "win": 27.8
-     },
-     {
-      "name": "Extra Spirit",
-      "pick": 48.9,
-      "win": 40.9
+      "pick": 13.7,
+      "win": 48.6
      }
     ],
     "mid_game": [
      {
-      "name": "Duration Extender",
-      "pick": 8.9,
-      "win": 50.0
-     },
-     {
-      "name": "Swift Striker",
-      "pick": 6.7,
-      "win": 33.3
-     },
-     {
       "name": "Boundless Spirit",
-      "pick": 6.7,
-      "win": 100.0
+      "pick": 5.6,
+      "win": 54.7
      },
      {
-      "name": "Counterspell",
-      "pick": 13.3,
-      "win": 50.0
+      "name": "Cold Front",
+      "pick": 10.9,
+      "win": 45.8
+     },
+     {
+      "name": "Superior Cooldown",
+      "pick": 11.1,
+      "win": 50.3
+     },
+     {
+      "name": "Mystic Shot",
+      "pick": 27.7,
+      "win": 47.3
      },
      {
       "name": "Extra Charge",
-      "pick": 8.9,
-      "win": 25.0
+      "pick": 15.6,
+      "win": 45.6
      },
      {
-      "name": "Healbane",
-      "pick": 31.1,
-      "win": 50.0
+      "name": "Grit",
+      "pick": 13.1,
+      "win": 47.4
      }
     ],
     "late_game": [
      {
-      "name": "Swift Striker",
-      "pick": 6.7,
-      "win": 33.3
+      "name": "Arctic Blast",
+      "pick": 11.8,
+      "win": 47.8
+     },
+     {
+      "name": "Indomitable",
+      "pick": 13.5,
+      "win": 52.1
      },
      {
       "name": "Boundless Spirit",
-      "pick": 51.1,
-      "win": 56.5
+      "pick": 54.4,
+      "win": 49.9
      },
      {
       "name": "Superior Cooldown",
-      "pick": 46.7,
-      "win": 76.2
-     },
-     {
-      "name": "Counterspell",
-      "pick": 6.7,
-      "win": 33.3
+      "pick": 45.9,
+      "win": 48.2
      },
      {
       "name": "Diviner's Kevlar",
       "pick": 8.9,
-      "win": 50.0
+      "win": 55.6
      },
      {
       "name": "Escalating Exposure",
-      "pick": 11.1,
-      "win": 80.0
+      "pick": 24.6,
+      "win": 53.7
      }
     ]
    }
@@ -6178,7 +6178,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
@@ -6227,97 +6227,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 21.9,
-      "win": 49.6
+      "pick": 21.4,
+      "win": 48.5
+     },
+     {
+      "name": "Arcane Surge",
+      "pick": 7.7,
+      "win": 46.5
      },
      {
       "name": "Close Quarters",
-      "pick": 19.9,
-      "win": 49.1
+      "pick": 17.9,
+      "win": 48.8
      },
      {
       "name": "Mystic Shot",
-      "pick": 13.7,
-      "win": 44.4
+      "pick": 13.4,
+      "win": 45.2
      },
      {
       "name": "Extra Regen",
-      "pick": 16.1,
-      "win": 45.9
+      "pick": 7.5,
+      "win": 44.9
      },
      {
-      "name": "Extra Charge",
-      "pick": 23.3,
-      "win": 49.6
-     },
-     {
-      "name": "Grit",
-      "pick": 9.6,
+      "name": "Express Shot",
+      "pick": 5.8,
       "win": 46.7
      }
     ],
     "mid_game": [
      {
       "name": "Spirit Strike",
-      "pick": 30.9,
-      "win": 47.8
+      "pick": 24.8,
+      "win": 46.4
      },
      {
       "name": "Duration Extender",
-      "pick": 10.4,
-      "win": 42.5
+      "pick": 9.3,
+      "win": 43.6
      },
      {
       "name": "Arcane Surge",
-      "pick": 8.7,
-      "win": 44.1
+      "pick": 14.9,
+      "win": 43.8
      },
      {
       "name": "Lifestrike",
-      "pick": 26.6,
-      "win": 51.9
-     },
-     {
-      "name": "Ballistic Enchantment",
-      "pick": 8.2,
-      "win": 52.9
+      "pick": 18.5,
+      "win": 50.6
      },
      {
       "name": "Point Blank",
-      "pick": 7.0,
-      "win": 51.3
+      "pick": 8.2,
+      "win": 51.7
+     },
+     {
+      "name": "Close Quarters",
+      "pick": 5.4,
+      "win": 43.6
      }
     ],
     "late_game": [
      {
       "name": "Echo Shard",
-      "pick": 9.3,
-      "win": 48.4
+      "pick": 6.8,
+      "win": 47.5
      },
      {
       "name": "Witchmail",
-      "pick": 10.4,
-      "win": 55.3
+      "pick": 7.4,
+      "win": 53.5
      },
      {
       "name": "Spirit Strike",
-      "pick": 6.2,
-      "win": 45.3
+      "pick": 7.9,
+      "win": 44.2
      },
      {
       "name": "Duration Extender",
-      "pick": 5.2,
-      "win": 43.5
+      "pick": 8.3,
+      "win": 45.5
      },
      {
       "name": "Indomitable",
       "pick": 7.1,
-      "win": 51.5
+      "win": 50.4
      },
      {
       "name": "Boundless Spirit",
-      "pick": 24.1,
-      "win": 49.9
+      "pick": 29.9,
+      "win": 49.1
      }
     ]
    }
@@ -6336,7 +6336,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "780"
+     "value": "740"
     },
     {
      "label": "Velocidade",
@@ -6385,97 +6385,97 @@
     "early_game": [
      {
       "name": "Swift Striker",
-      "pick": 14.5,
-      "win": 47.4
-     },
-     {
-      "name": "Bullet Resist Shredder",
-      "pick": 5.0,
-      "win": 53.1
+      "pick": 10.5,
+      "win": 46.4
      },
      {
       "name": "Extended Magazine",
-      "pick": 6.1,
-      "win": 44.8
+      "pick": 8.7,
+      "win": 42.0
      },
      {
       "name": "Close Quarters",
-      "pick": 73.3,
-      "win": 47.6
+      "pick": 73.1,
+      "win": 46.0
      },
      {
       "name": "Extra Regen",
-      "pick": 17.2,
-      "win": 48.1
+      "pick": 28.3,
+      "win": 45.2
      },
      {
       "name": "Grit",
-      "pick": 25.9,
-      "win": 47.9
+      "pick": 21.4,
+      "win": 46.1
+     },
+     {
+      "name": "Extra Health",
+      "pick": 5.8,
+      "win": 44.8
      }
     ],
     "mid_game": [
      {
       "name": "Swift Striker",
-      "pick": 23.2,
-      "win": 46.7
+      "pick": 15.8,
+      "win": 44.6
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 20.0,
-      "win": 48.7
+      "pick": 27.1,
+      "win": 45.2
      },
      {
       "name": "Burst Fire",
-      "pick": 58.7,
-      "win": 49.5
+      "pick": 55.9,
+      "win": 47.6
      },
      {
       "name": "Enduring Speed",
-      "pick": 14.2,
-      "win": 48.6
+      "pick": 8.0,
+      "win": 47.5
      },
      {
       "name": "Tesla Bullets",
-      "pick": 33.5,
-      "win": 48.7
+      "pick": 41.3,
+      "win": 47.2
      },
      {
       "name": "Fortitude",
-      "pick": 9.9,
-      "win": 52.9
+      "pick": 9.1,
+      "win": 49.0
      }
     ],
     "late_game": [
      {
+      "name": "Armor Piercer",
+      "pick": 5.8,
+      "win": 54.6
+     },
+     {
       "name": "Indomitable",
-      "pick": 7.4,
-      "win": 53.5
+      "pick": 7.3,
+      "win": 53.6
      },
      {
       "name": "Crippling Headshot",
-      "pick": 9.5,
-      "win": 56.7
+      "pick": 6.8,
+      "win": 54.6
      },
      {
       "name": "Boundless Spirit",
-      "pick": 13.0,
-      "win": 54.0
+      "pick": 10.5,
+      "win": 50.5
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 7.1,
-      "win": 46.5
+      "pick": 5.5,
+      "win": 42.7
      },
      {
       "name": "Burst Fire",
-      "pick": 27.8,
-      "win": 44.6
-     },
-     {
-      "name": "Capacitor",
-      "pick": 15.2,
-      "win": 50.2
+      "pick": 25.4,
+      "win": 43.1
      }
     ]
    }
@@ -6494,7 +6494,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "805"
+     "value": "765"
     },
     {
      "label": "Velocidade",
@@ -6543,97 +6543,97 @@
     "early_game": [
      {
       "name": "Swift Striker",
-      "pick": 11.1,
-      "win": 53.6
+      "pick": 10.0,
+      "win": 56.4
      },
      {
       "name": "Extended Magazine",
-      "pick": 43.2,
-      "win": 49.4
-     },
-     {
-      "name": "Close Quarters",
-      "pick": 6.8,
-      "win": 46.1
+      "pick": 43.3,
+      "win": 50.9
      },
      {
       "name": "Extra Regen",
-      "pick": 25.4,
-      "win": 49.4
+      "pick": 13.3,
+      "win": 49.6
+     },
+     {
+      "name": "Extra Health",
+      "pick": 17.8,
+      "win": 51.8
      },
      {
       "name": "High-Velocity Rounds",
-      "pick": 74.1,
-      "win": 49.1
+      "pick": 75.0,
+      "win": 51.2
      },
      {
       "name": "Extra Spirit",
-      "pick": 5.2,
-      "win": 49.4
+      "pick": 6.1,
+      "win": 48.3
      }
     ],
     "mid_game": [
      {
       "name": "Swift Striker",
-      "pick": 37.8,
-      "win": 49.4
+      "pick": 42.2,
+      "win": 52.0
      },
      {
       "name": "Bullet Resist Shredder",
-      "pick": 15.9,
-      "win": 52.2
+      "pick": 21.8,
+      "win": 53.3
      },
      {
       "name": "Enduring Speed",
-      "pick": 49.0,
-      "win": 50.1
+      "pick": 55.2,
+      "win": 52.3
      },
      {
       "name": "Fortitude",
-      "pick": 8.8,
-      "win": 51.0
+      "pick": 18.5,
+      "win": 53.1
      },
      {
       "name": "Extended Magazine",
-      "pick": 17.2,
-      "win": 48.1
+      "pick": 19.8,
+      "win": 51.1
      },
      {
-      "name": "Slowing Hex",
-      "pick": 6.4,
-      "win": 48.1
+      "name": "Mercurial Magnum",
+      "pick": 21.3,
+      "win": 59.2
      }
     ],
     "late_game": [
      {
       "name": "Witchmail",
-      "pick": 5.2,
-      "win": 54.8
+      "pick": 9.4,
+      "win": 57.4
      },
      {
       "name": "Crippling Headshot",
       "pick": 5.3,
-      "win": 55.1
+      "win": 57.9
      },
      {
       "name": "Berserker",
-      "pick": 15.6,
-      "win": 50.3
-     },
-     {
-      "name": "Blood Tribute",
-      "pick": 7.5,
-      "win": 54.1
+      "pick": 10.5,
+      "win": 49.6
      },
      {
       "name": "Boundless Spirit",
-      "pick": 24.0,
-      "win": 57.3
+      "pick": 22.9,
+      "win": 55.4
+     },
+     {
+      "name": "Bullet Resist Shredder",
+      "pick": 6.6,
+      "win": 47.2
      },
      {
       "name": "Enduring Speed",
-      "pick": 11.7,
-      "win": 49.7
+      "pick": 9.1,
+      "win": 48.5
      }
     ]
    }
@@ -6652,15 +6652,15 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
-     "value": "7.2"
+     "value": "6.8"
     },
     {
      "label": "Sprint",
-     "value": "1.6"
+     "value": "1.2"
     },
     {
      "label": "Melee leve",
@@ -6701,97 +6701,97 @@
     "early_game": [
      {
       "name": "Swift Striker",
-      "pick": 13.4,
-      "win": 48.6
+      "pick": 18.7,
+      "win": 49.7
      },
      {
       "name": "Extended Magazine",
-      "pick": 8.0,
-      "win": 45.8
+      "pick": 6.8,
+      "win": 46.7
      },
      {
       "name": "Extra Regen",
-      "pick": 24.7,
-      "win": 47.9
+      "pick": 26.6,
+      "win": 49.4
+     },
+     {
+      "name": "Grit",
+      "pick": 7.5,
+      "win": 50.7
      },
      {
       "name": "Extra Health",
-      "pick": 23.3,
-      "win": 50.0
-     },
-     {
-      "name": "High-Velocity Rounds",
-      "pick": 14.2,
-      "win": 48.0
+      "pick": 20.4,
+      "win": 50.9
      },
      {
       "name": "Extra Spirit",
-      "pick": 33.8,
-      "win": 49.2
+      "pick": 32.4,
+      "win": 50.8
      }
     ],
     "mid_game": [
      {
       "name": "Swift Striker",
-      "pick": 44.9,
-      "win": 49.1
+      "pick": 51.1,
+      "win": 50.6
      },
      {
       "name": "Burst Fire",
-      "pick": 5.8,
-      "win": 50.7
+      "pick": 6.1,
+      "win": 52.2
+     },
+     {
+      "name": "Capacitor",
+      "pick": 18.6,
+      "win": 55.0
      },
      {
       "name": "Enduring Speed",
-      "pick": 13.3,
-      "win": 50.2
+      "pick": 13.8,
+      "win": 51.6
      },
      {
       "name": "Tesla Bullets",
-      "pick": 52.4,
-      "win": 49.8
+      "pick": 67.3,
+      "win": 50.9
      },
      {
       "name": "Fortitude",
-      "pick": 5.3,
-      "win": 51.9
-     },
-     {
-      "name": "Extended Magazine",
-      "pick": 13.9,
-      "win": 46.1
+      "pick": 10.4,
+      "win": 54.1
      }
     ],
     "late_game": [
      {
       "name": "Indomitable",
-      "pick": 6.6,
-      "win": 55.5
+      "pick": 5.7,
+      "win": 56.4
      },
      {
       "name": "Crippling Headshot",
-      "pick": 6.2,
-      "win": 56.8
+      "pick": 5.2,
+      "win": 58.5
      },
      {
       "name": "Swift Striker",
-      "pick": 6.2,
-      "win": 45.2
+      "pick": 9.8,
+      "win": 47.2
      },
      {
       "name": "Boundless Spirit",
-      "pick": 29.7,
-      "win": 56.1
+      "pick": 38.1,
+      "win": 55.3
      },
      {
       "name": "Burst Fire",
-      "pick": 13.0,
-      "win": 47.9
+      "pick": 10.8,
+      "win": 49.3
      },
      {
       "name": "Capacitor",
-      "pick": 26.6,
-      "win": 51.0
+      "pick": 37.5,
+      "win": 50.4
      }
     ]
    }
@@ -6810,7 +6810,7 @@
    "stats": [
     {
      "label": "Vida",
-     "value": "730"
+     "value": "695"
     },
     {
      "label": "Velocidade",
@@ -6859,97 +6859,97 @@
     "early_game": [
      {
       "name": "Spirit Strike",
-      "pick": 64.4,
-      "win": 50.5
+      "pick": 64.8,
+      "win": 47.8
      },
      {
       "name": "Close Quarters",
-      "pick": 7.8,
-      "win": 53.3
+      "pick": 5.3,
+      "win": 46.9
+     },
+     {
+      "name": "Cold Front",
+      "pick": 5.2,
+      "win": 49.6
      },
      {
       "name": "Mystic Shot",
-      "pick": 23.1,
-      "win": 51.0
+      "pick": 10.1,
+      "win": 48.9
      },
      {
       "name": "Extra Regen",
-      "pick": 30.4,
-      "win": 49.3
+      "pick": 10.5,
+      "win": 44.9
      },
      {
-      "name": "Healing Booster",
-      "pick": 7.3,
-      "win": 49.4
-     },
-     {
-      "name": "Extra Health",
-      "pick": 7.7,
-      "win": 51.2
+      "name": "Extra Spirit",
+      "pick": 25.3,
+      "win": 47.0
      }
     ],
     "mid_game": [
      {
       "name": "Spirit Strike",
-      "pick": 14.2,
-      "win": 48.6
+      "pick": 13.6,
+      "win": 46.3
+     },
+     {
+      "name": "Boundless Spirit",
+      "pick": 7.9,
+      "win": 55.8
      },
      {
       "name": "Lifestrike",
-      "pick": 30.4,
-      "win": 53.1
+      "pick": 21.7,
+      "win": 49.4
      },
      {
-      "name": "Hunter's Aura",
-      "pick": 11.2,
-      "win": 59.9
+      "name": "Cold Front",
+      "pick": 12.0,
+      "win": 46.1
      },
      {
-      "name": "Bullet Resist Shredder",
-      "pick": 18.2,
-      "win": 52.8
+      "name": "Superior Cooldown",
+      "pick": 7.8,
+      "win": 47.0
      },
      {
-      "name": "Fortitude",
-      "pick": 5.4,
-      "win": 53.6
-     },
-     {
-      "name": "Close Quarters",
-      "pick": 11.7,
-      "win": 50.9
+      "name": "Mystic Shot",
+      "pick": 36.9,
+      "win": 47.7
      }
     ],
     "late_game": [
      {
       "name": "Refresher",
-      "pick": 18.6,
-      "win": 59.6
+      "pick": 12.7,
+      "win": 57.6
      },
      {
       "name": "Witchmail",
-      "pick": 11.8,
-      "win": 57.8
+      "pick": 12.2,
+      "win": 55.8
      },
      {
       "name": "Arctic Blast",
-      "pick": 5.0,
-      "win": 55.9
+      "pick": 8.9,
+      "win": 51.4
      },
      {
       "name": "Indomitable",
-      "pick": 5.7,
-      "win": 55.6
-     },
-     {
-      "name": "Berserker",
-      "pick": 7.3,
-      "win": 53.3
+      "pick": 6.3,
+      "win": 53.0
      },
      {
       "name": "Boundless Spirit",
-      "pick": 43.2,
-      "win": 52.4
+      "pick": 54.8,
+      "win": 49.4
+     },
+     {
+      "name": "Lifestrike",
+      "pick": 11.7,
+      "win": 45.7
      }
     ]
    }

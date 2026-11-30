@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "updated_at": "2026-11-30T18:17:44+00:00",
+ "duration_s": 49.9,
+ "counts": {
+  "items": 156,
+  "heroes": 44,
+  "builds": 132
+ },
+ "message": ""
+}
