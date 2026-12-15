@@ -1,6 +1,6 @@
 {
  "version": "2026.11",
- "updated": "2026-12-07T18:21:43+00:00",
+ "updated": "2026-12-15T00:24:09+00:00",
  "heroes": {
   "abrams": {
    "id": 6,
@@ -1309,7 +1309,7 @@
     {
      "key": "2",
      "name": "Stalker's Mark",
-     "desc": "Send out a mark that bleeds the first target it hits, dealing spirit damage over time. While the enemy is bleeding you can re-activate Stalker's Mark to instantly appear behind their back.",
+     "desc": "Send out a mark that bleeds the first target it hits, dealing spirit damage over time based on their current health. While the enemy is bleeding you can re-activate Stalker's Mark to instantly appear behind their back.",
      "icon": "/static/assets/abilities/drifter-2.webp"
     },
     {
